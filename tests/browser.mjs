@@ -54,6 +54,15 @@ try{
  assert((await readState()).read['fin-cvp']);
  await page.locator('nav [data-page="study"]').click();
  await page.locator('[data-subject="mgmt"]').click();
+ await page.locator('button[data-topic="mgmt-01"]').last().click();
+ await page.getByRole('heading',{name:'この章の学び方'}).waitFor();
+ assert.equal(await page.locator('.textbook-phase').count(),3);
+ assert.equal(await page.locator('.textbook-phase .lesson').count(),7);
+ assert.equal(await page.locator('.textbook-phase .lesson').first().locator('p').count(),2);
+ await page.locator('a[href="#section-6"]').click();
+ assert.equal(await page.locator('#section-6 h3').textContent(),'コア能力と動的能力を比較する');
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'reading path mobile overflow');
+ await page.locator('button[data-subject="mgmt"]').click();
  await page.locator('button[data-topic="mgmt-learning"]').last().click();
  await page.locator('[data-concept="mgmt-learning"]').waitFor();
  assert.equal(await page.locator('[data-concept="mgmt-learning"] .concept-node').count(),4);
