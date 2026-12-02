@@ -413,5 +413,5 @@ console.log('PASS: all law chapters restructured; voting, dilution, royalties, l
 // 第21回：一次全科目の学習順序と中小企業経営・政策の計算例。
 assert(curriculum.subjects.filter(s=>s.stage===1).every(s=>s.topics.every(t=>lessons[t.id].readingPath)));
 assert.equal(curriculum.subjects.filter(s=>s.stage===1).flatMap(s=>s.topics).length,145);
-assert.equal(360/400,.9);assert.equal(285/300,.95);assert.equal((250-200)/200,.25);assert.equal(200*2.2*1500-200*2*1500,60000);assert.equal(500*.8,400);assert.equal(500-300-120,80);assert.equal(120/30,4);assert.equal(Math.min(300*2/3,150),150);assert.equal((1000-750)/1000,.25);assert.equal(12/20,.6);assert.equal(100*150-100*140,1000);assert.equal((130-120)/(100-80),.5);assert.equal(45-30,15);
+assert.equal(360/400,.9);assert.equal(285/300,.95);assert.equal((250-200)/200,.25);assert(Math.abs(200*2.2*1500-200*2*1500-60000)<1e-8);assert.equal(500*.8,400);assert.equal(500-300-120,80);assert.equal(120/30,4);assert.equal(Math.min(300*2/3,150),150);assert.equal((1000-750)/1000,.25);assert.equal(12/20,.6);assert.equal(100*150-100*140,1000);assert.equal((130-120)/(100-80),.5);assert.equal(45-30,15);
 console.log('PASS: all primary chapters with reading paths; SME worked examples');
