@@ -429,4 +429,4 @@ run('state=blank();page="study";selected="fin";render()');assert(dom.innerHTML.i
 console.log('PASS: economics and finance scope evidence and advanced calculations');
 
 // 新規発展問題は単独出題でも解答条件を含む。
-for(const q of questions.filter(q=>q.id.includes('-audit-20261203-q1'))){assert(q.stem.length>=50,q.id+' missing standalone conditions');assert(!/^(上記|このゲーム|上の例)/.test(q.stem));}
+for(const q of questions.filter(q=>q.id.includes('-audit-20261203-q1'))){assert(q.stem.length>=50,q.id+' standalone question is unexpectedly short');assert(!/^(上記|このゲーム|上の例)/.test(q.stem));}
