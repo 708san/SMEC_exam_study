@@ -259,7 +259,7 @@ assert.equal(scopeGroups.filter(g=>g.openScope).length,11);
 const audit=scopeGroups.flatMap(g=>g.auditItems);
 assert.equal(audit.length,296);assert.equal(audit.filter(x=>!x.topics.length).length,0);assert.equal(new Set(audit.map(x=>x.id)).size,audit.length);
 for(const s of curriculum.subjects.filter(s=>s.stage===1))for(const g of s.officialGroups){assert(g.openScope||g.auditItems.length);for(const x of g.auditItems)assert(x.topics.every(id=>s.topics.some(t=>t.id===id)&&lessons[id]));}
-run('state=blank();page="study";selected="econ";render()');assert(dom.innerHTML.includes('細目別チェックリスト'));assert(dom.innerHTML.includes('関連節を増補・全範囲の本文要監査'));assert(dom.innerHTML.includes('開放範囲：'));
+run('state=blank();page="study";selected="econ";render()');assert(dom.innerHTML.includes('細目別チェックリスト'));assert(dom.innerHTML.includes('対応節を特定・本文の一次照合済み'));assert(dom.innerHTML.includes('開放範囲：'));
 console.log('PASS: granular audit inventory and open-scope labels');
 
 for(const [id,v,expected] of [['econ-trade',10,'関税収入 400、死荷重 100'],['econ-trade',0,'関税収入 0、死荷重 0'],['econ-trade',30,'関税収入 0、死荷重 900'],['econ-02',5,'代替効果（X）：2.49'],['econ-02',10,'代替効果（X）：0']])assert(run('diagramContent('+JSON.stringify(id)+','+v+')').includes(expected),id+' '+expected);
@@ -427,3 +427,6 @@ const audited23=curriculum.subjects.filter(s=>['econ','fin'].includes(s.id)).fla
 const near23=(a,b)=>assert(Math.abs(a-b)<1e-8);near23((155+5)/.5,320);near23((.4*320-110)/20,.9);near23((60+50+20*1.4)/.4,345);near23(.5*345-5,167.5);assert.equal((100-30)/2,35);near23(2*.7-1,.4);assert.equal(120000-(60000+200*280),4000);assert.equal(200*(280-260),4000);assert.equal(200*(300-260),8000);assert.equal(120000-400*260,16000);assert.equal(800*200+100*200,180000);assert.equal(100*100+50*100,15000);assert.equal(180000+15000,195000);assert.equal(-30+30*.3,-21);assert.equal(100+50+25+75+35+60+10,355);assert.equal(40+100+200+10+5,355);assert.equal(200-75-35-10,80);near23((.11-.02)/(.08-.02),1.5);near23(.12*1.5,.18);
 run('state=blank();page="study";selected="fin";render()');assert(dom.innerHTML.includes('対応節を特定'));assert(dom.innerHTML.includes('精算表全体を数値で補強'));
 console.log('PASS: economics and finance scope evidence and advanced calculations');
+
+// 新規発展問題は単独出題でも解答条件を含む。
+for(const q of questions.filter(q=>q.id.includes('-audit-20261203-q1'))){assert(q.stem.length>=50,q.id+' missing standalone conditions');assert(!/^(上記|このゲーム|上の例)/.test(q.stem));}
