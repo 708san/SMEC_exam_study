@@ -274,9 +274,9 @@ assert.equal(4*25/25,4);assert.equal((.9**20*100).toFixed(1),'12.2');assert.equa
 
 assert.equal(partialAudit.length,73);assert.equal(8000*.5*.25,1000);assert.equal(35/(80-10),.5);assert(Math.abs(1/(1-.8)-1-4)<1e-9);assert.equal(1/(.2+.8/4),2.5);assert.equal(100+200-80,220);assert.equal(1000*.8,800);assert.equal(Math.min(300*10,2000),2000);assert.equal((162-150)/(120-100),.6);assert(Math.abs(120/(1-1/3)-180)<1e-9);console.log('PASS: legal boundaries, IT worked examples, SME policy examples');
 
-const worked=Object.entries(lessons).flatMap(([id,l])=>(l.workedExamples??[]).map(ex=>({id,l,ex})));assert.equal(worked.length,47);assert.equal(new Set(worked.map(x=>x.ex.id)).size,worked.length);for(const {id,l,ex} of worked){assert(l.sections.some(s=>s[0]===ex.section));assert(ex.prompt&&ex.answer&&ex.check&&ex.mistake);assert(ex.steps.length>=4&&ex.steps.every(s=>s.length===2&&s.every(Boolean)));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('data-example="'+ex.id+'"'));assert(dom.innerHTML.includes('途中式・考え方を確認する'));}assert.equal(Math.ceil(400000/300),1334);assert.equal(40-8,32);console.log('PASS: anchored worked examples and stepwise solution');
+const worked=Object.entries(lessons).flatMap(([id,l])=>(l.workedExamples??[]).map(ex=>({id,l,ex})));assert.equal(worked.length,53);assert.equal(new Set(worked.map(x=>x.ex.id)).size,worked.length);for(const {id,l,ex} of worked){assert(l.sections.some(s=>s[0]===ex.section));assert(ex.prompt&&ex.answer&&ex.check&&ex.mistake);assert(ex.steps.length>=4&&ex.steps.every(s=>s.length===2&&s.every(Boolean)));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('data-example="'+ex.id+'"'));assert(dom.innerHTML.includes('途中式・考え方を確認する'));}assert.equal(Math.ceil(400000/300),1334);assert.equal(40-8,32);console.log('PASS: anchored worked examples and stepwise solution');
 
-const rewritten=Object.entries(lessons).filter(([,l])=>l.readingPath);assert.equal(rewritten.length,46);for(const [id,l] of rewritten){const path=l.readingPath,heads=l.sections.map(s=>s[0]),ordered=path.phases.flatMap(g=>g.sections);assert.deepEqual([...ordered].sort(),[...heads].sort());assert.equal(new Set(ordered).size,heads.length);assert(l.textRevision.sections.every(h=>heads.includes(h)));assert(l.sections.every(s=>s[1].split('\n').length>=2));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('この章の学び方'));for(let i=0;i<heads.length;i++)assert(dom.innerHTML.includes('id="section-'+i+'"'));}console.log('PASS: reading paths, explicit body revisions, stable headings and anchors');
+const rewritten=Object.entries(lessons).filter(([,l])=>l.readingPath);assert.equal(rewritten.length,52);for(const [id,l] of rewritten){const path=l.readingPath,heads=l.sections.map(s=>s[0]),ordered=path.phases.flatMap(g=>g.sections);assert.deepEqual([...ordered].sort(),[...heads].sort());assert.equal(new Set(ordered).size,heads.length);assert(l.textRevision.sections.every(h=>heads.includes(h)));assert(l.sections.every(s=>s[1].split('\n').length>=2));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('この章の学び方'));for(let i=0;i<heads.length;i++)assert(dom.innerHTML.includes('id="section-'+i+'"'));}console.log('PASS: reading paths, explicit body revisions, stable headings and anchors');
 
 assert.equal(100-30-5,65);assert.equal(65+18+20,100+(20-12-5));assert.equal(20-12-5-20-18,-35);assert.equal(100+(-35),65);assert.equal(100+20-(30+10-5)-20,65);assert.equal(80+20-40-10,50);console.log('PASS: bookkeeping to financial statements and cash flow reconciliation');
 
@@ -330,3 +330,13 @@ near10((20-4)/120,2/15);near10((6-4)/120,1/60);near10(10/200,(10-4)/120);
 near10(.2*90+.5*20-.3*40,16);near10(500+20/1.1+11/1.1**2,527.2727272727273);
 near10(360/20,18);near10(216/360,.6);near10(3/97*365/30,0.37628865979381443);
 console.log('PASS: closing, inventory, IRR, leverage, scenario risk, residual income, productivity and credit terms');
+
+// 第11回：財務・会計全単元の再構成と計算例。
+assert(curriculum.subjects.find(s=>s.id==='fin').topics.every(t=>lessons[t.id].readingPath));
+const near11=(a,b)=>assert(Math.abs(a-b)<1e-8);
+near11(120*100/150+3*(120*50/150)/12,90);const lease11=105/1.05+105/1.05**2;near11(lease11*1.05-105,100);
+assert.equal((200+10+30)*.3,72);assert.equal(72-30*.3,63);near11(800*.15+200*.232,166.4);assert.equal((600-500)*.04,4);
+assert.equal(180-200*.75,30);assert.equal(200*.25+40*.25,60);
+assert.equal((Math.min(160,145)+3)*10,1480);assert.equal((Math.min(130,145)+3)*10,1330);assert.equal(5*145+5*160,1525);
+near11(80/1000,.08);near11(80/800,.1);assert.equal(150-Math.max(105,110),40);
+console.log('PASS: all finance chapters rewritten; leases, tax effects, consolidation, derivatives, disclosure and impairment');
