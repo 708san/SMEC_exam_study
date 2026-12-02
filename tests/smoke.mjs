@@ -234,8 +234,8 @@ assert(!Object.keys(secondLessons).some(id=>Object.hasOwn(baseLessons,id)||Objec
 for(const sub of curriculum.subjects.filter(s=>s.stage===2)){assert(sub.topics.every(t=>lessons[t.id]));const qs=sub.topics.flatMap(t=>lessons[t.id].questions);for(const i of [0,1,2,3])assert.equal(qs.filter(q=>q.answer===i).length,7);for(const t of sub.topics){const l=lessons[t.id];assert(l.writtenDrill.prompt&&l.writtenDrill.model&&l.writtenDrill.review);assert(l.sources.length>=3);for(const q of l.questions)assert.equal(new Set(q.options).size,4);run('state=blank();page="study";selected='+JSON.stringify(t.id)+';render()');assert(dom.innerHTML.includes('記述ミニ演習'));assert(dom.innerHTML.includes('解答例と見直し観点'))}}
 assert.equal(Object.keys(secondLessons).length,28);
 assert(topics.every(t=>lessons[t.id]));
-assert.equal(questions.length,1035);
-assert.equal(Object.values(lessons).reduce((n,l)=>n+l.sections.length,0),1417);
+assert.equal(questions.length,1042);
+assert.equal(Object.values(lessons).reduce((n,l)=>n+l.sections.length,0),1424);
 assert(Math.abs(-200+[1,2,3].reduce((s,t)=>s+80/1.05**t,0)-17.86)<0.01);
 assert(Math.abs(-200+[1,2,3].reduce((s,t)=>s+65/1.05**t,0)+22.99)<0.01);
 console.log('PASS: case I–IV curriculum and writing drills');
@@ -272,9 +272,9 @@ run('state=blank();page="study";selected="econ";render()');assert(dom.innerHTML.
 
 assert.equal(4*25/25,4);assert.equal((.9**20*100).toFixed(1),'12.2');assert.equal(30*5+10*25,400);assert.equal((1200000-600000)/(3500-2000),400);assert.equal(21/(3*8),.875);console.log('PASS: management and operations examples');
 
-assert.equal(partialAudit.length,159);assert.equal(8000*.5*.25,1000);assert.equal(35/(80-10),.5);assert(Math.abs(1/(1-.8)-1-4)<1e-9);assert.equal(1/(.2+.8/4),2.5);assert.equal(100+200-80,220);assert.equal(1000*.8,800);assert.equal(Math.min(300*10,2000),2000);assert.equal((162-150)/(120-100),.6);assert(Math.abs(120/(1-1/3)-180)<1e-9);console.log('PASS: legal boundaries, IT worked examples, SME policy examples');
+assert.equal(partialAudit.length,234);assert.equal(8000*.5*.25,1000);assert.equal(35/(80-10),.5);assert(Math.abs(1/(1-.8)-1-4)<1e-9);assert.equal(1/(.2+.8/4),2.5);assert.equal(100+200-80,220);assert.equal(1000*.8,800);assert.equal(Math.min(300*10,2000),2000);assert.equal((162-150)/(120-100),.6);assert(Math.abs(120/(1-1/3)-180)<1e-9);console.log('PASS: legal boundaries, IT worked examples, SME policy examples');
 
-const worked=Object.entries(lessons).flatMap(([id,l])=>(l.workedExamples??[]).map(ex=>({id,l,ex})));assert.equal(worked.length,186);assert.equal(new Set(worked.map(x=>x.ex.id)).size,worked.length);for(const {id,l,ex} of worked){assert(l.sections.some(s=>s[0]===ex.section));assert(ex.prompt&&ex.answer&&ex.check&&ex.mistake);assert(ex.steps.length>=4&&ex.steps.every(s=>s.length===2&&s.every(Boolean)));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('data-example="'+ex.id+'"'));assert(dom.innerHTML.includes('途中式・考え方を確認する'));}assert.equal(Math.ceil(400000/300),1334);assert.equal(40-8,32);console.log('PASS: anchored worked examples and stepwise solution');
+const worked=Object.entries(lessons).flatMap(([id,l])=>(l.workedExamples??[]).map(ex=>({id,l,ex})));assert.equal(worked.length,193);assert.equal(new Set(worked.map(x=>x.ex.id)).size,worked.length);for(const {id,l,ex} of worked){assert(l.sections.some(s=>s[0]===ex.section));assert(ex.prompt&&ex.answer&&ex.check&&ex.mistake);assert(ex.steps.length>=4&&ex.steps.every(s=>s.length===2&&s.every(Boolean)));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('data-example="'+ex.id+'"'));assert(dom.innerHTML.includes('途中式・考え方を確認する'));}assert.equal(Math.ceil(400000/300),1334);assert.equal(40-8,32);console.log('PASS: anchored worked examples and stepwise solution');
 
 const rewritten=Object.entries(lessons).filter(([,l])=>l.readingPath);assert.equal(rewritten.length,173);for(const [id,l] of rewritten){const path=l.readingPath,heads=l.sections.map(s=>s[0]),ordered=path.phases.flatMap(g=>g.sections);assert.deepEqual([...ordered].sort(),[...heads].sort());assert.equal(new Set(ordered).size,heads.length);assert(l.textRevision.sections.every(h=>heads.includes(h)));assert(l.sections.every(s=>s[1].split('\n').length>=2));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('この章の学び方'));for(let i=0;i<heads.length;i++)assert(dom.innerHTML.includes('id="section-'+i+'"'));}console.log('PASS: reading paths, explicit body revisions, stable headings and anchors');
 
@@ -436,3 +436,11 @@ const audited24=curriculum.subjects.find(s=>s.id==='ops').officialGroups.flatMap
 assert.equal(10*2+8*3,44);assert.equal(Math.ceil((44+2-10-4)/10)*10,40);assert.equal(10+4+40-44,10);assert(Math.abs(50+.577*4-52.308)<1e-8);assert(Math.abs(2.114*4-8.456)<1e-8);assert.equal((450-360)*300/450,60);assert.equal(300-60,240);assert.equal(360-240,120);assert.equal(2*(2000+80*100)-(2000+100*100+1000),7000);
 run('state=blank();page="study";selected="ops";render()');assert(dom.innerHTML.includes('共通部品の集約・ロット制約を追加'));
 console.log('PASS: operations scope evidence and advanced calculations');
+
+// 第25・26回：追加教材と監査台帳の回帰検査。
+const mgmtAudit26=curriculum.subjects.find(s=>s.id==='mgmt').officialGroups.flatMap(g=>g.auditItems);
+assert.equal(mgmtAudit26.length,82);assert(mgmtAudit26.every(x=>x.evidence?.length&&x.auditNote));
+for(const id of ['mgmt-05','mgmt-06','mgmt-11','mgmt-communication']){assert(lessons[id].questions.some(q=>q.id===id+'-q-r25'));assert(lessons[id].workedExamples.some(x=>x.id===id+'-ex-r25'&&x.steps.length>=4));}
+for(const id of ['mgmt-leadership','mgmt-brand','mgmt-pricing']){assert(lessons[id].questions.some(q=>q.id===id+'-q-r26'));assert(lessons[id].workedExamples.some(x=>x.id===id+'-ex-r26'&&x.steps.length>=4));}
+assert(Math.abs(.8*.9-.72)<1e-9);assert(Math.abs(.4*5+.6*2-3.2)<1e-9);assert(Math.abs(.4*3+.6*4-3.6)<1e-9);assert.equal((150+80-200)*500-20000,-5000);assert.equal(1000+500-1300,200);
+console.log('PASS: management theory audit coverage, new lessons and worked examples');
