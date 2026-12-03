@@ -234,8 +234,8 @@ assert(!Object.keys(secondLessons).some(id=>Object.hasOwn(baseLessons,id)||Objec
 for(const sub of curriculum.subjects.filter(s=>s.stage===2)){assert(sub.topics.every(t=>lessons[t.id]));const qs=sub.topics.flatMap(t=>lessons[t.id].questions);for(const i of [0,1,2,3])assert.equal(qs.filter(q=>q.answer===i).length,7+Number(i===({'case1':1,'case2':2,'case3':3,'case4':0}[sub.id])));for(const t of sub.topics){const l=lessons[t.id];assert(l.writtenDrill.prompt&&l.writtenDrill.model&&l.writtenDrill.review);assert(l.sources.length>=3);for(const q of l.questions)assert.equal(new Set(q.options).size,4);run('state=blank();page="study";selected='+JSON.stringify(t.id)+';render()');assert(dom.innerHTML.includes('記述ミニ演習'));assert(dom.innerHTML.includes('解答例と見直し観点'))}}
 assert.equal(Object.keys(secondLessons).length,28);
 assert(topics.every(t=>lessons[t.id]));
-assert.equal(questions.length,1062);
-assert.equal(Object.values(lessons).reduce((n,l)=>n+l.sections.length,0),1443);
+assert.equal(questions.length,1069);
+assert.equal(Object.values(lessons).reduce((n,l)=>n+l.sections.length,0),1450);
 assert(Math.abs(-200+[1,2,3].reduce((s,t)=>s+80/1.05**t,0)-17.86)<0.01);
 assert(Math.abs(-200+[1,2,3].reduce((s,t)=>s+65/1.05**t,0)+22.99)<0.01);
 console.log('PASS: case I–IV curriculum and writing drills');
@@ -274,7 +274,7 @@ assert.equal(4*25/25,4);assert.equal((.9**20*100).toFixed(1),'12.2');assert.equa
 
 assert.equal(partialAudit.length,296);assert.equal(8000*.5*.25,1000);assert.equal(35/(80-10),.5);assert(Math.abs(1/(1-.8)-1-4)<1e-9);assert.equal(1/(.2+.8/4),2.5);assert.equal(100+200-80,220);assert.equal(1000*.8,800);assert.equal(Math.min(300*10,2000),2000);assert.equal((162-150)/(120-100),.6);assert(Math.abs(120/(1-1/3)-180)<1e-9);console.log('PASS: legal boundaries, IT worked examples, SME policy examples');
 
-const worked=Object.entries(lessons).flatMap(([id,l])=>(l.workedExamples??[]).map(ex=>({id,l,ex})));assert.equal(worked.length,212);assert.equal(new Set(worked.map(x=>x.ex.id)).size,worked.length);for(const {id,l,ex} of worked){assert(l.sections.some(s=>s[0]===ex.section));assert(ex.prompt&&ex.answer&&ex.check&&ex.mistake);assert(ex.steps.length>=4&&ex.steps.every(s=>s.length===2&&s.every(Boolean)));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('data-example="'+ex.id+'"'));assert(dom.innerHTML.includes('途中式・考え方を確認する'));}assert.equal(Math.ceil(400000/300),1334);assert.equal(40-8,32);console.log('PASS: anchored worked examples and stepwise solution');
+const worked=Object.entries(lessons).flatMap(([id,l])=>(l.workedExamples??[]).map(ex=>({id,l,ex})));assert.equal(worked.length,219);assert.equal(new Set(worked.map(x=>x.ex.id)).size,worked.length);for(const {id,l,ex} of worked){assert(l.sections.some(s=>s[0]===ex.section));assert(ex.prompt&&ex.answer&&ex.check&&ex.mistake);assert(ex.steps.length>=4&&ex.steps.every(s=>s.length===2&&s.every(Boolean)));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('data-example="'+ex.id+'"'));assert(dom.innerHTML.includes('途中式・考え方を確認する'));}assert.equal(Math.ceil(400000/300),1334);assert.equal(40-8,32);console.log('PASS: anchored worked examples and stepwise solution');
 
 const rewritten=Object.entries(lessons).filter(([,l])=>l.readingPath);assert.equal(rewritten.length,173);for(const [id,l] of rewritten){const path=l.readingPath,heads=l.sections.map(s=>s[0]),ordered=path.phases.flatMap(g=>g.sections);assert.deepEqual([...ordered].sort(),[...heads].sort());assert.equal(new Set(ordered).size,heads.length);assert(l.textRevision.sections.every(h=>heads.includes(h)));assert(l.sections.every(s=>s[1].split('\n').length>=2));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('この章の学び方'));for(let i=0;i<heads.length;i++)assert(dom.innerHTML.includes('id="section-'+i+'"'));}console.log('PASS: reading paths, explicit body revisions, stable headings and anchors');
 
@@ -474,3 +474,7 @@ assert.equal(0.6*240-0.4*60,120);assert.equal(Math.sqrt(0.6*120**2+0.4*180**2).t
 // R35: balanced integrated practice and incremental profit.
 for(const subject of ['case1','case2','case3','case4'])assert.equal(cases.filter(c=>c.kind==='integrated'&&c.subject===subject).length,2);
 assert.equal(18-7-3-2,6);
+
+// R36: applied concepts and quantitative cross-checks.
+for(const id of ["fin-irr","fin-mix","mgmt-research","ops-pert","ops-ie","it-03","econ-05"]){assert(lessons[id].questions.some(q=>q.id===id+'-q-r36'));assert(lessons[id].workedExamples.some(x=>x.id===id+'-ex-r36'));}
+assert.equal((210/(1/1.1+1/1.1**2)).toFixed(2),'121.00');assert.equal((300/(1/1.1+1/1.1**2+1/1.1**3)).toFixed(2),'120.63');let r36best=-Infinity;for(let a=0;a<=7;a++)for(let b=0;b<=7;b++)if(2*a+b<=7&&a+2*b<=7)r36best=Math.max(r36best,5*a+4*b);assert.equal(r36best,19);assert.equal(Math.max(4+6,5+5),10);assert.equal(Math.max(3+6,4+5),9);assert.equal((3/9*100).toFixed(1),'33.3');assert.equal((6/9*100).toFixed(1),'66.7');assert.equal(100-40-20,40);assert.equal((40-20)*40,800);
