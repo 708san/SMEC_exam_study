@@ -272,7 +272,7 @@ run('state=blank();page="study";selected="econ";render()');assert(dom.innerHTML.
 
 assert.equal(4*25/25,4);assert.equal((.9**20*100).toFixed(1),'12.2');assert.equal(30*5+10*25,400);assert.equal((1200000-600000)/(3500-2000),400);assert.equal(21/(3*8),.875);console.log('PASS: management and operations examples');
 
-assert.equal(partialAudit.length,234);assert.equal(8000*.5*.25,1000);assert.equal(35/(80-10),.5);assert(Math.abs(1/(1-.8)-1-4)<1e-9);assert.equal(1/(.2+.8/4),2.5);assert.equal(100+200-80,220);assert.equal(1000*.8,800);assert.equal(Math.min(300*10,2000),2000);assert.equal((162-150)/(120-100),.6);assert(Math.abs(120/(1-1/3)-180)<1e-9);console.log('PASS: legal boundaries, IT worked examples, SME policy examples');
+assert.equal(partialAudit.length,296);assert.equal(8000*.5*.25,1000);assert.equal(35/(80-10),.5);assert(Math.abs(1/(1-.8)-1-4)<1e-9);assert.equal(1/(.2+.8/4),2.5);assert.equal(100+200-80,220);assert.equal(1000*.8,800);assert.equal(Math.min(300*10,2000),2000);assert.equal((162-150)/(120-100),.6);assert(Math.abs(120/(1-1/3)-180)<1e-9);console.log('PASS: legal boundaries, IT worked examples, SME policy examples');
 
 const worked=Object.entries(lessons).flatMap(([id,l])=>(l.workedExamples??[]).map(ex=>({id,l,ex})));assert.equal(worked.length,193);assert.equal(new Set(worked.map(x=>x.ex.id)).size,worked.length);for(const {id,l,ex} of worked){assert(l.sections.some(s=>s[0]===ex.section));assert(ex.prompt&&ex.answer&&ex.check&&ex.mistake);assert(ex.steps.length>=4&&ex.steps.every(s=>s.length===2&&s.every(Boolean)));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('data-example="'+ex.id+'"'));assert(dom.innerHTML.includes('途中式・考え方を確認する'));}assert.equal(Math.ceil(400000/300),1334);assert.equal(40-8,32);console.log('PASS: anchored worked examples and stepwise solution');
 
@@ -444,3 +444,8 @@ for(const id of ['mgmt-05','mgmt-06','mgmt-11','mgmt-communication']){assert(les
 for(const id of ['mgmt-leadership','mgmt-brand','mgmt-pricing']){assert(lessons[id].questions.some(q=>q.id===id+'-q-r26'));assert(lessons[id].workedExamples.some(x=>x.id===id+'-ex-r26'&&x.steps.length>=4));}
 assert(Math.abs(.8*.9-.72)<1e-9);assert(Math.abs(.4*5+.6*2-3.2)<1e-9);assert(Math.abs(.4*3+.6*4-3.6)<1e-9);assert.equal((150+80-200)*500-20000,-5000);assert.equal(1000+500-1300,200);
 console.log('PASS: management theory audit coverage, new lessons and worked examples');
+
+// 第27回：全一次細目の対応先・証拠・監査注記を検証する。
+assert(audit.every(x=>x.evidence?.length&&x.auditNote&&x.status.includes('独立監査待ち')));
+for(const [id,count] of [['law',28],['it',34],['sme',23]]){const items=curriculum.subjects.find(s=>s.id===id).officialGroups.flatMap(g=>g.auditItems);assert.equal(items.length,count);assert(items.every(x=>x.evidence?.length));}
+console.log('PASS: all 296 primary audit items have candidate lesson evidence and audit notes');
