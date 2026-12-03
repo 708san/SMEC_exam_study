@@ -201,7 +201,7 @@ assert.equal(itSubject.officialGroups.length,12);
 assert.equal(itSubject.topics.length,16);
 assert(itSubject.topics.every(t=>lessons[t.id]),'missing IT lesson');
 const itQs=itSubject.topics.flatMap(t=>lessons[t.id].questions);
-assert.equal(itQs.length,130);
+assert.equal(itQs.length,132);
 const itPositions=[0,1,2,3].map(i=>itQs.filter(q=>q.answer===i).length);
 assert(Math.max(...itPositions)-Math.min(...itPositions)<=1,'IT answer position bias');
 for(const t of itSubject.topics){const l=lessons[t.id];assert(l.sections.length>=8,t.id+' depth');assert(l.questions.length>=6,t.id+' exercises');for(const q of l.questions){assert.equal(new Set(q.options).size,q.options.length,q.id+' duplicate options');assert(q.explanations.every(e=>e.trim()),q.id+' missing rationale')}}
@@ -219,8 +219,8 @@ assert.equal(sme.officialGroups.length,5);
 assert(sme.topics.every(t=>lessons[t.id]));
 assert(curriculum.subjects.filter(s=>s.stage===1).every(s=>s.topics.every(t=>lessons[t.id])));
 const smeQs=sme.topics.flatMap(t=>lessons[t.id].questions);
-assert.equal(smeQs.length,92);
-for(const i of [0,1,2,3])assert.equal(smeQs.filter(q=>q.answer===i).length,23);
+assert.equal(smeQs.length,96);
+for(const i of [0,1,2,3])assert.equal(smeQs.filter(q=>q.answer===i).length,24);
 assert(new Set(sme.topics.map(t=>lessons[t.id].questions.slice(0,4).map(q=>q.answer).join(','))).size>=8,'predictable correct positions');
 for(const t of sme.topics){const l=lessons[t.id];assert(l.sections.length>=8);assert(l.sources.length>=1);assert(l.questions.length>=4);for(const q of l.questions){assert.equal(new Set(q.options).size,4);assert(q.explanations.every(e=>e.trim()))}}
 run('state=blank();page="study";selected="sme";render()');
@@ -234,8 +234,8 @@ assert(!Object.keys(secondLessons).some(id=>Object.hasOwn(baseLessons,id)||Objec
 for(const sub of curriculum.subjects.filter(s=>s.stage===2)){assert(sub.topics.every(t=>lessons[t.id]));const qs=sub.topics.flatMap(t=>lessons[t.id].questions);for(const i of [0,1,2,3])assert.equal(qs.filter(q=>q.answer===i).length,7);for(const t of sub.topics){const l=lessons[t.id];assert(l.writtenDrill.prompt&&l.writtenDrill.model&&l.writtenDrill.review);assert(l.sources.length>=3);for(const q of l.questions)assert.equal(new Set(q.options).size,4);run('state=blank();page="study";selected='+JSON.stringify(t.id)+';render()');assert(dom.innerHTML.includes('記述ミニ演習'));assert(dom.innerHTML.includes('解答例と見直し観点'))}}
 assert.equal(Object.keys(secondLessons).length,28);
 assert(topics.every(t=>lessons[t.id]));
-assert.equal(questions.length,1047);
-assert.equal(Object.values(lessons).reduce((n,l)=>n+l.sections.length,0),1428);
+assert.equal(questions.length,1053);
+assert.equal(Object.values(lessons).reduce((n,l)=>n+l.sections.length,0),1434);
 assert(Math.abs(-200+[1,2,3].reduce((s,t)=>s+80/1.05**t,0)-17.86)<0.01);
 assert(Math.abs(-200+[1,2,3].reduce((s,t)=>s+65/1.05**t,0)+22.99)<0.01);
 console.log('PASS: case I–IV curriculum and writing drills');
@@ -274,7 +274,7 @@ assert.equal(4*25/25,4);assert.equal((.9**20*100).toFixed(1),'12.2');assert.equa
 
 assert.equal(partialAudit.length,296);assert.equal(8000*.5*.25,1000);assert.equal(35/(80-10),.5);assert(Math.abs(1/(1-.8)-1-4)<1e-9);assert.equal(1/(.2+.8/4),2.5);assert.equal(100+200-80,220);assert.equal(1000*.8,800);assert.equal(Math.min(300*10,2000),2000);assert.equal((162-150)/(120-100),.6);assert(Math.abs(120/(1-1/3)-180)<1e-9);console.log('PASS: legal boundaries, IT worked examples, SME policy examples');
 
-const worked=Object.entries(lessons).flatMap(([id,l])=>(l.workedExamples??[]).map(ex=>({id,l,ex})));assert.equal(worked.length,197);assert.equal(new Set(worked.map(x=>x.ex.id)).size,worked.length);for(const {id,l,ex} of worked){assert(l.sections.some(s=>s[0]===ex.section));assert(ex.prompt&&ex.answer&&ex.check&&ex.mistake);assert(ex.steps.length>=4&&ex.steps.every(s=>s.length===2&&s.every(Boolean)));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('data-example="'+ex.id+'"'));assert(dom.innerHTML.includes('途中式・考え方を確認する'));}assert.equal(Math.ceil(400000/300),1334);assert.equal(40-8,32);console.log('PASS: anchored worked examples and stepwise solution');
+const worked=Object.entries(lessons).flatMap(([id,l])=>(l.workedExamples??[]).map(ex=>({id,l,ex})));assert.equal(worked.length,203);assert.equal(new Set(worked.map(x=>x.ex.id)).size,worked.length);for(const {id,l,ex} of worked){assert(l.sections.some(s=>s[0]===ex.section));assert(ex.prompt&&ex.answer&&ex.check&&ex.mistake);assert(ex.steps.length>=4&&ex.steps.every(s=>s.length===2&&s.every(Boolean)));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('data-example="'+ex.id+'"'));assert(dom.innerHTML.includes('途中式・考え方を確認する'));}assert.equal(Math.ceil(400000/300),1334);assert.equal(40-8,32);console.log('PASS: anchored worked examples and stepwise solution');
 
 const rewritten=Object.entries(lessons).filter(([,l])=>l.readingPath);assert.equal(rewritten.length,173);for(const [id,l] of rewritten){const path=l.readingPath,heads=l.sections.map(s=>s[0]),ordered=path.phases.flatMap(g=>g.sections);assert.deepEqual([...ordered].sort(),[...heads].sort());assert.equal(new Set(ordered).size,heads.length);assert(l.textRevision.sections.every(h=>heads.includes(h)));assert(l.sections.every(s=>s[1].split('\n').length>=2));run('state=blank();page="study";selected='+JSON.stringify(id)+';render()');assert(dom.innerHTML.includes('この章の学び方'));for(let i=0;i<heads.length;i++)assert(dom.innerHTML.includes('id="section-'+i+'"'));}console.log('PASS: reading paths, explicit body revisions, stable headings and anchors');
 
@@ -454,3 +454,7 @@ console.log('PASS: all 296 primary audit items have candidate lesson evidence an
 for(const id of ['law-international-contract','law-license','it-03','it-business-systems']){const l=lessons[id];assert(l.questions.some(q=>q.id===id+'-q-r28'));assert(l.workedExamples.some(x=>x.id===id+'-ex-r28'&&x.steps.length>=4));}
 assert.equal((20+30)/(100+300),.125);assert.notEqual((20+10)/2,12.5);
 console.log('PASS: contract, licensing, isolation and analytical aggregation examples');
+
+// 第30回：統計の読解と情報投資の複合計算。
+for(const id of ['sme-02','sme-03','sme-environment','sme-07','it-performance','it-procurement']){const l=lessons[id];assert(l.questions.some(q=>q.id===id+'-q-r30'));assert(l.workedExamples.some(x=>x.id===id+'-ex-r30'&&x.steps.length>=4));}
+assert.equal(200/800*100-200/1000*100,5);assert.equal((30-20)/500,.02);assert.equal(30000/(1050-800),120);assert.equal(((440/1800)/(400/2000)-1).toFixed(3),'0.222');assert.equal(((1-.01**2)*.98).toFixed(6),'0.979902');assert.equal((8760*(1-.979902)).toFixed(2),'176.06');const ann30=[1,2,3].reduce((a,n)=>a+1/1.1**n,0);assert.equal((200+60*ann30).toFixed(2),'349.21');assert.equal((50+120*ann30).toFixed(2),'348.42');console.log('PASS: SME ratios, productivity, availability and discounted lifecycle cost');
