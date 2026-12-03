@@ -1,0 +1,4209 @@
+{
+  "lessons": {
+    "econ-econometrics": {
+      "questions": [
+        "econ-econometrics-q1",
+        "econ-econometrics-q2",
+        "econ-econometrics-q3",
+        "econ-econometrics-q4",
+        "econ-econometrics-q5",
+        "econ-econometrics-q6",
+        "econ-econometrics-q7",
+        "econ-econometrics-q8"
+      ],
+      "sections": [
+        "名目値と実質値",
+        "GDPデフレーター",
+        "消費者物価指数（CPI）",
+        "雇用統計",
+        "景気動向指数",
+        "名目賃金・実質賃金・金利",
+        "景気動向指数：DIとCIを読み分ける",
+        "国民経済計算と経済統計を選ぶ",
+        "実際のGDP統計の読解：2026年11月16日公表の速報",
+        "国内・海外の経済事情を把握する資料"
+      ],
+      "examples": [
+        "econ-econometrics-ex1"
+      ]
+    },
+    "econ-08": {
+      "questions": [
+        "econ-08-q1",
+        "econ-08-q2",
+        "econ-08-q3",
+        "econ-08-q4",
+        "econ-08-q5",
+        "econ-08-q6",
+        "econ-08-q7"
+      ],
+      "sections": [
+        "貨幣の機能",
+        "貨幣需要",
+        "単純モデルで金利を求める",
+        "信用創造の単純モデル",
+        "金融政策の波及",
+        "貨幣数量説と流動性の罠",
+        "マネーストックの分類と銀行預金",
+        "現金保有・準備を含む貨幣乗数",
+        "債券価格・金利と金融政策"
+      ],
+      "examples": [
+        "econ-08-ex1"
+      ]
+    },
+    "econ-02": {
+      "questions": [
+        "econ-02-q1",
+        "econ-02-q2",
+        "econ-02-q3",
+        "econ-02-q4",
+        "econ-02-q5",
+        "econ-02-q6",
+        "econ-02-q7",
+        "econ-02-q8"
+      ],
+      "sections": [
+        "選択には制約がある",
+        "効用と無差別曲線",
+        "限界代替率（MRS）",
+        "具体的な最適消費",
+        "所得効果・代替効果",
+        "需要曲線へのつながり",
+        "価格変化を三つの消費点で理解する",
+        "需要の種類と端点解",
+        "異時点間の消費：今日と将来の選択",
+        "現物給付・補助金と予算集合"
+      ],
+      "examples": [
+        "econ-02-ex1"
+      ]
+    },
+    "econ-03": {
+      "questions": [
+        "econ-03-q1",
+        "econ-03-q2",
+        "econ-03-q3",
+        "econ-03-q4",
+        "econ-03-q5",
+        "econ-03-q6"
+      ],
+      "sections": [
+        "投入から産出へ",
+        "限界生産力逓減と規模の経済",
+        "費用曲線",
+        "完全競争企業の選択",
+        "操業停止と退出",
+        "等量曲線と費用最小化",
+        "等量曲線と等費用線の数値演習",
+        "費用曲線と供給の導出"
+      ],
+      "examples": [
+        "econ-03-ex1"
+      ]
+    },
+    "econ-05": {
+      "questions": [
+        "econ-05-q1",
+        "econ-05-q2",
+        "econ-05-q3",
+        "econ-05-q4",
+        "econ-05-q5",
+        "econ-05-q6",
+        "econ-05-q7",
+        "econ-05-q8",
+        "econ-05-q-r36"
+      ],
+      "sections": [
+        "市場支配力",
+        "独占の数量・価格",
+        "完全競争との比較",
+        "寡占と戦略的行動",
+        "独占的競争",
+        "価格差別と規模・範囲",
+        "クールノー競争を反応曲線で解く",
+        "製品差別化と協調の利得",
+        "独占的競争の短期と長期を図で読む",
+        "自然独占・平均費用価格と限界費用価格",
+        "数量先導型競争と同時数量競争"
+      ],
+      "examples": [
+        "econ-05-ex1",
+        "econ-05-ex-r36"
+      ]
+    },
+    "econ-11": {
+      "questions": [
+        "econ-11-q1",
+        "econ-11-q2",
+        "econ-11-q3",
+        "econ-11-q4",
+        "econ-11-q5",
+        "econ-11-audit-20261203-q1"
+      ],
+      "sections": [
+        "為替レートの読み方",
+        "実質為替レート",
+        "国際収支",
+        "金利と資本移動",
+        "国際金融のトリレンマ",
+        "開放経済の政策",
+        "マンデル＝フレミング：政策の四つの組合せ",
+        "開放経済モデルを連立方程式で解く"
+      ],
+      "examples": [
+        "econ-11-ex1",
+        "econ-11-audit-20261203-ex1"
+      ]
+    },
+    "econ-trade": {
+      "questions": [
+        "econ-trade-q1",
+        "econ-trade-q2",
+        "econ-trade-q3",
+        "econ-trade-q4",
+        "econ-trade-q5",
+        "econ-trade-q6"
+      ],
+      "sections": [
+        "絶対優位と比較優位",
+        "二国二財の例",
+        "生産可能性フロンティア",
+        "関税の影響",
+        "輸入数量制限",
+        "貿易理論と現実",
+        "関税の余剰を数値で追う",
+        "生産可能性フロンティアと限界変形率"
+      ],
+      "examples": [
+        "econ-trade-ex1"
+      ]
+    },
+    "econ-10": {
+      "questions": [
+        "econ-10-q1",
+        "econ-10-q2",
+        "econ-10-q3",
+        "econ-10-q4",
+        "econ-10-q5"
+      ],
+      "sections": [
+        "労働市場の基本",
+        "失業の分類",
+        "名目賃金と実質賃金",
+        "総需要・総供給（AD-AS）",
+        "フィリップス曲線",
+        "政策の選択",
+        "AD-ASをIS-LMからつなぐ"
+      ],
+      "examples": [
+        "econ-10-ex1"
+      ]
+    },
+    "econ-growth": {
+      "questions": [
+        "econ-growth-q1",
+        "econ-growth-q2",
+        "econ-growth-q3",
+        "econ-growth-q4",
+        "econ-growth-q5",
+        "econ-growth-q6",
+        "econ-growth-q7"
+      ],
+      "sections": [
+        "水準と成長率",
+        "資本蓄積と技術進歩",
+        "ソロー型成長モデル",
+        "景気循環の考え方",
+        "古典派とケインズ理論",
+        "マネタリズムと安定化政策",
+        "古典派・新古典派・ケインズ派を比較する",
+        "適応的期待と合理的期待",
+        "ソロー型成長と内生的成長の違い",
+        "成長会計：寄与度の分解"
+      ],
+      "examples": [
+        "econ-growth-ex1"
+      ]
+    },
+    "econ-distribution": {
+      "questions": [
+        "econ-distribution-q1",
+        "econ-distribution-q2",
+        "econ-distribution-q3",
+        "econ-distribution-q4",
+        "econ-distribution-q5",
+        "econ-distribution-q6",
+        "econ-distribution-q7"
+      ],
+      "sections": [
+        "所得はどう分配されるか",
+        "ローレンツ曲線",
+        "ジニ係数",
+        "税と所得移転",
+        "公平性の概念",
+        "再分配政策を比較する",
+        "要素市場での報酬と経済レント",
+        "社会厚生関数：ベンサムとロールズ",
+        "国際的な資本・労働移動と所得分配",
+        "最低賃金と労働市場の余剰"
+      ],
+      "examples": [
+        "econ-distribution-ex1"
+      ]
+    },
+    "fin-closing": {
+      "questions": [
+        "fin-closing-q1",
+        "fin-closing-q2",
+        "fin-closing-q3",
+        "fin-closing-q4",
+        "fin-closing-q5",
+        "fin-closing-q6",
+        "fin-closing-audit-20261203-q1"
+      ],
+      "sections": [
+        "決算の役割",
+        "経過勘定の四分類",
+        "減価償却",
+        "売上原価の整理",
+        "複数の決算整理を合算する",
+        "決算整理後の試算表",
+        "精算表で決算整理から財務諸表へ",
+        "精算表を借方・貸方の列で完成させる"
+      ],
+      "examples": [
+        "fin-closing-ex1",
+        "fin-closing-audit-20261203-ex1"
+      ]
+    },
+    "fin-cost": {
+      "questions": [
+        "fin-cost-q1",
+        "fin-cost-q2",
+        "fin-cost-q3",
+        "fin-cost-q4",
+        "fin-cost-q5",
+        "fin-cost-q6"
+      ],
+      "sections": [
+        "原価を知る目的",
+        "直接費と間接費",
+        "製造間接費の配賦",
+        "仕掛品と製品の流れ",
+        "個別原価計算と総合原価計算",
+        "次の単元への接続",
+        "部門別原価計算と配賦基準",
+        "活動基準原価計算（ABC）"
+      ],
+      "examples": [
+        "fin-cost-ex1"
+      ]
+    },
+    "fin-dividend": {
+      "questions": [
+        "fin-dividend-q1",
+        "fin-dividend-q2",
+        "fin-dividend-q3",
+        "fin-dividend-q4",
+        "fin-dividend-q5",
+        "fin-dividend-q6"
+      ],
+      "sections": [
+        "調達の二つの軸",
+        "負債による調達",
+        "株式による調達",
+        "配当と内部留保",
+        "株主還元の指標",
+        "配当政策の考え方",
+        "企業間信用と資金調達コスト",
+        "配当・自己株式と株主価値"
+      ],
+      "examples": [
+        "fin-dividend-ex1"
+      ]
+    },
+    "fin-portfolio": {
+      "questions": [
+        "fin-portfolio-q1",
+        "fin-portfolio-q2",
+        "fin-portfolio-q3",
+        "fin-portfolio-q4",
+        "fin-portfolio-q5",
+        "fin-portfolio-q6",
+        "fin-portfolio-audit-20261203-q1"
+      ],
+      "sections": [
+        "収益率は確定していない",
+        "期待値と分散",
+        "ポートフォリオの期待収益率",
+        "リスクは単純平均ではない",
+        "分散できるリスクとできないリスク",
+        "試験での注意",
+        "最小分散ポートフォリオを計算する",
+        "無リスク資産とトービンの分離定理",
+        "効率的集合から無リスク資産との最適組合せを求める"
+      ],
+      "examples": [
+        "fin-portfolio-ex1",
+        "fin-portfolio-audit-20261203-ex1"
+      ]
+    },
+    "fin-capm": {
+      "questions": [
+        "fin-capm-q1",
+        "fin-capm-q2",
+        "fin-capm-q3",
+        "fin-capm-q4",
+        "fin-capm-q5"
+      ],
+      "sections": [
+        "どのリスクに対して対価が支払われるか",
+        "ベータの意味",
+        "CAPMの式",
+        "証券市場線",
+        "効率的市場仮説",
+        "限界と企業財務への接続",
+        "市場モデルとCAPMの違い"
+      ],
+      "examples": [
+        "fin-capm-ex1"
+      ]
+    },
+    "fin-valuation": {
+      "questions": [
+        "fin-valuation-q1",
+        "fin-valuation-q2",
+        "fin-valuation-q3",
+        "fin-valuation-q4",
+        "fin-valuation-q5",
+        "fin-valuation-q6"
+      ],
+      "sections": [
+        "企業価値は帳簿価額と異なる",
+        "割引キャッシュフロー法（DCF）",
+        "継続価値",
+        "事業価値と株主価値",
+        "市場比較法",
+        "評価の限界",
+        "PER・PBR・配当割引を使い分ける",
+        "買収評価：資産・収益・市場の三方向"
+      ],
+      "examples": [
+        "fin-valuation-ex1"
+      ]
+    },
+    "fin-derivatives": {
+      "questions": [
+        "fin-derivatives-q1",
+        "fin-derivatives-q2",
+        "fin-derivatives-q3",
+        "fin-derivatives-q4",
+        "fin-derivatives-q5",
+        "fin-derivatives-q6",
+        "fin-derivatives-q7",
+        "fin-derivatives-q8"
+      ],
+      "sections": [
+        "将来の価格変動を管理する",
+        "先渡・先物",
+        "コール・プット",
+        "オプションの例",
+        "スワップ",
+        "ヘッジの目的と限界",
+        "オプションの損益を図の折れ線として理解する",
+        "金利スワップと通貨スワップ",
+        "オプション価格の本質的価値と時間価値",
+        "為替ヘッジの損益と残余リスク"
+      ],
+      "examples": [
+        "fin-derivatives-ex1"
+      ]
+    },
+    "mgmt-01": {
+      "questions": [
+        "mgmt-01-q1",
+        "mgmt-01-q2",
+        "mgmt-01-q3",
+        "mgmt-01-q4",
+        "mgmt-01-q5"
+      ],
+      "sections": [
+        "戦略は何を決めるのか",
+        "戦略の三階層",
+        "外部環境の分析",
+        "内部環境の分析",
+        "SWOTと戦略の組み立て",
+        "策定・実行・検証",
+        "コア能力と動的能力を比較する"
+      ],
+      "examples": []
+    },
+    "mgmt-06": {
+      "questions": [
+        "mgmt-06-q1",
+        "mgmt-06-q2",
+        "mgmt-06-q3",
+        "mgmt-06-q4",
+        "mgmt-06-q5",
+        "mgmt-06-q6",
+        "mgmt-06-q-r25"
+      ],
+      "sections": [
+        "限定された合理性",
+        "欲求段階説と二要因理論",
+        "期待理論",
+        "目標設定とフィードバック",
+        "内発的動機づけ",
+        "組織コミットメントとストレス",
+        "公平理論",
+        "職務特性モデル",
+        "認知バイアスと意思決定の改善",
+        "期待理論と職務設計をつなぐ"
+      ],
+      "examples": [
+        "mgmt-06-ex1",
+        "mgmt-06-ex-r25"
+      ]
+    },
+    "mgmt-brand": {
+      "questions": [
+        "mgmt-brand-q1",
+        "mgmt-brand-q2",
+        "mgmt-brand-q3",
+        "mgmt-brand-q4",
+        "mgmt-brand-q5",
+        "mgmt-brand-q6",
+        "mgmt-brand-q7",
+        "mgmt-brand-q8",
+        "mgmt-brand-q9",
+        "mgmt-brand-q-r26"
+      ],
+      "sections": [
+        "製品の三層",
+        "製品ミックス",
+        "製品ライフサイクル（PLC）",
+        "普及モデル・先発と後発",
+        "新製品開発の段階",
+        "ブランドの役割と資産",
+        "ブランド体系と拡張",
+        "顧客経験とカスタマージャーニー",
+        "新製品の定量的・定性的評価",
+        "包装・製品カテゴリー・売場での選択",
+        "製品寿命の延長・製品入替え",
+        "製品分類とブランド要素を結ぶ"
+      ],
+      "examples": [
+        "mgmt-brand-ex1",
+        "mgmt-brand-ex-r26"
+      ]
+    },
+    "mgmt-pricing": {
+      "questions": [
+        "mgmt-pricing-q1",
+        "mgmt-pricing-q2",
+        "mgmt-pricing-q3",
+        "mgmt-pricing-q4",
+        "mgmt-pricing-q5",
+        "mgmt-pricing-q6",
+        "mgmt-pricing-q7",
+        "mgmt-pricing-q-r26",
+        "mgmt-pricing-q-r26b"
+      ],
+      "sections": [
+        "価格は価値と利益を結ぶ",
+        "費用・競争・需要に基づく価格",
+        "新製品と製品ラインの価格",
+        "参照価格と文脈効果",
+        "価格弾力性と売上",
+        "値下げの利益計算",
+        "デジタル時代の価格",
+        "施策の検証",
+        "参照価格・文脈効果とデジタル価格",
+        "内的参照価格と外的参照価格・価格関与"
+      ],
+      "examples": [
+        "mgmt-pricing-ex1",
+        "mgmt-pricing-ex2",
+        "mgmt-pricing-ex-r26"
+      ]
+    },
+    "ops-design": {
+      "questions": [
+        "ops-design-q1",
+        "ops-design-q2",
+        "ops-design-q3",
+        "ops-design-q4",
+        "ops-design-q5",
+        "ops-design-q6",
+        "ops-design-q7",
+        "ops-design-q8",
+        "ops-design-q9"
+      ],
+      "sections": [
+        "設計段階で決まる生産性",
+        "機能設計と標準化",
+        "VAとVE",
+        "価値の計算例",
+        "コンカレントエンジニアリング",
+        "生産技術と自動化",
+        "循環型生産・3R・LCA",
+        "環境管理の判断",
+        "材料と加工法を製品要求から選択する",
+        "工作機械と加工方法",
+        "誤操作防止と故障時安全"
+      ],
+      "examples": [
+        "ops-design-ex1"
+      ]
+    },
+    "ops-03": {
+      "questions": [
+        "ops-03-q1",
+        "ops-03-q2",
+        "ops-03-q3",
+        "ops-03-q4",
+        "ops-03-q5",
+        "ops-03-q6",
+        "ops-03-q7"
+      ],
+      "sections": [
+        "計画と統制の関係",
+        "現品管理",
+        "進捗管理",
+        "余力管理と稼働率",
+        "差立てと優先順位",
+        "差立ての計算例",
+        "プッシュとプル",
+        "異常対応のサイクル",
+        "製番管理・オーダーエントリー・座席予約型"
+      ],
+      "examples": [
+        "ops-03-ex1"
+      ]
+    },
+    "ops-merch": {
+      "questions": [
+        "ops-merch-q1",
+        "ops-merch-q2",
+        "ops-merch-q3",
+        "ops-merch-q4",
+        "ops-merch-q5",
+        "ops-merch-q6",
+        "ops-merch-q7"
+      ],
+      "sections": [
+        "品揃えを設計する",
+        "仕入先と仕入形態",
+        "売場レイアウトと動線",
+        "VMDと棚割り",
+        "照明と色彩",
+        "価格・値下げの政策",
+        "販売促進と売場の評価",
+        "事例で考える",
+        "値入率・値下率・粗利益率の違い"
+      ],
+      "examples": [
+        "ops-merch-ex1"
+      ]
+    },
+    "ops-codes": {
+      "questions": [
+        "ops-codes-q1",
+        "ops-codes-q2",
+        "ops-codes-q3",
+        "ops-codes-q4",
+        "ops-codes-q5",
+        "ops-codes-q6",
+        "ops-codes-q7"
+      ],
+      "sections": [
+        "識別コードと読取手段",
+        "GTINとJAN",
+        "JAN検査数字の計算",
+        "商品コード以外の識別",
+        "GS1-128と二次元シンボル",
+        "RFIDと電子タグ",
+        "トレーサビリティ",
+        "回収への応用",
+        "識別子と流通データ交換"
+      ],
+      "examples": [
+        "ops-codes-ex1"
+      ]
+    },
+    "law-01": {
+      "questions": [
+        "law-01-q1",
+        "law-01-q2",
+        "law-01-q3",
+        "law-01-q4",
+        "law-01-q5",
+        "law-01-q6",
+        "law-01-q7",
+        "law-01-q8"
+      ],
+      "sections": [
+        "民法が扱う関係",
+        "契約の成立と方式（522条）",
+        "意思表示の瑕疵",
+        "代理の仕組み",
+        "債務不履行と解除",
+        "売買と契約不適合",
+        "消滅時効（166条）",
+        "契約実務の読み方",
+        "売買・請負・委任・賃貸借を比較する",
+        "債務不履行と危険負担の区別"
+      ],
+      "examples": [
+        "law-01-ex1"
+      ]
+    },
+    "law-06": {
+      "questions": [
+        "law-06-q1",
+        "law-06-q2",
+        "law-06-q3",
+        "law-06-q4",
+        "law-06-q5",
+        "law-06-q6",
+        "law-06-q7",
+        "law-06-q8",
+        "law-06-q9",
+        "law-06-q10"
+      ],
+      "sections": [
+        "知的財産を保護する理由",
+        "特許の対象と要件",
+        "特許出願と権利期間",
+        "実用新案",
+        "意匠",
+        "商標",
+        "著作権と人格権",
+        "侵害への対処と権利制限",
+        "職務発明と権利の帰属",
+        "著作隣接権と著作者の権利",
+        "特許手続を四つの時計で整理する",
+        "登録後の見直し：異議と無効審判"
+      ],
+      "examples": [
+        "law-06-ex1"
+      ]
+    },
+    "it-01": {
+      "questions": [
+        "it-01-q1",
+        "it-01-q2",
+        "it-01-q3",
+        "it-01-q4",
+        "it-01-q5",
+        "it-01-q6",
+        "it-01-q7",
+        "it-01-q8",
+        "it-01-q9"
+      ],
+      "sections": [
+        "情報処理の全体像",
+        "プロセッサと命令",
+        "記憶階層",
+        "数値と容量",
+        "入出力装置とインターフェース",
+        "OSとファイルシステム",
+        "ソフトウェアの階層",
+        "経営上の選択",
+        "論理演算とビットマスク",
+        "符号付き整数・浮動小数点と誤差"
+      ],
+      "examples": [
+        "it-01-ex1"
+      ]
+    },
+    "it-02": {
+      "questions": [
+        "it-02-q1",
+        "it-02-q2",
+        "it-02-q3",
+        "it-02-q4",
+        "it-02-q5",
+        "it-02-q6",
+        "it-02-q7",
+        "it-02-q8"
+      ],
+      "sections": [
+        "ネットワークの目的",
+        "階層化の意味",
+        "機器とアドレス",
+        "名前解決と設定",
+        "TCPとUDP",
+        "アプリケーションのプロトコル",
+        "通信量の計算",
+        "企業での設計",
+        "IPv4アドレスとサブネット計算",
+        "無線LAN・通信機器とセキュリティ"
+      ],
+      "examples": [
+        "it-02-ex1"
+      ]
+    },
+    "it-03": {
+      "questions": [
+        "it-03-q1",
+        "it-03-q2",
+        "it-03-q3",
+        "it-03-q4",
+        "it-03-q5",
+        "it-03-q6",
+        "it-03-q7",
+        "it-03-q8",
+        "it-03-q9",
+        "it-03-q-r28",
+        "it-03-q-r36"
+      ],
+      "sections": [
+        "データベースが必要な理由",
+        "キーとER図",
+        "正規化の必要性",
+        "SQLの基本",
+        "結合と具体例",
+        "トランザクションとACID",
+        "索引とデータの種類",
+        "運用と設計",
+        "SQLの複合照会を読む",
+        "正規化を受注明細で理解する",
+        "同時実行と障害回復",
+        "同時実行の異常と分離レベル",
+        "外部結合と件数集計の落とし穴"
+      ],
+      "examples": [
+        "it-03-ex1",
+        "it-03-ex-r28",
+        "it-03-ex-r36"
+      ]
+    },
+    "it-statistics": {
+      "questions": [
+        "it-statistics-q1",
+        "it-statistics-q2",
+        "it-statistics-q3",
+        "it-statistics-q4",
+        "it-statistics-q5",
+        "it-statistics-q6",
+        "it-statistics-q7",
+        "it-statistics-q8",
+        "it-statistics-q9"
+      ],
+      "sections": [
+        "データから問いを作る",
+        "代表値と分布",
+        "確率と条件付き確率",
+        "期待値と意思決定木",
+        "相関と回帰",
+        "推定と検定",
+        "問題分析・意思決定手法",
+        "実務でのデータ活用",
+        "分布と標準化",
+        "標本平均の標準誤差と信頼区間",
+        "検定統計量と仮説の実務解釈"
+      ],
+      "examples": [
+        "it-statistics-ex1"
+      ]
+    },
+    "sme-02": {
+      "questions": [
+        "sme-02-q1",
+        "sme-02-q2",
+        "sme-02-q3",
+        "sme-02-q4",
+        "sme-02-q5",
+        "sme-02-q6",
+        "sme-02-q-r30"
+      ],
+      "sections": [
+        "白書の読み方",
+        "2026年版の論点",
+        "付加価値と労働生産性",
+        "計算例",
+        "賃上げの持続性",
+        "経営リテラシー",
+        "グラフの落とし穴",
+        "年度更新",
+        "2026年白書を章単位で学ぶ",
+        "図表の読解：分子・分母の分解",
+        "白書の図表を比較可能な数値に直す"
+      ],
+      "examples": [
+        "sme-02-ex1",
+        "sme-02-ex-r30"
+      ]
+    },
+    "sme-03": {
+      "questions": [
+        "sme-03-q1",
+        "sme-03-q2",
+        "sme-03-q3",
+        "sme-03-q4",
+        "sme-03-q5",
+        "sme-03-q6",
+        "sme-03-q7",
+        "sme-03-q8",
+        "sme-03-q9",
+        "sme-03-q10",
+        "sme-03-q-r30"
+      ],
+      "sections": [
+        "小規模企業白書の位置付け",
+        "経営資源の制約",
+        "地域需要と商圏",
+        "顧客理解と計画",
+        "デジタルの適用",
+        "持続的発展",
+        "支援の入口",
+        "白書の確認事項",
+        "小規模事業の連携と経営リテラシー",
+        "開業率・廃業率の読み方",
+        "白書の実数：2024年度開業率・廃業率",
+        "開廃業率と企業の動態を区別する"
+      ],
+      "examples": [
+        "sme-03-ex1",
+        "sme-03-ex-r30"
+      ]
+    },
+    "fin-tax": {
+      "questions": [
+        "fin-tax-q1",
+        "fin-tax-q2",
+        "fin-tax-q3",
+        "fin-tax-q4",
+        "fin-tax-q5",
+        "fin-tax-q6"
+      ],
+      "sections": [
+        "利益と課税所得は同じとは限らない",
+        "課税所得の簡略例",
+        "永久差異と一時差異",
+        "繰延税金資産の例",
+        "繰延税金負債の例",
+        "年度別更新の必要性",
+        "令和8年の法人税率を条件付きで計算する",
+        "防衛特別法人税と通常の法人税を区別する"
+      ],
+      "examples": [
+        "fin-tax-ex1"
+      ]
+    },
+    "mgmt-leadership": {
+      "questions": [
+        "mgmt-leadership-q1",
+        "mgmt-leadership-q2",
+        "mgmt-leadership-q3",
+        "mgmt-leadership-q4",
+        "mgmt-leadership-q5",
+        "mgmt-leadership-q6",
+        "mgmt-leadership-q7",
+        "mgmt-leadership-q8",
+        "mgmt-leadership-q-r26"
+      ],
+      "sections": [
+        "リーダーと管理者",
+        "特性論と行動論",
+        "状況適合理論",
+        "パス・ゴール理論と状況対応型",
+        "交換型と変革型",
+        "権力の源泉と政治的行動",
+        "対立のマネジメント",
+        "集団の判断と心理的安全性",
+        "小集団活動・品質改善と集団の学習",
+        "集団間・個人間の対立を選択的に管理する",
+        "集団思考・集団極性化・社会的手抜きの区別"
+      ],
+      "examples": [
+        "mgmt-leadership-ex1",
+        "mgmt-leadership-ex-r26"
+      ]
+    },
+    "it-06": {
+      "questions": [
+        "it-06-q1",
+        "it-06-q2",
+        "it-06-q3",
+        "it-06-q4",
+        "it-06-q5",
+        "it-06-q6",
+        "it-06-q7",
+        "it-06-q8",
+        "it-06-q9",
+        "it-06-q10"
+      ],
+      "sections": [
+        "経営戦略から情報戦略へ",
+        "DXとデジタル化",
+        "BPRと業務分析",
+        "EAと全体構成",
+        "情報投資のポートフォリオ",
+        "成果指標とロードマップ",
+        "ビジネスモデルとプラットフォーム",
+        "中小企業の導入判断",
+        "情報化社会と技術標準化",
+        "デジタルプラットフォームと社会課題"
+      ],
+      "examples": [
+        "it-06-ex1"
+      ]
+    },
+    "econ-01": {
+      "questions": [
+        "econ-01-q1",
+        "econ-01-q2",
+        "econ-01-q3",
+        "econ-01-q4",
+        "econ-01-q5",
+        "econ-01-q6"
+      ],
+      "sections": [
+        "なぜ生産額を足すだけではいけないか",
+        "GDP（国内総生産）",
+        "三面等価",
+        "GDPとGNI（国民総所得）",
+        "計算例",
+        "ストックとフロー",
+        "GDPに含まれる取引と含まれない取引",
+        "国内総生産から国民可処分所得へ"
+      ],
+      "examples": [
+        "econ-01-ex1"
+      ]
+    },
+    "econ-04": {
+      "questions": [
+        "econ-04-q1",
+        "econ-04-q2",
+        "econ-04-q3",
+        "econ-04-q4",
+        "econ-04-q5",
+        "econ-04-q6"
+      ],
+      "sections": [
+        "価格は行動を変える",
+        "均衡を求める",
+        "余剰と価格規制",
+        "弾力性",
+        "需要と供給をグラフで読む",
+        "余剰の計算と税",
+        "弾力性で売上への影響を予測する",
+        "均衡の安定性：ワルラスとマーシャル",
+        "弾力性と総支出を微分から理解する"
+      ],
+      "examples": [
+        "econ-04-ex1"
+      ]
+    },
+    "econ-07": {
+      "questions": [
+        "econ-07-q1",
+        "econ-07-q2",
+        "econ-07-q3",
+        "econ-07-q4",
+        "econ-07-q5",
+        "econ-07-q6"
+      ],
+      "sections": [
+        "需要不足で生産が決まるモデル",
+        "消費関数",
+        "均衡所得の導出",
+        "乗数効果",
+        "均衡財政乗数と開放経済",
+        "モデルの限界",
+        "貯蓄投資図と倹約のパラドックス",
+        "比例税・輸入を含む乗数を導く"
+      ],
+      "examples": [
+        "econ-07-ex1"
+      ]
+    },
+    "econ-09": {
+      "questions": [
+        "econ-09-q1",
+        "econ-09-q2",
+        "econ-09-q3",
+        "econ-09-q4",
+        "econ-09-q5",
+        "econ-09-q6",
+        "econ-09-q-r31"
+      ],
+      "sections": [
+        "二つの市場を結ぶ",
+        "IS曲線を導く",
+        "LM曲線を導く",
+        "同時均衡を解く",
+        "財政・金融政策",
+        "曲線の傾きと限界",
+        "IS-LMで政策の効き方を比較する",
+        "閉鎖経済から開放経済へのIS",
+        "財政政策と金融政策を同時に実施する"
+      ],
+      "examples": [
+        "econ-09-ex1",
+        "econ-09-ex2",
+        "econ-09-ex-r31"
+      ]
+    },
+    "econ-welfare": {
+      "questions": [
+        "econ-welfare-q1",
+        "econ-welfare-q2",
+        "econ-welfare-q3",
+        "econ-welfare-q4",
+        "econ-welfare-q5",
+        "econ-welfare-q6"
+      ],
+      "sections": [
+        "支払意思額と余剰",
+        "競争均衡の総余剰",
+        "価格規制の影響",
+        "単位税の計算",
+        "パレート効率性",
+        "政策への応用",
+        "補助金による市場均衡と社会的費用",
+        "価格上限と配給の問題"
+      ],
+      "examples": [
+        "econ-welfare-ex1",
+        "econ-welfare-ex2"
+      ]
+    },
+    "fin-statements": {
+      "questions": [
+        "fin-statements-q1",
+        "fin-statements-q2",
+        "fin-statements-q3",
+        "fin-statements-q4",
+        "fin-statements-q5",
+        "fin-statements-q6"
+      ],
+      "sections": [
+        "期間と時点の違い",
+        "利益の階段",
+        "資産と資金源",
+        "三表をつなぐ例",
+        "貸借対照表の分類を理解する",
+        "一つの取引が三表に与える影響",
+        "利益の使途と純資産",
+        "正常営業循環基準と一年基準",
+        "固定資産・投資の損益表示"
+      ],
+      "examples": []
+    },
+    "fin-bookkeeping": {
+      "questions": [
+        "fin-bookkeeping-q1",
+        "fin-bookkeeping-q2",
+        "fin-bookkeeping-q3",
+        "fin-bookkeeping-q4",
+        "fin-bookkeeping-q5",
+        "fin-bookkeeping-q6"
+      ],
+      "sections": [
+        "簿記は取引の二面を記録する",
+        "貸借対照表とのつながり",
+        "売買の例と発生主義",
+        "試算表と決算",
+        "まず勘定の種類を判定する",
+        "仕訳から残高へ：小さな店舗の1か月",
+        "期末に何を修正するか",
+        "税込・税抜経理の消費税仕訳",
+        "前払利息と借入元本"
+      ],
+      "examples": [
+        "fin-bookkeeping-ex1"
+      ]
+    },
+    "fin-analysis": {
+      "questions": [
+        "fin-analysis-q1",
+        "fin-analysis-q2",
+        "fin-analysis-q3",
+        "fin-analysis-q4",
+        "fin-analysis-q5"
+      ],
+      "sections": [
+        "比率は比較するための道具",
+        "収益性を分解する",
+        "安全性",
+        "診断の考え方",
+        "自己資本利益率の分解",
+        "効率性と資金拘束",
+        "二次答案の組み立て方",
+        "固定比率と固定長期適合率"
+      ],
+      "examples": [
+        "fin-analysis-ex1"
+      ]
+    },
+    "fin-budget": {
+      "questions": [
+        "fin-budget-q1",
+        "fin-budget-q2",
+        "fin-budget-q3",
+        "fin-budget-q4",
+        "fin-budget-q5",
+        "fin-budget-q6",
+        "fin-budget-audit-20261203-q1"
+      ],
+      "sections": [
+        "予算を作る意味",
+        "標準原価",
+        "材料費差異の分解",
+        "労務費差異",
+        "変動予算と固定費",
+        "管理にどう使うか",
+        "実際労務費を発生主義で計算する",
+        "責任会計と管理可能利益",
+        "製造間接費差異の三分法を数値で理解する"
+      ],
+      "examples": [
+        "fin-budget-ex1",
+        "fin-budget-audit-20261203-ex1"
+      ]
+    },
+    "fin-mix": {
+      "questions": [
+        "fin-mix-q1",
+        "fin-mix-q2",
+        "fin-mix-q3",
+        "fin-mix-q4",
+        "fin-mix-q5",
+        "fin-mix-q6",
+        "fin-mix-q-r36"
+      ],
+      "sections": [
+        "何を最大化するのか",
+        "制約資源当たりの限界利益",
+        "数値例",
+        "追加注文の判断",
+        "内製か外注か",
+        "複数制約の場合",
+        "複数制約の線形計画を手で解く",
+        "機会原価と埋没原価の実例",
+        "複数制約と整数解の違い"
+      ],
+      "examples": [
+        "fin-mix-ex1",
+        "fin-mix-ex2",
+        "fin-mix-ex-r36"
+      ]
+    },
+    "fin-investment": {
+      "questions": [
+        "fin-investment-q1",
+        "fin-investment-q2",
+        "fin-investment-q3",
+        "fin-investment-q4",
+        "fin-investment-q5",
+        "fin-investment-q6",
+        "fin-investment-q-r31"
+      ],
+      "sections": [
+        "時間価値",
+        "正味現在価値（NPV: Net Present Value）",
+        "計算例",
+        "利益とキャッシュフローの違い",
+        "年ごとの資金の動きを書き出す",
+        "最終年と税引後売却額",
+        "比較の前提と感度分析",
+        "税引後キャッシュフローの二つの式",
+        "年金現価係数と異なる耐用年数",
+        "投資の損益分岐となる年間現金収支"
+      ],
+      "examples": [
+        "fin-investment-ex1",
+        "fin-investment-ex-r31"
+      ]
+    },
+    "fin-working-capital": {
+      "questions": [
+        "fin-working-capital-q1",
+        "fin-working-capital-q2",
+        "fin-working-capital-q3",
+        "fin-working-capital-q4",
+        "fin-working-capital-q5",
+        "fin-working-capital-q6",
+        "fin-working-capital-q-r31"
+      ],
+      "sections": [
+        "なぜ成長が資金不足を生むのか",
+        "営業運転資本",
+        "現金化期間",
+        "月次資金繰り表",
+        "資金不足の対処",
+        "二次試験との関連",
+        "月次資金繰り表を連続して作る",
+        "資金繰りの改善と利益への影響",
+        "成長による運転資本増加と資金調達"
+      ],
+      "examples": [
+        "fin-working-capital-ex1",
+        "fin-working-capital-ex-r31"
+      ]
+    },
+    "fin-residual": {
+      "questions": [
+        "fin-residual-q1",
+        "fin-residual-q2",
+        "fin-residual-q3",
+        "fin-residual-q4",
+        "fin-residual-q5"
+      ],
+      "sections": [
+        "会計利益と資本の機会費用",
+        "残余利益モデル",
+        "株価キャッシュフロー倍率",
+        "マルチプル法",
+        "計算例",
+        "評価の比較と限界",
+        "残余利益モデルを期間別に計算する"
+      ],
+      "examples": [
+        "fin-residual-ex1"
+      ]
+    },
+    "mgmt-02": {
+      "questions": [
+        "mgmt-02-q1",
+        "mgmt-02-q2",
+        "mgmt-02-q3",
+        "mgmt-02-q4",
+        "mgmt-02-q5",
+        "mgmt-02-q6",
+        "mgmt-02-q7"
+      ],
+      "sections": [
+        "競争相手だけを見ない",
+        "競争の方法を選ぶ",
+        "価値連鎖と活動の整合",
+        "競争地位と注意点",
+        "外部環境と内部資源を結ぶ",
+        "小規模製造業での例",
+        "戦略の選択は組織と整合するか",
+        "業界標準とネットワーク効果",
+        "活動の整合とトレードオフ",
+        "ブルー・オーシャン戦略と四つのアクション"
+      ],
+      "examples": []
+    },
+    "mgmt-04": {
+      "questions": [
+        "mgmt-04-q1",
+        "mgmt-04-q2",
+        "mgmt-04-q3",
+        "mgmt-04-q4",
+        "mgmt-04-q5",
+        "mgmt-04-q6",
+        "mgmt-04-q7"
+      ],
+      "sections": [
+        "技術経営（MOT: Management of Technology）",
+        "イノベーションの分類",
+        "イノベーションのジレンマ",
+        "製品アーキテクチャー",
+        "オープンイノベーションと知財",
+        "新規事業の仮説検証",
+        "技術ロードマップとビジネスモデル",
+        "探索段階の経営判断",
+        "A-Uモデルと支配的デザイン",
+        "破壊的革新と資源配分"
+      ],
+      "examples": []
+    },
+    "mgmt-international": {
+      "questions": [
+        "mgmt-international-q1",
+        "mgmt-international-q2",
+        "mgmt-international-q3",
+        "mgmt-international-q4",
+        "mgmt-international-q5",
+        "mgmt-international-q6",
+        "mgmt-international-q7",
+        "mgmt-international-q8"
+      ],
+      "sections": [
+        "海外進出の意思決定",
+        "輸出と契約による進出",
+        "直接投資と所有形態",
+        "OLIパラダイム",
+        "統合と適応のジレンマ",
+        "四つの国際戦略",
+        "本社と海外子会社",
+        "事例で使う",
+        "国際戦略のAAAフレームワーク"
+      ],
+      "examples": [
+        "mgmt-international-ex1"
+      ]
+    },
+    "mgmt-05": {
+      "questions": [
+        "mgmt-05-q1",
+        "mgmt-05-q2",
+        "mgmt-05-q3",
+        "mgmt-05-q4",
+        "mgmt-05-q5",
+        "mgmt-05-q6",
+        "mgmt-05-q7",
+        "mgmt-05-q-r25"
+      ],
+      "sections": [
+        "組織の基本問題",
+        "職能別組織",
+        "事業部制組織",
+        "マトリックス組織と横断的調整",
+        "集権・分権と機械的・有機的組織",
+        "二次事例への適用",
+        "調整メカニズム",
+        "持株会社とネットワーク組織",
+        "統制範囲と組織階層",
+        "権限受容説と意思決定の前提",
+        "組織の成立条件と貢献・誘因の均衡"
+      ],
+      "examples": [
+        "mgmt-05-ex-r25"
+      ]
+    },
+    "mgmt-network": {
+      "questions": [
+        "mgmt-network-q1",
+        "mgmt-network-q2",
+        "mgmt-network-q3",
+        "mgmt-network-q4",
+        "mgmt-network-q5",
+        "mgmt-network-q6",
+        "mgmt-network-q7",
+        "mgmt-network-q8"
+      ],
+      "sections": [
+        "企業の境界",
+        "資源依存理論",
+        "取引費用理論",
+        "市場・階層・中間形態",
+        "制度理論と正当性",
+        "ネットワークと信頼",
+        "産業クラスターとエコシステム",
+        "連携の実践",
+        "組織個体群生態学と密度依存",
+        "資産特殊性と取引費用"
+      ],
+      "examples": [
+        "mgmt-network-ex1"
+      ]
+    },
+    "mgmt-research": {
+      "questions": [
+        "mgmt-research-q1",
+        "mgmt-research-q2",
+        "mgmt-research-q3",
+        "mgmt-research-q4",
+        "mgmt-research-q5",
+        "mgmt-research-q6",
+        "mgmt-research-q7",
+        "mgmt-research-q8",
+        "mgmt-research-q-r36"
+      ],
+      "sections": [
+        "調査を始める前に",
+        "二次データと一次データ",
+        "定性調査と定量調査",
+        "標本抽出と偏り",
+        "測定尺度と質問設計",
+        "分析方法の選び方",
+        "相関と因果、実験",
+        "数値で考える事例",
+        "クロス集計とカイ二乗検定",
+        "分析法を目的で選ぶ",
+        "無作為割付と交絡を区別する"
+      ],
+      "examples": [
+        "mgmt-research-ex1",
+        "mgmt-research-ex-r36"
+      ]
+    },
+    "mgmt-communication": {
+      "questions": [
+        "mgmt-communication-q1",
+        "mgmt-communication-q2",
+        "mgmt-communication-q3",
+        "mgmt-communication-q4",
+        "mgmt-communication-q5",
+        "mgmt-communication-q6",
+        "mgmt-communication-q7",
+        "mgmt-communication-q8",
+        "mgmt-communication-q-r25"
+      ],
+      "sections": [
+        "伝えることと伝わること",
+        "コミュニケーションの分類",
+        "広告の計画",
+        "効果測定の計算",
+        "販促・人的販売・広報",
+        "プッシュ・プル政策",
+        "表現の規制と信頼",
+        "成果を利益で考える",
+        "人的販売の過程と購買後フォロー",
+        "段階的依頼と心理効果",
+        "製品の普及段階と対象別販売促進"
+      ],
+      "examples": [
+        "mgmt-communication-ex1",
+        "mgmt-communication-ex-r25"
+      ]
+    },
+    "ops-qc": {
+      "questions": [
+        "ops-qc-q1",
+        "ops-qc-q2",
+        "ops-qc-q3",
+        "ops-qc-q4",
+        "ops-qc-q5",
+        "ops-qc-q6",
+        "ops-qc-q7",
+        "ops-qc-q8",
+        "ops-qc-audit-20261203-q1"
+      ],
+      "sections": [
+        "数値のばらつきと改善",
+        "QC七つ道具",
+        "新QC七つ道具",
+        "管理図の考え方",
+        "管理図の種類",
+        "工程能力指数",
+        "抜取検査と二つのリスク",
+        "品質改善の実践",
+        "抜取検査のOC曲線",
+        "直交表と交互作用",
+        "平均値・範囲管理図の係数を使う"
+      ],
+      "examples": [
+        "ops-qc-audit-20261203-ex1"
+      ]
+    },
+    "ops-ie": {
+      "questions": [
+        "ops-ie-q1",
+        "ops-ie-q2",
+        "ops-ie-q3",
+        "ops-ie-q4",
+        "ops-ie-q5",
+        "ops-ie-q6",
+        "ops-ie-q7",
+        "ops-ie-q8",
+        "ops-ie-q-r36"
+      ],
+      "sections": [
+        "IEの目的",
+        "製品工程分析と作業者工程分析",
+        "動作研究とサーブリッグ",
+        "ECRSの改善原則",
+        "時間研究とレイティング",
+        "余裕率の二つの定義",
+        "ワークサンプリングとPTS",
+        "標準作業と人材育成",
+        "サーブリッグと動作改善",
+        "余裕率の分母",
+        "人と機械の連合作業と稼働率"
+      ],
+      "examples": [
+        "ops-ie-ex1",
+        "ops-ie-ex-r36"
+      ]
+    },
+    "ops-05": {
+      "questions": [
+        "ops-05-q1",
+        "ops-05-q2",
+        "ops-05-q3",
+        "ops-05-q4",
+        "ops-05-q5",
+        "ops-05-q6",
+        "ops-05-q7",
+        "ops-05-q8"
+      ],
+      "sections": [
+        "工場配置の目的",
+        "SLP（体系的レイアウト計画）",
+        "DI分析と搬送負荷",
+        "マテリアルハンドリング",
+        "職務設計と多能工化",
+        "ヒューマンファクター",
+        "労働災害指標",
+        "改善の事例",
+        "SLPの分析から配置案へ",
+        "搬送負荷を比較する"
+      ],
+      "examples": [
+        "ops-05-ex1"
+      ]
+    },
+    "ops-maintenance": {
+      "questions": [
+        "ops-maintenance-q1",
+        "ops-maintenance-q2",
+        "ops-maintenance-q3",
+        "ops-maintenance-q4",
+        "ops-maintenance-q5",
+        "ops-maintenance-q6",
+        "ops-maintenance-q7",
+        "ops-maintenance-q8"
+      ],
+      "sections": [
+        "設備のライフサイクル",
+        "保全の分類",
+        "故障率とバスタブ曲線",
+        "MTBF・MTTR・アベイラビリティ",
+        "TPM（全員参加の生産保全）",
+        "OEE（設備総合効率）の計算",
+        "設備更新と経済性",
+        "保全改善の実践",
+        "設備費用分岐点と埋没費用",
+        "等価年間費用と設備更新"
+      ],
+      "examples": [
+        "ops-maintenance-ex1"
+      ]
+    },
+    "ops-mrp": {
+      "questions": [
+        "ops-mrp-q1",
+        "ops-mrp-q2",
+        "ops-mrp-q3",
+        "ops-mrp-q4",
+        "ops-mrp-q5",
+        "ops-mrp-q6",
+        "ops-mrp-q7",
+        "ops-mrp-q8",
+        "ops-mrp-audit-20261203-q1"
+      ],
+      "sections": [
+        "MRPが必要な理由",
+        "MPS・BOM・在庫情報",
+        "計算の順序",
+        "1品目の期間別計算",
+        "親の計画発注から子を展開",
+        "ロットサイズの制約",
+        "能力制約と計画変更",
+        "関連システム",
+        "タイムバケットとタイムフェイズ",
+        "複数の親から共通部品の需要を集約する"
+      ],
+      "examples": [
+        "ops-mrp-ex1",
+        "ops-mrp-audit-20261203-ex1"
+      ]
+    },
+    "ops-02": {
+      "questions": [
+        "ops-02-q1",
+        "ops-02-q2",
+        "ops-02-q3",
+        "ops-02-q4",
+        "ops-02-q5",
+        "ops-02-q6",
+        "ops-02-q7",
+        "ops-02-q8"
+      ],
+      "sections": [
+        "流れとして工程を見る",
+        "能力と負荷",
+        "ボトルネック",
+        "負荷の平準化と人員計画",
+        "リトルの法則",
+        "線形計画の立式",
+        "頂点の検算",
+        "工程改善と二次答案",
+        "ラインバランシングと編成効率",
+        "製造ロットと運搬ロット"
+      ],
+      "examples": [
+        "ops-02-ex1"
+      ]
+    },
+    "law-08": {
+      "questions": [
+        "law-08-q1",
+        "law-08-q2",
+        "law-08-q3",
+        "law-08-q4",
+        "law-08-q5",
+        "law-08-q6",
+        "law-08-q7",
+        "law-08-q8"
+      ],
+      "sections": [
+        "競争法の目的",
+        "私的独占とカルテル",
+        "不公正な取引方法",
+        "取適法の2026年施行",
+        "発注・支払・禁止事項",
+        "フリーランス法",
+        "企業結合と法執行",
+        "実務でのチェック",
+        "取適法の適用を取引内容から判定する",
+        "従業員基準と施行日のケース"
+      ],
+      "examples": [
+        "law-08-ex1",
+        "law-08-ex2"
+      ]
+    },
+    "law-04": {
+      "questions": [
+        "law-04-q1",
+        "law-04-q2",
+        "law-04-q3",
+        "law-04-q4",
+        "law-04-q5",
+        "law-04-q6",
+        "law-04-q7",
+        "law-04-q8"
+      ],
+      "sections": [
+        "株式と株主権",
+        "種類株式と譲渡制限",
+        "募集株式の発行",
+        "希薄化の計算",
+        "資本金と資本準備金",
+        "新株予約権",
+        "自己株式・配当と財源規制",
+        "少数株主と資本政策",
+        "少数株主権を割合・期間・機関で区別する",
+        "種類株式と議決権の数値判断"
+      ],
+      "examples": [
+        "law-04-ex1"
+      ]
+    },
+    "law-succession": {
+      "questions": [
+        "law-succession-q1",
+        "law-succession-q2",
+        "law-succession-q3",
+        "law-succession-q4",
+        "law-succession-q5",
+        "law-succession-q6",
+        "law-succession-q7",
+        "law-succession-q8"
+      ],
+      "sections": [
+        "相続の基本",
+        "法定相続人の順位",
+        "法定相続分",
+        "承認・放棄・遺言",
+        "遺留分",
+        "事業承継で生じる問題",
+        "経営承継円滑化法の民法特例",
+        "税制・金融支援との違い",
+        "法定相続分と遺留分を数字で分ける",
+        "事業用株式を集中させる際の考え方"
+      ],
+      "examples": [
+        "law-succession-ex1"
+      ]
+    },
+    "it-architecture": {
+      "questions": [
+        "it-architecture-q1",
+        "it-architecture-q2",
+        "it-architecture-q3",
+        "it-architecture-q4",
+        "it-architecture-q5",
+        "it-architecture-q6",
+        "it-architecture-q7",
+        "it-architecture-q8"
+      ],
+      "sections": [
+        "集中と分散",
+        "クライアントサーバとWeb",
+        "リアルタイムとバッチ",
+        "仮想化とコンテナ",
+        "クラウドのサービスモデル",
+        "可用性・拡張性と費用",
+        "ヒューマンインターフェース",
+        "外部資源と導入事例",
+        "仮想マシンとコンテナを層で比較する",
+        "アクセシビリティとユーザビリティ"
+      ],
+      "examples": [
+        "it-architecture-ex1"
+      ]
+    },
+    "it-algorithm": {
+      "questions": [
+        "it-algorithm-q1",
+        "it-algorithm-q2",
+        "it-algorithm-q3",
+        "it-algorithm-q4",
+        "it-algorithm-q5",
+        "it-algorithm-q6",
+        "it-algorithm-q7",
+        "it-algorithm-q8"
+      ],
+      "sections": [
+        "アルゴリズムとは",
+        "制御構造とトレース",
+        "配列・リスト・スタック・キュー",
+        "探索",
+        "整列・計算量",
+        "木構造とグラフ",
+        "プログラム設計",
+        "品質と経営",
+        "二分探索を手順で追う",
+        "整列と安定性・計算量"
+      ],
+      "examples": [
+        "it-algorithm-ex1"
+      ]
+    },
+    "it-performance": {
+      "questions": [
+        "it-performance-q1",
+        "it-performance-q2",
+        "it-performance-q3",
+        "it-performance-q4",
+        "it-performance-q5",
+        "it-performance-q6",
+        "it-performance-q7",
+        "it-performance-q8",
+        "it-performance-q9",
+        "it-performance-q-r30"
+      ],
+      "sections": [
+        "性能指標",
+        "ボトルネックと処理時間",
+        "信頼性指標",
+        "直列・並列の計算",
+        "RAIDと冗長化",
+        "RASISと障害時設計",
+        "経済性と品質",
+        "実際の選択",
+        "待ち行列の直感",
+        "待ち行列：待ち時間と処理時間を分離する",
+        "アムダールの法則と並列化",
+        "稼働率と年間停止時間の複合計算"
+      ],
+      "examples": [
+        "it-performance-ex1",
+        "it-performance-ex2",
+        "it-performance-ex-r30"
+      ]
+    },
+    "it-05": {
+      "questions": [
+        "it-05-q1",
+        "it-05-q2",
+        "it-05-q3",
+        "it-05-q4",
+        "it-05-q5",
+        "it-05-q6",
+        "it-05-q7",
+        "it-05-q8"
+      ],
+      "sections": [
+        "開発の全体像",
+        "ウォーターフォール型",
+        "インクリメンタル・反復・アジャイル",
+        "要件と設計の表現",
+        "テストの階層",
+        "境界値分析",
+        "移行と構成管理",
+        "保守・継続改善",
+        "三つの設計の起点",
+        "テスト網羅と組合せの削減"
+      ],
+      "examples": [
+        "it-05-ex1"
+      ]
+    },
+    "it-04": {
+      "questions": [
+        "it-04-q1",
+        "it-04-q2",
+        "it-04-q3",
+        "it-04-q4",
+        "it-04-q5",
+        "it-04-q6",
+        "it-04-q7",
+        "it-04-q8",
+        "it-04-q9"
+      ],
+      "sections": [
+        "守る対象とCIA",
+        "リスク対応",
+        "暗号の違い",
+        "ハッシュ・電子署名・証明書",
+        "認証と認可",
+        "脅威と対策",
+        "防御の層",
+        "インシデント対応と復旧",
+        "バックアップ方式の比較",
+        "2026年の組織向け脅威と経営判断",
+        "リスク対策と残留リスクの計算"
+      ],
+      "examples": [
+        "it-04-ex1"
+      ]
+    },
+    "it-project": {
+      "questions": [
+        "it-project-q1",
+        "it-project-q2",
+        "it-project-q3",
+        "it-project-q4",
+        "it-project-q5",
+        "it-project-q6",
+        "it-project-q7",
+        "it-project-q8",
+        "it-project-q9"
+      ],
+      "sections": [
+        "プロジェクトと運用",
+        "日程と見積り",
+        "EVMの基礎",
+        "進捗効率・費用効率",
+        "リスク・変更・品質管理",
+        "サービス水準",
+        "サービス管理",
+        "運用体制",
+        "完成時費用見積りを仮定から選ぶ",
+        "サービス停止と時間目標を比較する"
+      ],
+      "examples": [
+        "it-project-ex1"
+      ]
+    },
+    "sme-01": {
+      "questions": [
+        "sme-01-q1",
+        "sme-01-q2",
+        "sme-01-q3",
+        "sme-01-q4",
+        "sme-01-q5",
+        "sme-01-q6"
+      ],
+      "sections": [
+        "なぜ定義が必要か",
+        "業種別の数値",
+        "小規模企業者",
+        "数字で見る企業構造",
+        "企業と事業所",
+        "境界判定の例",
+        "地域経済との関係",
+        "年度の確認",
+        "企業数の分母を使い分ける：2021年経済センサス",
+        "数の減少と構成比の変化"
+      ],
+      "examples": [
+        "sme-01-ex1"
+      ]
+    },
+    "sme-05": {
+      "questions": [
+        "sme-05-q1",
+        "sme-05-q2",
+        "sme-05-q3",
+        "sme-05-q4",
+        "sme-05-q5",
+        "sme-05-q6"
+      ],
+      "sections": [
+        "金融上の課題",
+        "信用保証の流れ",
+        "信用補完制度",
+        "セーフティネット",
+        "経営者保証",
+        "資金繰りの例",
+        "資金調達の比較",
+        "制度の年度差",
+        "信用保証の責任分担を数字で理解する",
+        "2026年の信用保証制度と別枠"
+      ],
+      "examples": [
+        "sme-05-ex1"
+      ]
+    },
+    "sme-08": {
+      "questions": [
+        "sme-08-q1",
+        "sme-08-q2",
+        "sme-08-q3",
+        "sme-08-q4",
+        "sme-08-q5",
+        "sme-08-q6",
+        "sme-08-q7",
+        "sme-08-q8"
+      ],
+      "sections": [
+        "経営安定と再生",
+        "再生支援",
+        "事業承継の中身",
+        "承継の三類型",
+        "経営承継円滑化法",
+        "M&Aの実務",
+        "相談と早期対応",
+        "二つの共済制度の違い",
+        "年度確認",
+        "二つの共済：目的・掛金・受取方法",
+        "経営セーフティ共済の再加入時の税務"
+      ],
+      "examples": [
+        "sme-08-ex1"
+      ]
+    },
+    "sme-transaction": {
+      "questions": [
+        "sme-transaction-q1",
+        "sme-transaction-q2",
+        "sme-transaction-q3",
+        "sme-transaction-q4",
+        "sme-transaction-q5",
+        "sme-transaction-q6"
+      ],
+      "sections": [
+        "取引の力関係",
+        "2026年の法律改正",
+        "委託事業者の義務・禁止",
+        "価格協議と支払手段",
+        "労務費転嫁指針",
+        "振興法と取適法",
+        "官公需",
+        "実務と試験",
+        "価格転嫁率・粗利益・値上げ率の違い",
+        "価格協議の実務と取適法"
+      ],
+      "examples": [
+        "sme-transaction-ex1",
+        "sme-transaction-ex2"
+      ]
+    },
+    "fin-cashflow": {
+      "questions": [
+        "fin-cashflow-q1",
+        "fin-cashflow-q2",
+        "fin-cashflow-q3",
+        "fin-cashflow-q4"
+      ],
+      "sections": [
+        "黒字でも現金がなくなる理由",
+        "間接法の考え方",
+        "簡略例",
+        "フリー・キャッシュフロー",
+        "なぜ運転資本の増加を引くのか",
+        "固定資産売却の二重計上を防ぐ",
+        "資金繰り改善を考える"
+      ],
+      "examples": [
+        "fin-cashflow-ex1"
+      ]
+    },
+    "fin-cvp": {
+      "questions": [
+        "fin-cvp-q1",
+        "fin-cvp-q2",
+        "fin-cvp-q3",
+        "fin-cvp-q4",
+        "fin-cvp-q-r31"
+      ],
+      "sections": [
+        "売上と費用を分けて考える",
+        "限界利益から公式を導く",
+        "計算例",
+        "経営判断と限界",
+        "安全余裕率と営業レバレッジ",
+        "設備変更の比較",
+        "複数製品の分岐点",
+        "売上構成・固定費・目標利益を同時に評価する"
+      ],
+      "examples": [
+        "fin-cvp-ex1",
+        "fin-cvp-ex-r31"
+      ]
+    },
+    "fin-capital": {
+      "questions": [
+        "fin-capital-q1",
+        "fin-capital-q2",
+        "fin-capital-q3",
+        "fin-capital-q4"
+      ],
+      "sections": [
+        "資本コストの意味",
+        "負債の価値",
+        "株式の価値",
+        "加重平均資本コスト（WACC）",
+        "税効果とリスク",
+        "割引率とキャッシュフローの対応"
+      ],
+      "examples": [
+        "fin-capital-ex1"
+      ]
+    },
+    "fin-process-costing": {
+      "questions": [
+        "fin-process-costing-q1",
+        "fin-process-costing-q2",
+        "fin-process-costing-q3",
+        "fin-process-costing-q4",
+        "fin-process-costing-audit-20261203-q1"
+      ],
+      "sections": [
+        "連続生産の原価を求める",
+        "材料と加工費を分ける",
+        "平均法の例",
+        "期首仕掛品があるとき",
+        "先入先出法の計算",
+        "減損・仕損と検算",
+        "正常仕損が工程終点で発生する場合"
+      ],
+      "examples": [
+        "fin-process-costing-ex1",
+        "fin-process-costing-audit-20261203-ex1"
+      ]
+    },
+    "econ-06": {
+      "questions": [
+        "econ-06-q1",
+        "econ-06-q2",
+        "econ-06-q3",
+        "econ-06-q4",
+        "econ-06-audit-20261203-q1",
+        "econ-06-q-r31"
+      ],
+      "sections": [
+        "市場が効率的になる前提",
+        "負の外部性",
+        "外部性への政策",
+        "公共財と共有資源",
+        "情報の非対称性",
+        "政策にも費用がある",
+        "公共財の最適供給量を求める",
+        "逆選択・シグナリング・スクリーニング"
+      ],
+      "examples": [
+        "econ-06-ex1",
+        "econ-06-audit-20261203-ex1",
+        "econ-06-ex-r31"
+      ]
+    },
+    "econ-game": {
+      "questions": [
+        "econ-game-q1",
+        "econ-game-q2",
+        "econ-game-q3",
+        "econ-game-q4",
+        "econ-game-audit-20261203-q1"
+      ],
+      "sections": [
+        "戦略的相互依存",
+        "支配戦略",
+        "ナッシュ均衡",
+        "繰り返しゲーム",
+        "情報の不完全性",
+        "組織への適用",
+        "混合戦略と相手を無差別にする確率"
+      ],
+      "examples": [
+        "econ-game-ex1",
+        "econ-game-audit-20261203-ex1"
+      ]
+    },
+    "fin-assets": {
+      "questions": [
+        "fin-assets-q1",
+        "fin-assets-q2",
+        "fin-assets-q3",
+        "fin-assets-q4"
+      ],
+      "sections": [
+        "資産評価の目的",
+        "棚卸資産の単価を決める",
+        "棚卸資産の評価損",
+        "定額法と定率法",
+        "固定資産の売却",
+        "修繕と資本的支出"
+      ],
+      "examples": [
+        "fin-assets-ex1"
+      ]
+    },
+    "fin-irr": {
+      "questions": [
+        "fin-irr-q1",
+        "fin-irr-q2",
+        "fin-irr-q3",
+        "fin-irr-q4",
+        "fin-irr-q-r36"
+      ],
+      "sections": [
+        "NPV以外の評価指標",
+        "内部収益率（IRR）",
+        "補間による概算",
+        "回収期間法",
+        "収益性指数（PI）と会計利益率",
+        "排他的案件の比較",
+        "耐用年数が異なる排他的設備の等価年価"
+      ],
+      "examples": [
+        "fin-irr-ex1",
+        "fin-irr-ex-r36"
+      ]
+    },
+    "fin-capital-structure": {
+      "questions": [
+        "fin-capital-structure-q1",
+        "fin-capital-structure-q2",
+        "fin-capital-structure-q3",
+        "fin-capital-structure-q4"
+      ],
+      "sections": [
+        "財務レバレッジとは",
+        "利益率の比較",
+        "財務レバレッジ度",
+        "MM理論（モジリアーニ＝ミラー）",
+        "法人税を考慮した場合",
+        "資本構成の実務的な理解"
+      ],
+      "examples": [
+        "fin-capital-structure-ex1"
+      ]
+    },
+    "fin-risk-management": {
+      "questions": [
+        "fin-risk-management-q1",
+        "fin-risk-management-q2",
+        "fin-risk-management-q3",
+        "fin-risk-management-q4"
+      ],
+      "sections": [
+        "期待値だけでは足りない",
+        "シナリオ分析",
+        "感度分析",
+        "リスクを割引率に反映する方法",
+        "リスクの種類",
+        "管理の循環"
+      ],
+      "examples": [
+        "fin-risk-management-ex1"
+      ]
+    },
+    "fin-productivity": {
+      "questions": [
+        "fin-productivity-q1",
+        "fin-productivity-q2",
+        "fin-productivity-q3",
+        "fin-productivity-q4"
+      ],
+      "sections": [
+        "収益性以外の診断",
+        "付加価値",
+        "労働生産性と分解",
+        "労働分配率",
+        "成長性",
+        "キャッシュフロー関連比率"
+      ],
+      "examples": [
+        "fin-productivity-ex1"
+      ]
+    },
+    "fin-standards": {
+      "questions": [
+        "fin-standards-q1",
+        "fin-standards-q2",
+        "fin-standards-q3",
+        "fin-standards-q4"
+      ],
+      "sections": [
+        "会計基準が必要な理由",
+        "収益認識の基本",
+        "配分の例",
+        "リースの旧基準と新基準",
+        "2027年度以降の注意点",
+        "個別の論点に進む"
+      ],
+      "examples": [
+        "fin-standards-ex1"
+      ]
+    },
+    "fin-consolidation": {
+      "questions": [
+        "fin-consolidation-q1",
+        "fin-consolidation-q2",
+        "fin-consolidation-q3",
+        "fin-consolidation-q4",
+        "fin-consolidation-audit-20261203-q1"
+      ],
+      "sections": [
+        "連結が必要な理由",
+        "投資と資本の相殺",
+        "のれんの計算",
+        "非支配株主持分",
+        "内部取引と未実現利益",
+        "持分法との違い",
+        "未実現利益消去と税効果の簡略例"
+      ],
+      "examples": [
+        "fin-consolidation-ex1",
+        "fin-consolidation-audit-20261203-ex1"
+      ]
+    },
+    "fin-disclosure": {
+      "questions": [
+        "fin-disclosure-q1",
+        "fin-disclosure-q2",
+        "fin-disclosure-q3",
+        "fin-disclosure-q4"
+      ],
+      "sections": [
+        "開示の目的",
+        "法定開示と任意開示",
+        "財務諸表と注記",
+        "監査・内部統制",
+        "電子開示と構造化データ",
+        "2027年度以降の更新"
+      ],
+      "examples": [
+        "fin-disclosure-ex1"
+      ]
+    },
+    "fin-accounting-details": {
+      "questions": [
+        "fin-accounting-details-q1",
+        "fin-accounting-details-q2",
+        "fin-accounting-details-q3",
+        "fin-accounting-details-q4"
+      ],
+      "sections": [
+        "資産と負債の測定",
+        "有価証券の分類",
+        "評価の簡略例",
+        "引当金",
+        "固定資産の減損",
+        "年度依存の注意"
+      ],
+      "examples": [
+        "fin-accounting-details-ex1"
+      ]
+    },
+    "mgmt-03": {
+      "questions": [
+        "mgmt-03-q1",
+        "mgmt-03-q2",
+        "mgmt-03-q3",
+        "mgmt-03-q4",
+        "mgmt-03-q5"
+      ],
+      "sections": [
+        "事業ドメイン",
+        "アンゾフの成長マトリクス",
+        "関連・非関連多角化とシナジー",
+        "PPM（製品ポートフォリオ管理）",
+        "経験曲線・垂直統合",
+        "買収・提携と内製",
+        "相対市場シェアと経験曲線の計算",
+        "PPMの判断限界"
+      ],
+      "examples": [
+        "mgmt-03-ex1"
+      ]
+    },
+    "mgmt-csr": {
+      "questions": [
+        "mgmt-csr-q1",
+        "mgmt-csr-q2",
+        "mgmt-csr-q3",
+        "mgmt-csr-q4",
+        "mgmt-csr-q5",
+        "mgmt-csr-q6"
+      ],
+      "sections": [
+        "企業は誰と関係を持つか",
+        "CSR（企業の社会的責任）",
+        "CSV（共通価値の創造）",
+        "企業統治（コーポレート・ガバナンス）",
+        "内部統制と内部監査",
+        "企業倫理とコンプライアンス",
+        "ESGとサステナビリティ",
+        "小規模企業の具体策"
+      ],
+      "examples": [
+        "mgmt-csr-ex1"
+      ]
+    },
+    "mgmt-family": {
+      "questions": [
+        "mgmt-family-q1",
+        "mgmt-family-q2",
+        "mgmt-family-q3",
+        "mgmt-family-q4",
+        "mgmt-family-q5",
+        "mgmt-family-q6"
+      ],
+      "sections": [
+        "ファミリービジネスの特徴",
+        "三円モデル",
+        "社会情緒的資産",
+        "創業と成長",
+        "承継の三つの側面",
+        "親族内・従業員・第三者承継",
+        "家族と企業の統治",
+        "地域と承継の具体例"
+      ],
+      "examples": [
+        "mgmt-family-ex1"
+      ]
+    },
+    "mgmt-learning": {
+      "questions": [
+        "mgmt-learning-q1",
+        "mgmt-learning-q2",
+        "mgmt-learning-q3",
+        "mgmt-learning-q4",
+        "mgmt-learning-q5",
+        "mgmt-learning-q6"
+      ],
+      "sections": [
+        "知識が個人に留まる問題",
+        "シングルループとダブルループ",
+        "暗黙知と形式知",
+        "SECIモデルの四過程",
+        "製造業の技能移転例",
+        "探索と深化",
+        "吸収能力と組織記憶",
+        "学習を促す制度"
+      ],
+      "examples": [
+        "mgmt-learning-ex1"
+      ]
+    },
+    "mgmt-09": {
+      "questions": [
+        "mgmt-09-q1",
+        "mgmt-09-q2",
+        "mgmt-09-q3",
+        "mgmt-09-q4",
+        "mgmt-09-q5"
+      ],
+      "sections": [
+        "マーケティングの出発点",
+        "セグメンテーション（市場細分化）",
+        "ターゲティング（対象市場選択）",
+        "ポジショニング（価値の位置づけ）",
+        "STPから4Pへ",
+        "実行と評価",
+        "マーケティング概念の変遷",
+        "4Pと顧客側の4C"
+      ],
+      "examples": [
+        "mgmt-09-ex1"
+      ]
+    },
+    "mgmt-10": {
+      "questions": [
+        "mgmt-10-q1",
+        "mgmt-10-q2",
+        "mgmt-10-q3",
+        "mgmt-10-q4",
+        "mgmt-10-q5",
+        "mgmt-10-q6"
+      ],
+      "sections": [
+        "4Pの再確認と分野別展開",
+        "サービスの四特性",
+        "サービスの7P",
+        "サービス品質の測定",
+        "製造業のサービス化",
+        "生産財マーケティング",
+        "デジタルとグローバルの展開",
+        "社会的目的を持つマーケティング"
+      ],
+      "examples": [
+        "mgmt-10-ex1"
+      ]
+    },
+    "mgmt-11": {
+      "questions": [
+        "mgmt-11-q1",
+        "mgmt-11-q2",
+        "mgmt-11-q3",
+        "mgmt-11-q4",
+        "mgmt-11-q5",
+        "mgmt-11-q6",
+        "mgmt-11-q-r25"
+      ],
+      "sections": [
+        "人はなぜ購入するのか",
+        "意思決定の過程",
+        "購買関与とブランド差異",
+        "認知・学習・記憶",
+        "感覚・感情と意思決定",
+        "関係性マーケティングとCRM",
+        "顧客生涯価値（LTV）",
+        "施策と検証",
+        "態度形成と購買行動のモデル"
+      ],
+      "examples": [
+        "mgmt-11-ex1",
+        "mgmt-11-ex-r25"
+      ]
+    },
+    "mgmt-channel": {
+      "questions": [
+        "mgmt-channel-q1",
+        "mgmt-channel-q2",
+        "mgmt-channel-q3",
+        "mgmt-channel-q4",
+        "mgmt-channel-q5",
+        "mgmt-channel-q6"
+      ],
+      "sections": [
+        "流通が必要な理由",
+        "チャネルの長さと幅",
+        "開放・選択・専属チャネル",
+        "チャネル統合とパワー",
+        "チャネルの経済性",
+        "マルチ・クロス・オムニチャネル",
+        "O2OとOMO",
+        "チャネル選択の実践"
+      ],
+      "examples": [
+        "mgmt-channel-ex1"
+      ]
+    },
+    "mgmt-07": {
+      "questions": [
+        "mgmt-07-q1",
+        "mgmt-07-q2",
+        "mgmt-07-q3",
+        "mgmt-07-q4",
+        "mgmt-07-q5"
+      ],
+      "sections": [
+        "人的資源管理の目的",
+        "採用と配置",
+        "人事評価",
+        "人材育成",
+        "技能継承の具体策",
+        "戦略的人的資源管理",
+        "賃金・資格・昇進の設計",
+        "キャリア開発とメンタリング"
+      ],
+      "examples": [
+        "mgmt-07-ex1"
+      ]
+    },
+    "mgmt-culture": {
+      "questions": [
+        "mgmt-culture-q1",
+        "mgmt-culture-q2",
+        "mgmt-culture-q3",
+        "mgmt-culture-q4",
+        "mgmt-culture-q5",
+        "mgmt-culture-q6"
+      ],
+      "sections": [
+        "組織文化とは",
+        "シャインの三層モデル",
+        "強い文化の長所と短所",
+        "レヴィンの変革モデル",
+        "コッターの変革プロセス",
+        "組織開発（OD）",
+        "組織のライフサイクル",
+        "事業承継の事例"
+      ],
+      "examples": [
+        "mgmt-culture-ex1"
+      ]
+    },
+    "mgmt-08": {
+      "questions": [
+        "mgmt-08-q1",
+        "mgmt-08-q2",
+        "mgmt-08-q3",
+        "mgmt-08-q4",
+        "mgmt-08-q5",
+        "mgmt-08-q6"
+      ],
+      "sections": [
+        "人事管理と労働法",
+        "契約・就業規則と法律",
+        "労働時間と休憩",
+        "時間外労働と割増賃金",
+        "年次有給休暇",
+        "有期雇用と解雇",
+        "均等待遇と安全衛生",
+        "法改正と試験年度"
+      ],
+      "examples": [
+        "mgmt-08-ex1"
+      ]
+    },
+    "mgmt-labor-employment": {
+      "questions": [
+        "mgmt-labor-employment-q1",
+        "mgmt-labor-employment-q2",
+        "mgmt-labor-employment-q3",
+        "mgmt-labor-employment-q4",
+        "mgmt-labor-employment-q5",
+        "mgmt-labor-employment-q6"
+      ],
+      "sections": [
+        "採用時の明示と2024年改正",
+        "契約の変更と就業規則",
+        "無期転換と雇止め",
+        "解雇と退職",
+        "短時間・有期雇用の待遇",
+        "派遣・請負・職業紹介",
+        "集団的労使関係",
+        "事例による判断"
+      ],
+      "examples": [
+        "mgmt-labor-employment-ex1"
+      ]
+    },
+    "mgmt-labor-care": {
+      "questions": [
+        "mgmt-labor-care-q1",
+        "mgmt-labor-care-q2",
+        "mgmt-labor-care-q3",
+        "mgmt-labor-care-q4",
+        "mgmt-labor-care-q5",
+        "mgmt-labor-care-q6"
+      ],
+      "sections": [
+        "両立支援の目的",
+        "育児休業と出生時育児休業",
+        "介護休業と介護休暇",
+        "2025年4月施行の主な変更",
+        "2025年10月施行の柔軟な働き方",
+        "男女雇用機会均等と職場のハラスメント",
+        "2026年10月施行の追加義務",
+        "実際の企業管理"
+      ],
+      "examples": [
+        "mgmt-labor-care-ex1"
+      ]
+    },
+    "mgmt-labor-safety": {
+      "questions": [
+        "mgmt-labor-safety-q1",
+        "mgmt-labor-safety-q2",
+        "mgmt-labor-safety-q3",
+        "mgmt-labor-safety-q4",
+        "mgmt-labor-safety-q5",
+        "mgmt-labor-safety-q6"
+      ],
+      "sections": [
+        "安全衛生管理の役割",
+        "リスク低減の優先順位",
+        "安全衛生の体制と健康管理",
+        "ストレスチェックと改正",
+        "労働保険の二制度",
+        "社会保険の区別",
+        "短時間労働者の2026年改正",
+        "経営判断への接続"
+      ],
+      "examples": [
+        "mgmt-labor-safety-ex1"
+      ]
+    },
+    "ops-01": {
+      "questions": [
+        "ops-01-q1",
+        "ops-01-q2",
+        "ops-01-q3",
+        "ops-01-q4",
+        "ops-01-q5",
+        "ops-01-q6"
+      ],
+      "sections": [
+        "生産とは何か",
+        "管理目標のPQCDSME",
+        "生産指標の計算",
+        "見込生産と受注生産",
+        "品種と数量による分類",
+        "設備配置とセル生産",
+        "受注情報の管理",
+        "事例で考える"
+      ],
+      "examples": [
+        "ops-01-ex1"
+      ]
+    },
+    "ops-04": {
+      "questions": [
+        "ops-04-q1",
+        "ops-04-q2",
+        "ops-04-q3",
+        "ops-04-q4",
+        "ops-04-q5",
+        "ops-04-q6"
+      ],
+      "sections": [
+        "在庫が必要な理由",
+        "経済的発注量（EOQ）",
+        "計算と発注点",
+        "管理方法の選択",
+        "EOQを費用表で確認する",
+        "安全在庫と在庫ポジション",
+        "定期発注方式と比較する",
+        "調達・外注の管理",
+        "安全在庫の統計的な考え方",
+        "ABC分析の例"
+      ],
+      "examples": [
+        "ops-04-ex1"
+      ]
+    },
+    "ops-06": {
+      "questions": [
+        "ops-06-q1",
+        "ops-06-q2",
+        "ops-06-q3",
+        "ops-06-q4",
+        "ops-06-q5",
+        "ops-06-q6"
+      ],
+      "sections": [
+        "品質とは何か",
+        "品質管理と品質保証",
+        "品質コスト（PAF）",
+        "品質改善の手順",
+        "全社的品質管理（TQM）",
+        "ISO 9000系列",
+        "ヒューマンエラーと予防",
+        "品質コストの数値例"
+      ],
+      "examples": [
+        "ops-06-ex1"
+      ]
+    },
+    "ops-jit": {
+      "questions": [
+        "ops-jit-q1",
+        "ops-jit-q2",
+        "ops-jit-q3",
+        "ops-jit-q4",
+        "ops-jit-q5",
+        "ops-jit-q6"
+      ],
+      "sections": [
+        "JITの意味",
+        "自働化と異常停止",
+        "かんばん方式",
+        "かんばん枚数の計算",
+        "生産平準化",
+        "段取り改善",
+        "ムダ・ムラ・ムリ",
+        "適用限界と供給網"
+      ],
+      "examples": [
+        "ops-jit-ex1"
+      ]
+    },
+    "ops-forecast": {
+      "questions": [
+        "ops-forecast-q1",
+        "ops-forecast-q2",
+        "ops-forecast-q3",
+        "ops-forecast-q4",
+        "ops-forecast-q5",
+        "ops-forecast-q6"
+      ],
+      "sections": [
+        "需要予測の役割",
+        "時系列の成分",
+        "移動平均",
+        "単純指数平滑法",
+        "予測誤差の評価",
+        "MAPEと季節指数",
+        "予測と評価の実務",
+        "予測から発注へ"
+      ],
+      "examples": [
+        "ops-forecast-ex1"
+      ]
+    },
+    "ops-pert": {
+      "questions": [
+        "ops-pert-q1",
+        "ops-pert-q2",
+        "ops-pert-q3",
+        "ops-pert-q4",
+        "ops-pert-q5",
+        "ops-pert-q6",
+        "ops-pert-q-r36"
+      ],
+      "sections": [
+        "日程計画の階層",
+        "PERTと先行関係",
+        "順方向計算",
+        "逆方向計算と余裕",
+        "不確実な作業時間",
+        "ラインのサイクルタイム",
+        "編成効率と遅れ",
+        "二次試験への応用",
+        "複数クリティカルパスと短縮の効果"
+      ],
+      "examples": [
+        "ops-pert-ex1",
+        "ops-pert-ex-r36"
+      ]
+    },
+    "ops-07": {
+      "questions": [
+        "ops-07-q1",
+        "ops-07-q2",
+        "ops-07-q3",
+        "ops-07-q4",
+        "ops-07-q5",
+        "ops-07-q6"
+      ],
+      "sections": [
+        "立地を考える目的",
+        "商圏の種類と調査",
+        "ハフモデル",
+        "ライリー・コンバースの法則",
+        "出店売上の推定",
+        "商業集積の種類",
+        "業種と業態",
+        "店舗施設と回遊"
+      ],
+      "examples": [
+        "ops-07-ex1"
+      ]
+    },
+    "ops-08": {
+      "questions": [
+        "ops-08-q1",
+        "ops-08-q2",
+        "ops-08-q3",
+        "ops-08-q4",
+        "ops-08-q5",
+        "ops-08-q6",
+        "ops-08-audit-20261203-q1"
+      ],
+      "sections": [
+        "マーチャンダイジングとは",
+        "売上高の分解",
+        "売上原価と粗利益",
+        "仕入予算と在庫",
+        "商品回転率",
+        "交差比率とGMROI",
+        "品目の収益性比較",
+        "予算管理と改善",
+        "売価還元法の原価率と値下げを区別する"
+      ],
+      "examples": [
+        "ops-08-ex1",
+        "ops-08-audit-20261203-ex1"
+      ]
+    },
+    "ops-09": {
+      "questions": [
+        "ops-09-q1",
+        "ops-09-q2",
+        "ops-09-q3",
+        "ops-09-q4",
+        "ops-09-q5",
+        "ops-09-q6"
+      ],
+      "sections": [
+        "物流とロジスティクス",
+        "供給網の全体最適",
+        "ブルウィップ効果",
+        "補充方式と協働",
+        "在庫集中とリスクプーリング",
+        "返品・回収と追跡",
+        "評価指標",
+        "供給途絶への備え"
+      ],
+      "examples": [
+        "ops-09-ex1"
+      ]
+    },
+    "ops-10": {
+      "questions": [
+        "ops-10-q1",
+        "ops-10-q2",
+        "ops-10-q3",
+        "ops-10-q4",
+        "ops-10-q5",
+        "ops-10-q6"
+      ],
+      "sections": [
+        "情報が売場改善につながる理由",
+        "POSとID-POS",
+        "ABC分析とRFM分析",
+        "バスケット分析",
+        "発注システムとEDI",
+        "棚・在庫と情報",
+        "デジタル販売の統合",
+        "データから施策へ"
+      ],
+      "examples": [
+        "ops-10-ex1"
+      ]
+    },
+    "ops-retail-law": {
+      "questions": [
+        "ops-retail-law-q1",
+        "ops-retail-law-q2",
+        "ops-retail-law-q3",
+        "ops-retail-law-q4",
+        "ops-retail-law-q5",
+        "ops-retail-law-q6"
+      ],
+      "sections": [
+        "出店を規律する複数の制度",
+        "都市計画法と建築基準法",
+        "大規模小売店舗立地法",
+        "中心市街地活性化法",
+        "立地適正化計画",
+        "防火・景観・廃棄物",
+        "価格表示・景品・競争",
+        "出店判断の流れ"
+      ],
+      "examples": [
+        "ops-retail-law-ex1"
+      ]
+    },
+    "ops-logistics": {
+      "questions": [
+        "ops-logistics-q1",
+        "ops-logistics-q2",
+        "ops-logistics-q3",
+        "ops-logistics-q4",
+        "ops-logistics-q5",
+        "ops-logistics-q6",
+        "ops-logistics-audit-20261203-q1"
+      ],
+      "sections": [
+        "輸送と配送の選択",
+        "ユニットロードと荷役",
+        "配送の経済性",
+        "物流センターの種類",
+        "倉庫内作業",
+        "物流システム",
+        "2025・2026年の物流効率化法",
+        "現場の改善と制度の接続",
+        "共同配送の便益を距離と固定費に分解する"
+      ],
+      "examples": [
+        "ops-logistics-ex1",
+        "ops-logistics-audit-20261203-ex1"
+      ]
+    },
+    "it-07": {
+      "questions": [
+        "it-07-q1",
+        "it-07-q2",
+        "it-07-q3",
+        "it-07-q4",
+        "it-07-q5",
+        "it-07-q6",
+        "it-07-q7"
+      ],
+      "sections": [
+        "分析の種類",
+        "教師あり・教師なし・強化学習",
+        "評価データと過学習",
+        "分類指標の計算",
+        "ニューラルネットワークと深層学習",
+        "生成AIと大規模言語モデル",
+        "ガバナンスと2026年資料",
+        "導入と継続評価"
+      ],
+      "examples": [
+        "it-07-ex1"
+      ]
+    },
+    "it-08": {
+      "questions": [
+        "it-08-q1",
+        "it-08-q2",
+        "it-08-q3",
+        "it-08-q4",
+        "it-08-q5",
+        "it-08-q6"
+      ],
+      "sections": [
+        "個人情報の分類",
+        "利用目的と取得・安全管理",
+        "第三者提供と委託",
+        "匿名加工・仮名加工",
+        "漏えい時の報告",
+        "不正アクセス禁止法と電子署名",
+        "電子帳簿保存と著作権",
+        "実務での管理"
+      ],
+      "examples": [
+        "it-08-ex1"
+      ]
+    },
+    "it-governance": {
+      "questions": [
+        "it-governance-q1",
+        "it-governance-q2",
+        "it-governance-q3",
+        "it-governance-q4",
+        "it-governance-q5",
+        "it-governance-q6"
+      ],
+      "sections": [
+        "統治と管理",
+        "内部統制の目的",
+        "IT全般統制",
+        "業務処理統制",
+        "職務分離と例外対応",
+        "システム監査",
+        "情報セキュリティ管理",
+        "経営への報告"
+      ],
+      "examples": [
+        "it-governance-ex1"
+      ]
+    },
+    "it-business-systems": {
+      "questions": [
+        "it-business-systems-q1",
+        "it-business-systems-q2",
+        "it-business-systems-q3",
+        "it-business-systems-q4",
+        "it-business-systems-q5",
+        "it-business-systems-q6",
+        "it-business-systems-q-r28"
+      ],
+      "sections": [
+        "業務システムの全体像",
+        "ERP",
+        "CRM・SFA・MA",
+        "SCMと企業間連携",
+        "生産と現場の連携",
+        "意思決定のための基盤",
+        "ナレッジ管理",
+        "事例",
+        "分析基盤の粒度と多次元分析"
+      ],
+      "examples": [
+        "it-business-systems-ex1",
+        "it-business-systems-ex-r28"
+      ]
+    },
+    "it-procurement": {
+      "questions": [
+        "it-procurement-q1",
+        "it-procurement-q2",
+        "it-procurement-q3",
+        "it-procurement-q4",
+        "it-procurement-q5",
+        "it-procurement-q6",
+        "it-procurement-q7",
+        "it-procurement-q-r30"
+      ],
+      "sections": [
+        "調達の出発点",
+        "RFI・RFP・提案評価",
+        "契約と成果物",
+        "内製・外製・クラウド",
+        "投資利益率と回収期間",
+        "現在価値とNPV",
+        "品質・価値の評価",
+        "調達後の管理",
+        "総保有費用と割引現在価値を区別する"
+      ],
+      "examples": [
+        "it-procurement-ex1",
+        "it-procurement-ex-r30"
+      ]
+    },
+    "law-02": {
+      "questions": [
+        "law-02-q1",
+        "law-02-q2",
+        "law-02-q3",
+        "law-02-q4",
+        "law-02-q5",
+        "law-02-q6"
+      ],
+      "sections": [
+        "法人と個人",
+        "会社の種類",
+        "発起設立と募集設立",
+        "定款の絶対的記載事項（27条）",
+        "定款認証・出資・登記",
+        "現物出資と変態設立事項",
+        "公開会社と大会社",
+        "具体的な設立事例"
+      ],
+      "examples": [
+        "law-02-ex1"
+      ]
+    },
+    "law-03": {
+      "questions": [
+        "law-03-q1",
+        "law-03-q2",
+        "law-03-q3",
+        "law-03-q4",
+        "law-03-q5",
+        "law-03-q6"
+      ],
+      "sections": [
+        "所有と経営の分離",
+        "機関設計の基本",
+        "取締役会と代表取締役",
+        "株主総会の決議（309条）",
+        "数値例で決議を判定",
+        "監査役・会計参与・会計監査人",
+        "委員会型の比較",
+        "善管注意義務・忠実義務・利益相反"
+      ],
+      "examples": [
+        "law-03-ex1"
+      ]
+    },
+    "law-07": {
+      "questions": [
+        "law-07-q1",
+        "law-07-q2",
+        "law-07-q3",
+        "law-07-q4",
+        "law-07-q5",
+        "law-07-q6"
+      ],
+      "sections": [
+        "制度の目的",
+        "周知表示と著名表示",
+        "商品形態模倣",
+        "営業秘密の三要件",
+        "営業秘密侵害の類型",
+        "限定提供データ",
+        "その他の類型と救済",
+        "企業内での対策"
+      ],
+      "examples": [
+        "law-07-ex1"
+      ]
+    },
+    "law-license": {
+      "questions": [
+        "law-license-q1",
+        "law-license-q2",
+        "law-license-q3",
+        "law-license-q4",
+        "law-license-q5",
+        "law-license-q6",
+        "law-license-q-r28"
+      ],
+      "sections": [
+        "権利を売るか使わせるか",
+        "専用実施権と通常実施権",
+        "著作権の利用と翻案",
+        "契約の範囲",
+        "ロイヤルティの計算",
+        "共同開発と共有特許",
+        "ソフトウェア契約",
+        "秘密保持と競争法",
+        "音楽・キャラクター利用の権利を分解する"
+      ],
+      "examples": [
+        "law-license-ex1",
+        "law-license-ex-r28"
+      ]
+    },
+    "law-05": {
+      "questions": [
+        "law-05-q1",
+        "law-05-q2",
+        "law-05-q3",
+        "law-05-q4",
+        "law-05-q5",
+        "law-05-q6"
+      ],
+      "sections": [
+        "再編の目的",
+        "株式譲渡",
+        "事業譲渡",
+        "合併",
+        "会社分割",
+        "株式交換・株式移転・株式交付",
+        "持分会社の規律",
+        "組織変更と再編実務"
+      ],
+      "examples": [
+        "law-05-ex1"
+      ]
+    },
+    "law-international-ip": {
+      "questions": [
+        "law-international-ip-q1",
+        "law-international-ip-q2",
+        "law-international-ip-q3",
+        "law-international-ip-q4",
+        "law-international-ip-q5",
+        "law-international-ip-q6"
+      ],
+      "sections": [
+        "属地主義",
+        "パリ条約の三原則",
+        "優先権の期間",
+        "PCT（特許協力条約）",
+        "商標・意匠の国際登録",
+        "ベルヌ条約と著作権",
+        "TRIPS協定",
+        "海外出願の実務判断"
+      ],
+      "examples": [
+        "law-international-ip-ex1"
+      ]
+    },
+    "law-startup": {
+      "questions": [
+        "law-startup-q1",
+        "law-startup-q2",
+        "law-startup-q3",
+        "law-startup-q4",
+        "law-startup-q5",
+        "law-startup-q6"
+      ],
+      "sections": [
+        "個人事業の特徴",
+        "事業形態の選択",
+        "協同組合と一般法人",
+        "許認可・届出の確認",
+        "個人事業の税務届出",
+        "法人・雇用時の手続",
+        "棚卸・減価償却の届出",
+        "開業計画の例"
+      ],
+      "examples": [
+        "law-startup-ex1"
+      ]
+    },
+    "law-consumer": {
+      "questions": [
+        "law-consumer-q1",
+        "law-consumer-q2",
+        "law-consumer-q3",
+        "law-consumer-q4",
+        "law-consumer-q5",
+        "law-consumer-q6"
+      ],
+      "sections": [
+        "消費者と事業者の非対称性",
+        "取消しと契約条項の無効",
+        "特定商取引法の取引類型",
+        "クーリングオフ",
+        "通信販売の返品と表示",
+        "景品表示法",
+        "PL法（製造物責任法）",
+        "企業の予防策"
+      ],
+      "examples": [
+        "law-consumer-ex1"
+      ]
+    },
+    "law-09": {
+      "questions": [
+        "law-09-q1",
+        "law-09-q2",
+        "law-09-q3",
+        "law-09-q4",
+        "law-09-q5",
+        "law-09-q6"
+      ],
+      "sections": [
+        "経営危機の発見",
+        "債権と担保",
+        "抵当権と保証",
+        "回収と相殺",
+        "私的整理",
+        "法的整理と事業継続",
+        "承継・廃業の比較",
+        "具体例"
+      ],
+      "examples": [
+        "law-09-ex1"
+      ]
+    },
+    "law-insolvency": {
+      "questions": [
+        "law-insolvency-q1",
+        "law-insolvency-q2",
+        "law-insolvency-q3",
+        "law-insolvency-q4",
+        "law-insolvency-q5",
+        "law-insolvency-q6"
+      ],
+      "sections": [
+        "倒産手続の基本",
+        "破産手続",
+        "民事再生",
+        "会社更生",
+        "解散・通常清算",
+        "特別清算",
+        "債権者の公平と否認",
+        "事例で比較する"
+      ],
+      "examples": [
+        "law-insolvency-ex1"
+      ]
+    },
+    "law-securities": {
+      "questions": [
+        "law-securities-q1",
+        "law-securities-q2",
+        "law-securities-q3",
+        "law-securities-q4",
+        "law-securities-q5",
+        "law-securities-q6"
+      ],
+      "sections": [
+        "資本市場の役割",
+        "金融商品取引法の目的",
+        "発行開示",
+        "継続開示と2024年改正",
+        "有価証券報告書とIR",
+        "インサイダー取引と相場操縦",
+        "社債の発行",
+        "IPOと市場区分"
+      ],
+      "examples": [
+        "law-securities-ex1"
+      ]
+    },
+    "law-property": {
+      "questions": [
+        "law-property-q1",
+        "law-property-q2",
+        "law-property-q3",
+        "law-property-q4",
+        "law-property-q5",
+        "law-property-q6",
+        "law-property-q-r37a",
+        "law-property-q-r37b"
+      ],
+      "sections": [
+        "物権と債権",
+        "物権変動と第三者対抗",
+        "即時取得",
+        "抵当権・質権・留置権",
+        "根抵当権と優先順位",
+        "保証と連帯保証",
+        "債権譲渡",
+        "具体的な回収判断",
+        "債権譲渡の成立と二種類の対抗要件",
+        "通常の通知と確定日付の違い"
+      ],
+      "examples": [
+        "law-property-ex1",
+        "law-property-ex-r37a",
+        "law-property-ex-r37b"
+      ]
+    },
+    "law-international-contract": {
+      "questions": [
+        "law-international-contract-q1",
+        "law-international-contract-q2",
+        "law-international-contract-q3",
+        "law-international-contract-q4",
+        "law-international-contract-q5",
+        "law-international-contract-q6",
+        "law-international-contract-q-r28"
+      ],
+      "sections": [
+        "契約類型の選択",
+        "英文契約の構造",
+        "ウィーン売買条約",
+        "インコタームズ",
+        "FOB・CFR・CIF",
+        "取引例と他の条件",
+        "準拠法・裁判・仲裁・調停",
+        "外国公務員贈賄防止",
+        "販売経路と企業提携の契約設計"
+      ],
+      "examples": [
+        "law-international-contract-ex1",
+        "law-international-contract-ex-r28"
+      ]
+    },
+    "sme-04": {
+      "questions": [
+        "sme-04-q1",
+        "sme-04-q2",
+        "sme-04-q3",
+        "sme-04-q4"
+      ],
+      "sections": [
+        "基本法の位置付け",
+        "市場の課題と政策",
+        "支援の種類",
+        "国と地域の役割",
+        "対象と認定",
+        "ケース：事業の成長段階",
+        "支援情報の確認",
+        "診断士の役割"
+      ],
+      "examples": [
+        "sme-04-ex1"
+      ]
+    },
+    "sme-06": {
+      "questions": [
+        "sme-06-q1",
+        "sme-06-q2",
+        "sme-06-q3",
+        "sme-06-q4",
+        "sme-06-q5",
+        "sme-06-q6"
+      ],
+      "sections": [
+        "創業の課題",
+        "創業支援",
+        "経営革新とは",
+        "計画の構成",
+        "収支例",
+        "成長支援の選択",
+        "事業化の検証",
+        "経営革新計画の経営指標",
+        "年度依存の扱い"
+      ],
+      "examples": [
+        "sme-06-ex1"
+      ]
+    },
+    "sme-07": {
+      "questions": [
+        "sme-07-q1",
+        "sme-07-q2",
+        "sme-07-q3",
+        "sme-07-q4",
+        "sme-07-q-r30"
+      ],
+      "sections": [
+        "経営基盤強化",
+        "生産性の二つの経路",
+        "業務改善",
+        "設備投資の計算例",
+        "価格と差別化",
+        "制度の使い分け",
+        "人材育成と改善",
+        "制度更新",
+        "生産性改善と人材投資の効果測定"
+      ],
+      "examples": [
+        "sme-07-ex1",
+        "sme-07-ex-r30"
+      ]
+    },
+    "sme-09": {
+      "questions": [
+        "sme-09-q1",
+        "sme-09-q2",
+        "sme-09-q3",
+        "sme-09-q4",
+        "sme-09-q5",
+        "sme-09-q6",
+        "sme-09-q-r37"
+      ],
+      "sections": [
+        "補助金の仕組み",
+        "対象経費と上限",
+        "立替資金",
+        "税制の違い",
+        "適用条件",
+        "地域支援",
+        "支援の効果測定",
+        "設備投資税制と認定計画の違い",
+        "年度対応",
+        "補助金の精算払いと立替資金"
+      ],
+      "examples": [
+        "sme-09-ex1",
+        "sme-09-ex-r37"
+      ]
+    },
+    "sme-sector": {
+      "questions": [
+        "sme-sector-q1",
+        "sme-sector-q2",
+        "sme-sector-q3",
+        "sme-sector-q4"
+      ],
+      "sections": [
+        "業種比較の原則",
+        "建設業",
+        "製造業",
+        "卸売・小売",
+        "宿泊・飲食・サービス",
+        "物流業",
+        "ベンチャー・小規模受託",
+        "指標の計算例"
+      ],
+      "examples": [
+        "sme-sector-ex1"
+      ]
+    },
+    "sme-environment": {
+      "questions": [
+        "sme-environment-q1",
+        "sme-environment-q2",
+        "sme-environment-q3",
+        "sme-environment-q4",
+        "sme-environment-q5",
+        "sme-environment-q6",
+        "sme-environment-q-r30"
+      ],
+      "sections": [
+        "外部環境の捉え方",
+        "コスト上昇の経路",
+        "価格転嫁の計算",
+        "人手不足の対応",
+        "取引構造",
+        "環境・エネルギー",
+        "供給網のリスク",
+        "雇用・人材育成の支援策",
+        "統計との接続",
+        "価格転嫁と利益維持の条件"
+      ],
+      "examples": [
+        "sme-environment-ex1",
+        "sme-environment-ex-r30"
+      ]
+    },
+    "sme-innovation": {
+      "questions": [
+        "sme-innovation-q1",
+        "sme-innovation-q2",
+        "sme-innovation-q3",
+        "sme-innovation-q4"
+      ],
+      "sections": [
+        "革新と技術",
+        "研究開発の段階",
+        "外部連携",
+        "知的財産",
+        "ブランドと無形資産",
+        "支援の例",
+        "事業化の例",
+        "継続的な改善"
+      ],
+      "examples": [
+        "sme-innovation-ex1"
+      ]
+    },
+    "sme-international": {
+      "questions": [
+        "sme-international-q1",
+        "sme-international-q2",
+        "sme-international-q3",
+        "sme-international-q4"
+      ],
+      "sections": [
+        "海外展開の目的",
+        "形態の比較",
+        "費用と為替",
+        "海外市場の調査",
+        "海外展開支援",
+        "産業集積",
+        "地域と国際の両立",
+        "事例判断"
+      ],
+      "examples": [
+        "sme-international-ex1"
+      ]
+    },
+    "sme-policy-history": {
+      "questions": [
+        "sme-policy-history-q1",
+        "sme-policy-history-q2",
+        "sme-policy-history-q3",
+        "sme-policy-history-q4"
+      ],
+      "sections": [
+        "戦後から高度成長期",
+        "1963年の基本法",
+        "1999年の基本法改正",
+        "2014年の小規模企業振興基本法",
+        "近年の政策論点",
+        "制度変化の具体例",
+        "政策評価",
+        "年代整理"
+      ],
+      "examples": [
+        "sme-policy-history-ex1"
+      ]
+    },
+    "sme-support": {
+      "questions": [
+        "sme-support-q1",
+        "sme-support-q2",
+        "sme-support-q3",
+        "sme-support-q4"
+      ],
+      "sections": [
+        "支援機関の全体像",
+        "中小機構",
+        "地域の相談",
+        "認定経営革新等支援機関",
+        "金融・再生・承継",
+        "専門分野の支援",
+        "相談の事例",
+        "制度検索"
+      ],
+      "examples": [
+        "sme-support-ex1"
+      ]
+    },
+    "sme-regional": {
+      "questions": [
+        "sme-regional-q1",
+        "sme-regional-q2",
+        "sme-regional-q3",
+        "sme-regional-q4"
+      ],
+      "sections": [
+        "地域支援の目的",
+        "商店街・商業集積",
+        "中心市街地",
+        "地域資源と連携",
+        "分野別支援",
+        "協同・共同事業",
+        "評価例",
+        "年度依存"
+      ],
+      "examples": [
+        "sme-regional-ex1"
+      ]
+    },
+    "case1-01": {
+      "questions": [
+        "case1-01-q1",
+        "case1-01-q2",
+        "case1-01-q3",
+        "case1-01-q4"
+      ],
+      "sections": [
+        "二次試験とは",
+        "設問を先に分解する",
+        "与件文の役割",
+        "因果の読み取り",
+        "答案の構成例",
+        "80分の配分"
+      ],
+      "examples": [
+        "case1-01-ex1"
+      ]
+    },
+    "case1-02": {
+      "questions": [
+        "case1-02-q1",
+        "case1-02-q2",
+        "case1-02-q3",
+        "case1-02-q4"
+      ],
+      "sections": [
+        "組織設計の基本",
+        "職能別組織",
+        "事業部制",
+        "プロジェクトと横断チーム",
+        "人事との接続",
+        "答案への適用"
+      ],
+      "examples": [
+        "case1-02-ex1"
+      ]
+    },
+    "case1-03": {
+      "questions": [
+        "case1-03-q1",
+        "case1-03-q2",
+        "case1-03-q3",
+        "case1-03-q4",
+        "case1-03-q-r32"
+      ],
+      "sections": [
+        "根拠と理論の関係",
+        "答案の骨子",
+        "根拠の具体化",
+        "複数要求の配分",
+        "悪い答案の修正",
+        "自己採点と再答案",
+        "複数制約を満たす権限移譲"
+      ],
+      "examples": [
+        "case1-03-ex1",
+        "case1-03-ex-r32"
+      ]
+    },
+    "case1-evidence": {
+      "questions": [
+        "case1-evidence-q1",
+        "case1-evidence-q2",
+        "case1-evidence-q3",
+        "case1-evidence-q4"
+      ],
+      "sections": [
+        "段落の役割",
+        "時間軸",
+        "内部・外部",
+        "根拠の対応",
+        "反証確認",
+        "実践例"
+      ],
+      "examples": [
+        "case1-evidence-ex1"
+      ]
+    },
+    "case1-hr": {
+      "questions": [
+        "case1-hr-q1",
+        "case1-hr-q2",
+        "case1-hr-q3",
+        "case1-hr-q4"
+      ],
+      "sections": [
+        "人的資源管理",
+        "採用・配置",
+        "育成・技能継承",
+        "評価と処遇",
+        "権限委譲",
+        "実行と評価"
+      ],
+      "examples": [
+        "case1-hr-ex1"
+      ]
+    },
+    "case1-succession": {
+      "questions": [
+        "case1-succession-q1",
+        "case1-succession-q2",
+        "case1-succession-q3",
+        "case1-succession-q4"
+      ],
+      "sections": [
+        "成長段階",
+        "承継対象",
+        "組織文化",
+        "変革の進め方",
+        "後継者の例",
+        "答案の視点"
+      ],
+      "examples": [
+        "case1-succession-ex1"
+      ]
+    },
+    "case1-04": {
+      "questions": [
+        "case1-04-q1",
+        "case1-04-q2",
+        "case1-04-q3",
+        "case1-04-q4"
+      ],
+      "sections": [
+        "実戦の順序",
+        "事例設定",
+        "設問1：強み",
+        "設問2：組織課題",
+        "設問3：人事と成長",
+        "振り返り"
+      ],
+      "examples": [
+        "case1-04-ex1"
+      ]
+    },
+    "case2-01": {
+      "questions": [
+        "case2-01-q1",
+        "case2-01-q2",
+        "case2-01-q3",
+        "case2-01-q4"
+      ],
+      "sections": [
+        "事例Ⅱの基本",
+        "設問の制約",
+        "与件の読み取り",
+        "売上の分解",
+        "具体例",
+        "答案の順序"
+      ],
+      "examples": [
+        "case2-01-ex1"
+      ]
+    },
+    "case2-02": {
+      "questions": [
+        "case2-02-q1",
+        "case2-02-q2",
+        "case2-02-q3",
+        "case2-02-q4"
+      ],
+      "sections": [
+        "顧客分析",
+        "強みの発見",
+        "競合分析",
+        "SWOTと施策",
+        "例：地域の茶店",
+        "記述上の注意"
+      ],
+      "examples": [
+        "case2-02-ex1"
+      ]
+    },
+    "case2-03": {
+      "questions": [
+        "case2-03-q1",
+        "case2-03-q2",
+        "case2-03-q3",
+        "case2-03-q4"
+      ],
+      "sections": [
+        "施策の構造",
+        "商品と価格",
+        "流通と販促",
+        "定量例",
+        "悪い答案と修正",
+        "効果の記述"
+      ],
+      "examples": [
+        "case2-03-ex1"
+      ]
+    },
+    "case2-target": {
+      "questions": [
+        "case2-target-q1",
+        "case2-target-q2",
+        "case2-target-q3",
+        "case2-target-q4"
+      ],
+      "sections": [
+        "STPの意味",
+        "細分化の軸",
+        "標的市場選定",
+        "位置付け",
+        "利用場面の例",
+        "答案の判断"
+      ],
+      "examples": [
+        "case2-target-ex1"
+      ]
+    },
+    "case2-loyalty": {
+      "questions": [
+        "case2-loyalty-q1",
+        "case2-loyalty-q2",
+        "case2-loyalty-q3",
+        "case2-loyalty-q4"
+      ],
+      "sections": [
+        "顧客維持",
+        "顧客関係管理",
+        "RFM分析",
+        "LTVの考え方",
+        "具体例",
+        "評価"
+      ],
+      "examples": [
+        "case2-loyalty-ex1"
+      ]
+    },
+    "case2-channel": {
+      "questions": [
+        "case2-channel-q1",
+        "case2-channel-q2",
+        "case2-channel-q3",
+        "case2-channel-q4",
+        "case2-channel-q-r32"
+      ],
+      "sections": [
+        "チャネル",
+        "情報発信",
+        "複数経路の連携",
+        "地域連携",
+        "採算例",
+        "答案",
+        "販路別の増分利益と既存顧客"
+      ],
+      "examples": [
+        "case2-channel-ex1",
+        "case2-channel-ex-r32"
+      ]
+    },
+    "case2-04": {
+      "questions": [
+        "case2-04-q1",
+        "case2-04-q2",
+        "case2-04-q3",
+        "case2-04-q4"
+      ],
+      "sections": [
+        "実戦の準備",
+        "事例設定",
+        "強みと機会",
+        "新規向け施策",
+        "既存向け施策",
+        "採算と検証"
+      ],
+      "examples": [
+        "case2-04-ex1"
+      ]
+    },
+    "case3-01": {
+      "questions": [
+        "case3-01-q1",
+        "case3-01-q2",
+        "case3-01-q3",
+        "case3-01-q4"
+      ],
+      "sections": [
+        "事例Ⅲの基本",
+        "与件の分類",
+        "設問の分解",
+        "原因を区別する",
+        "答案の例",
+        "時間管理"
+      ],
+      "examples": [
+        "case3-01-ex1"
+      ]
+    },
+    "case3-02": {
+      "questions": [
+        "case3-02-q1",
+        "case3-02-q2",
+        "case3-02-q3",
+        "case3-02-q4"
+      ],
+      "sections": [
+        "ボトルネック",
+        "能力の計算",
+        "直列の例",
+        "制約の活用",
+        "製品混合",
+        "答案と限界"
+      ],
+      "examples": [
+        "case3-02-ex1"
+      ]
+    },
+    "case3-03": {
+      "questions": [
+        "case3-03-q1",
+        "case3-03-q2",
+        "case3-03-q3",
+        "case3-03-q4"
+      ],
+      "sections": [
+        "改善の順序",
+        "ECRS",
+        "段取り改善",
+        "動線・配置",
+        "計算例",
+        "答案の具体化"
+      ],
+      "examples": [
+        "case3-03-ex1"
+      ]
+    },
+    "case3-flow": {
+      "questions": [
+        "case3-flow-q1",
+        "case3-flow-q2",
+        "case3-flow-q3",
+        "case3-flow-q4",
+        "case3-flow-q-r32"
+      ],
+      "sections": [
+        "工程図",
+        "サイクルタイムとリードタイム",
+        "タクトタイム",
+        "負荷計算",
+        "仕掛品と時間",
+        "答案",
+        "能力改善後の制約移動"
+      ],
+      "examples": [
+        "case3-flow-ex1",
+        "case3-flow-ex-r32"
+      ]
+    },
+    "case3-quality": {
+      "questions": [
+        "case3-quality-q1",
+        "case3-quality-q2",
+        "case3-quality-q3",
+        "case3-quality-q4"
+      ],
+      "sections": [
+        "品質の考え方",
+        "原因分析",
+        "標準化",
+        "工程で作り込む",
+        "計算と解釈",
+        "再発防止と納期"
+      ],
+      "examples": [
+        "case3-quality-ex1"
+      ]
+    },
+    "case3-planning": {
+      "questions": [
+        "case3-planning-q1",
+        "case3-planning-q2",
+        "case3-planning-q3",
+        "case3-planning-q4"
+      ],
+      "sections": [
+        "生産計画の階層",
+        "受注と見込生産",
+        "資材所要量計画",
+        "計算例",
+        "進捗と変更",
+        "答案"
+      ],
+      "examples": [
+        "case3-planning-ex1"
+      ]
+    },
+    "case3-04": {
+      "questions": [
+        "case3-04-q1",
+        "case3-04-q2",
+        "case3-04-q3",
+        "case3-04-q4"
+      ],
+      "sections": [
+        "設定",
+        "現状の診断",
+        "改善順序",
+        "計算の活用",
+        "新規受注の助言",
+        "答案検証"
+      ],
+      "examples": [
+        "case3-04-ex1"
+      ]
+    },
+    "case4-01": {
+      "questions": [
+        "case4-01-q1",
+        "case4-01-q2",
+        "case4-01-q3",
+        "case4-01-q4"
+      ],
+      "sections": [
+        "経営分析の目的",
+        "収益性",
+        "安全性",
+        "効率性",
+        "比較と原因",
+        "答案の書き方"
+      ],
+      "examples": [
+        "case4-01-ex1"
+      ]
+    },
+    "case4-02": {
+      "questions": [
+        "case4-02-q1",
+        "case4-02-q2",
+        "case4-02-q3",
+        "case4-02-q4"
+      ],
+      "sections": [
+        "CVP分析",
+        "損益分岐点",
+        "目標利益と安全余裕",
+        "追加受注",
+        "内製・外注",
+        "複数製品"
+      ],
+      "examples": [
+        "case4-02-ex1"
+      ]
+    },
+    "case4-03": {
+      "questions": [
+        "case4-03-q1",
+        "case4-03-q2",
+        "case4-03-q3",
+        "case4-03-q4"
+      ],
+      "sections": [
+        "投資評価の基本",
+        "税引後営業CF",
+        "運転資本と残存価値",
+        "NPVの計算",
+        "IRRと回収期間",
+        "資金計画"
+      ],
+      "examples": [
+        "case4-03-ex1"
+      ]
+    },
+    "case4-cash": {
+      "questions": [
+        "case4-cash-q1",
+        "case4-cash-q2",
+        "case4-cash-q3",
+        "case4-cash-q4",
+        "case4-cash-q-r32"
+      ],
+      "sections": [
+        "現金収支",
+        "営業CFの間接法",
+        "投資・財務CF",
+        "運転資本",
+        "資金化期間",
+        "改善助言",
+        "利益と現金不足の同時診断"
+      ],
+      "examples": [
+        "case4-cash-ex1",
+        "case4-cash-ex-r32"
+      ]
+    },
+    "case4-risk": {
+      "questions": [
+        "case4-risk-q1",
+        "case4-risk-q2",
+        "case4-risk-q3",
+        "case4-risk-q4"
+      ],
+      "sections": [
+        "リスクと不確実性",
+        "期待値",
+        "分散",
+        "感度分析",
+        "資本コスト",
+        "意思決定"
+      ],
+      "examples": [
+        "case4-risk-ex1"
+      ]
+    },
+    "case4-calculation": {
+      "questions": [
+        "case4-calculation-q1",
+        "case4-calculation-q2",
+        "case4-calculation-q3",
+        "case4-calculation-q4"
+      ],
+      "sections": [
+        "設問を転記する",
+        "数値の整理",
+        "丸めの順序",
+        "検算の方法",
+        "記述の根拠",
+        "試験中の対処"
+      ],
+      "examples": [
+        "case4-calculation-ex1"
+      ]
+    },
+    "case4-04": {
+      "questions": [
+        "case4-04-q1",
+        "case4-04-q2",
+        "case4-04-q3",
+        "case4-04-q4"
+      ],
+      "sections": [
+        "事例設定",
+        "経営分析",
+        "利益計画",
+        "投資評価",
+        "感度と資金",
+        "実戦の注意"
+      ],
+      "examples": [
+        "case4-04-ex1"
+      ]
+    }
+  },
+  "cases": {
+    "case1-mini-01": [
+      "c1-q1",
+      "c1-q2",
+      "c1-q3"
+    ],
+    "case2-mini-01": [
+      "c2-q1",
+      "c2-q2",
+      "c2-q3"
+    ],
+    "case3-mini-01": [
+      "c3-q1",
+      "c3-q2",
+      "c3-q3"
+    ],
+    "case4-mini-01": [
+      "c4-q1",
+      "c4-q2",
+      "c4-q3"
+    ],
+    "case1-full-01": [
+      "case1-full-01-q1",
+      "case1-full-01-q2",
+      "case1-full-01-q3",
+      "case1-full-01-q4",
+      "case1-full-01-q5"
+    ],
+    "case2-full-01": [
+      "case2-full-01-q1",
+      "case2-full-01-q2",
+      "case2-full-01-q3",
+      "case2-full-01-q4",
+      "case2-full-01-q5"
+    ],
+    "case3-full-01": [
+      "case3-full-01-q1",
+      "case3-full-01-q2",
+      "case3-full-01-q3",
+      "case3-full-01-q4",
+      "case3-full-01-q5"
+    ],
+    "case4-full-01": [
+      "case4-full-01-q1",
+      "case4-full-01-q2",
+      "case4-full-01-q3",
+      "case4-full-01-q4",
+      "case4-full-01-q5"
+    ],
+    "case3-full-02": [
+      "case3-full-02-q1",
+      "case3-full-02-q2",
+      "case3-full-02-q3",
+      "case3-full-02-q4",
+      "case3-full-02-q5"
+    ],
+    "case4-full-02": [
+      "case4-full-02-q1",
+      "case4-full-02-q2",
+      "case4-full-02-q3",
+      "case4-full-02-q4",
+      "case4-full-02-q5"
+    ],
+    "case1-full-02": [
+      "case1-full-02-q1",
+      "case1-full-02-q2",
+      "case1-full-02-q3",
+      "case1-full-02-q4",
+      "case1-full-02-q5"
+    ],
+    "case2-full-02": [
+      "case2-full-02-q1",
+      "case2-full-02-q2",
+      "case2-full-02-q3",
+      "case2-full-02-q4",
+      "case2-full-02-q5"
+    ]
+  }
+}
