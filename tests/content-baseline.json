@@ -492,7 +492,8 @@
         "mgmt-brand-q7",
         "mgmt-brand-q8",
         "mgmt-brand-q9",
-        "mgmt-brand-q-r26"
+        "mgmt-brand-q-r26",
+        "mgmt-brand-q-r45-identity"
       ],
       "sections": [
         "製品の三層",
@@ -506,11 +507,13 @@
         "新製品の定量的・定性的評価",
         "包装・製品カテゴリー・売場での選択",
         "製品寿命の延長・製品入替え",
-        "製品分類とブランド要素を結ぶ"
+        "製品分類とブランド要素を結ぶ",
+        "ブランド・アイデンティティとイメージの差"
       ],
       "examples": [
         "mgmt-brand-ex1",
-        "mgmt-brand-ex-r26"
+        "mgmt-brand-ex-r26",
+        "mgmt-brand-ex-r45-identity"
       ]
     },
     "mgmt-pricing": {
@@ -1390,7 +1393,8 @@
         "mgmt-05-q5",
         "mgmt-05-q6",
         "mgmt-05-q7",
-        "mgmt-05-q-r25"
+        "mgmt-05-q-r25",
+        "mgmt-05-q-r45-premise"
       ],
       "sections": [
         "組織の基本問題",
@@ -1403,10 +1407,12 @@
         "持株会社とネットワーク組織",
         "統制範囲と組織階層",
         "権限受容説と意思決定の前提",
-        "組織の成立条件と貢献・誘因の均衡"
+        "組織の成立条件と貢献・誘因の均衡",
+        "サイモンの事実前提・価値前提と権限"
       ],
       "examples": [
-        "mgmt-05-ex-r25"
+        "mgmt-05-ex-r25",
+        "mgmt-05-ex-r45-premise"
       ]
     },
     "mgmt-network": {
@@ -1476,7 +1482,8 @@
         "mgmt-communication-q6",
         "mgmt-communication-q7",
         "mgmt-communication-q8",
-        "mgmt-communication-q-r25"
+        "mgmt-communication-q-r25",
+        "mgmt-communication-q-r45-advertising"
       ],
       "sections": [
         "伝えることと伝わること",
@@ -1489,11 +1496,13 @@
         "成果を利益で考える",
         "人的販売の過程と購買後フォロー",
         "段階的依頼と心理効果",
-        "製品の普及段階と対象別販売促進"
+        "製品の普及段階と対象別販売促進",
+        "広告表現・比較広告・広告であることの明示"
       ],
       "examples": [
         "mgmt-communication-ex1",
-        "mgmt-communication-ex-r25"
+        "mgmt-communication-ex-r25",
+        "mgmt-communication-ex-r45-advertising"
       ]
     },
     "ops-qc": {
@@ -2562,7 +2571,8 @@
         "mgmt-culture-q3",
         "mgmt-culture-q4",
         "mgmt-culture-q5",
-        "mgmt-culture-q6"
+        "mgmt-culture-q6",
+        "mgmt-culture-q-r45-od"
       ],
       "sections": [
         "組織文化とは",
@@ -2572,10 +2582,12 @@
         "コッターの変革プロセス",
         "組織開発（OD）",
         "組織のライフサイクル",
-        "事業承継の事例"
+        "事業承継の事例",
+        "組織開発の契約・診断・介入・終結"
       ],
       "examples": [
-        "mgmt-culture-ex1"
+        "mgmt-culture-ex1",
+        "mgmt-culture-ex-r45-od"
       ]
     },
     "mgmt-08": {
@@ -2585,7 +2597,9 @@
         "mgmt-08-q3",
         "mgmt-08-q4",
         "mgmt-08-q5",
-        "mgmt-08-q6"
+        "mgmt-08-q6",
+        "mgmt-08-q-r45-deemed",
+        "mgmt-08-q-r45-wage"
       ],
       "sections": [
         "人事管理と労働法",
@@ -2595,10 +2609,14 @@
         "年次有給休暇",
         "有期雇用と解雇",
         "均等待遇と安全衛生",
-        "法改正と試験年度"
+        "法改正と試験年度",
+        "事業場外みなし労働時間制の適用条件と割増賃金",
+        "賃金支払五原則と代理人・使者の区別"
       ],
       "examples": [
-        "mgmt-08-ex1"
+        "mgmt-08-ex1",
+        "mgmt-08-ex-r45-deemed",
+        "mgmt-08-ex-r45-wage"
       ]
     },
     "mgmt-labor-employment": {
@@ -2654,7 +2672,8 @@
         "mgmt-labor-safety-q3",
         "mgmt-labor-safety-q4",
         "mgmt-labor-safety-q5",
-        "mgmt-labor-safety-q6"
+        "mgmt-labor-safety-q6",
+        "mgmt-labor-safety-q-r45-pension"
       ],
       "sections": [
         "安全衛生管理の役割",
@@ -2664,10 +2683,12 @@
         "労働保険の二制度",
         "社会保険の区別",
         "短時間労働者の2026年改正",
-        "経営判断への接続"
+        "経営判断への接続",
+        "在職老齢年金の基準額と支給停止額"
       ],
       "examples": [
-        "mgmt-labor-safety-ex1"
+        "mgmt-labor-safety-ex1",
+        "mgmt-labor-safety-ex-r45-pension"
       ]
     },
     "ops-01": {
