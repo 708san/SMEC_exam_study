@@ -495,3 +495,6 @@ assert.equal(run('Object.keys(officialTopicIndex["2026-econ"]).length'),25);asse
 
 // R41: IT official index, key and calculations.
 assert.equal(run('Object.keys(officialTopicIndex["2026-it"]).length'),25);assert(run('officialExams.find(e=>e.subject==="it").labels.every(l=>officialTopicIndex["2026-it"][l]?.topics.every(id=>lessons[id]))'));assert.equal(run('officialExams.find(e=>e.subject==="it").answers.join("")'),'アオエオウアオエイウイウアイイエエエイエイアウイエ');assert(run('officialExams.find(e=>e.subject==="it").weights.every(w=>w===4)'));assert(run('officialReview(officialExams.find(e=>e.subject==="it"),gradeOfficial({},officialExams.find(e=>e.subject==="it")))').includes('論点対応 25 / 25'));assert.equal(900/(360/450),1125);assert.equal(400+12*33,796);assert.equal(400+12*34,808);assert.equal((2*.75*.6/(.75+.6)).toFixed(3),'0.667');
+
+// R42: partial management mapping explicitly preserves unmatched questions.
+assert.equal(run('Object.keys(officialTopicIndex["2026-mgmt"]).length'),14);assert(run('Object.values(officialTopicIndex["2026-mgmt"]).every(m=>m.topics.every(id=>lessons[id]))'));assert(run('officialReview(officialExams.find(e=>e.subject==="mgmt"),gradeOfficial({},officialExams.find(e=>e.subject==="mgmt")))').includes('未対応の誤答 27件'));assert.equal(80-20-35,25);
