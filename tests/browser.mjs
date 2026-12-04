@@ -148,6 +148,13 @@ try{
  assert((await readState()).read['case4-03']);
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'second lesson mobile overflow');
  await page.locator('nav [data-page="scores"]').click();
+ await page.locator('#exam-select').selectOption('2025-fin');
+ await page.locator('#officialform [name="q0"]').selectOption('イ');
+ assert.equal(await page.locator('#officialform [name="q0"]').inputValue(),'イ');
+ await page.locator('#exam-select').selectOption('2026-fin');
+ assert.equal(await page.locator('#officialform [name="q0"]').inputValue(),'');
+ await page.locator('#exam-select').selectOption('2025-fin');
+ assert.equal(await page.locator('#officialform [name="q0"]').inputValue(),'イ');
  await page.locator('#exam-select').selectOption('2026-mgmt');
  await page.locator('#officialform [name="q0"]').selectOption('ア');
  await page.reload();await page.getByRole('heading',{name:'学習ダッシュボード'}).waitFor();

@@ -243,7 +243,8 @@
         "econ-distribution-q4",
         "econ-distribution-q5",
         "econ-distribution-q6",
-        "econ-distribution-q7"
+        "econ-distribution-q7",
+        "econ-distribution-q-r47-tax"
       ],
       "sections": [
         "所得はどう分配されるか",
@@ -255,10 +256,12 @@
         "要素市場での報酬と経済レント",
         "社会厚生関数：ベンサムとロールズ",
         "国際的な資本・労働移動と所得分配",
-        "最低賃金と労働市場の余剰"
+        "最低賃金と労働市場の余剰",
+        "定額控除と限界税率・平均税率"
       ],
       "examples": [
-        "econ-distribution-ex1"
+        "econ-distribution-ex1",
+        "econ-distribution-ex-r47-tax"
       ]
     },
     "fin-closing": {
@@ -389,7 +392,8 @@
         "fin-valuation-q3",
         "fin-valuation-q4",
         "fin-valuation-q5",
-        "fin-valuation-q6"
+        "fin-valuation-q6",
+        "fin-valuation-q-r47-multiples"
       ],
       "sections": [
         "企業価値は帳簿価額と異なる",
@@ -399,10 +403,12 @@
         "市場比較法",
         "評価の限界",
         "PER・PBR・配当割引を使い分ける",
-        "買収評価：資産・収益・市場の三方向"
+        "買収評価：資産・収益・市場の三方向",
+        "企業価値倍率と株主価値倍率をつなぐ"
       ],
       "examples": [
-        "fin-valuation-ex1"
+        "fin-valuation-ex1",
+        "fin-valuation-ex-r47-multiples"
       ]
     },
     "fin-derivatives": {
@@ -1051,7 +1057,8 @@
         "econ-07-q3",
         "econ-07-q4",
         "econ-07-q5",
-        "econ-07-q6"
+        "econ-07-q6",
+        "econ-07-q-r47-accelerator"
       ],
       "sections": [
         "需要不足で生産が決まるモデル",
@@ -1061,10 +1068,12 @@
         "均衡財政乗数と開放経済",
         "モデルの限界",
         "貯蓄投資図と倹約のパラドックス",
-        "比例税・輸入を含む乗数を導く"
+        "比例税・輸入を含む乗数を導く",
+        "加速度原理：生産水準と純投資の変化"
       ],
       "examples": [
-        "econ-07-ex1"
+        "econ-07-ex1",
+        "econ-07-ex-r47-accelerator"
       ]
     },
     "econ-09": {
@@ -1194,7 +1203,8 @@
         "fin-budget-q4",
         "fin-budget-q5",
         "fin-budget-q6",
-        "fin-budget-audit-20261203-q1"
+        "fin-budget-audit-20261203-q1",
+        "fin-budget-q-r47-material"
       ],
       "sections": [
         "予算を作る意味",
@@ -1205,11 +1215,13 @@
         "管理にどう使うか",
         "実際労務費を発生主義で計算する",
         "責任会計と管理可能利益",
-        "製造間接費差異の三分法を数値で理解する"
+        "製造間接費差異の三分法を数値で理解する",
+        "先入先出法の実際材料費と予定消費額"
       ],
       "examples": [
         "fin-budget-ex1",
-        "fin-budget-audit-20261203-ex1"
+        "fin-budget-audit-20261203-ex1",
+        "fin-budget-ex-r47-material"
       ]
     },
     "fin-mix": {
