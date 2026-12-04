@@ -770,7 +770,8 @@
         "it-03-q9",
         "it-03-q-r28",
         "it-03-q-r36",
-        "it-03-q-r38"
+        "it-03-q-r38",
+        "it-03-q-r41"
       ],
       "sections": [
         "データベースが必要な理由",
@@ -786,13 +787,15 @@
         "同時実行と障害回復",
         "同時実行の異常と分離レベル",
         "外部結合と件数集計の落とし穴",
-        "複数表結合で売上が二重計上される理由"
+        "複数表結合で売上が二重計上される理由",
+        "コード体系の選択と変更耐性"
       ],
       "examples": [
         "it-03-ex1",
         "it-03-ex-r28",
         "it-03-ex-r36",
-        "it-03-ex-r38"
+        "it-03-ex-r38",
+        "it-03-ex-r41"
       ]
     },
     "it-statistics": {
@@ -1888,7 +1891,8 @@
         "it-project-q6",
         "it-project-q7",
         "it-project-q8",
-        "it-project-q9"
+        "it-project-q9",
+        "it-project-q-r41"
       ],
       "sections": [
         "プロジェクトと運用",
@@ -1900,10 +1904,12 @@
         "サービス管理",
         "運用体制",
         "完成時費用見積りを仮定から選ぶ",
-        "サービス停止と時間目標を比較する"
+        "サービス停止と時間目標を比較する",
+        "出来高管理の完成時費用予測"
       ],
       "examples": [
-        "it-project-ex1"
+        "it-project-ex1",
+        "it-project-ex-r41"
       ]
     },
     "sme-01": {
@@ -2938,7 +2944,8 @@
         "it-07-q4",
         "it-07-q5",
         "it-07-q6",
-        "it-07-q7"
+        "it-07-q7",
+        "it-07-q-r41"
       ],
       "sections": [
         "分析の種類",
@@ -2948,10 +2955,12 @@
         "ニューラルネットワークと深層学習",
         "生成AIと大規模言語モデル",
         "ガバナンスと2026年資料",
-        "導入と継続評価"
+        "導入と継続評価",
+        "適合率・再現率と調和平均"
       ],
       "examples": [
-        "it-07-ex1"
+        "it-07-ex1",
+        "it-07-ex-r41"
       ]
     },
     "it-08": {
@@ -3035,7 +3044,8 @@
         "it-procurement-q5",
         "it-procurement-q6",
         "it-procurement-q7",
-        "it-procurement-q-r30"
+        "it-procurement-q-r30",
+        "it-procurement-q-r41"
       ],
       "sections": [
         "調達の出発点",
@@ -3046,11 +3056,13 @@
         "現在価値とNPV",
         "品質・価値の評価",
         "調達後の管理",
-        "総保有費用と割引現在価値を区別する"
+        "総保有費用と割引現在価値を区別する",
+        "利用者数と総保有費用の逆算"
       ],
       "examples": [
         "it-procurement-ex1",
-        "it-procurement-ex-r30"
+        "it-procurement-ex-r30",
+        "it-procurement-ex-r41"
       ]
     },
     "law-02": {
