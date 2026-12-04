@@ -701,7 +701,10 @@
         "law-06-q8",
         "law-06-q9",
         "law-06-q10",
-        "law-06-q-r44-utility"
+        "law-06-q-r44-utility",
+        "law-06-q-r50-compensation",
+        "law-06-q-r50-trademark",
+        "law-06-q-r50-copyright"
       ],
       "sections": [
         "知的財産を保護する理由",
@@ -716,11 +719,17 @@
         "著作隣接権と著作者の権利",
         "特許手続を四つの時計で整理する",
         "登録後の見直し：異議と無効審判",
-        "実用新案技術評価書の役割と権利行使"
+        "実用新案技術評価書の役割と権利行使",
+        "特許出願公開から登録までの補償金",
+        "商標の不使用取消：使用者・期間・立証",
+        "著作権の譲渡・翻案・著作者人格権"
       ],
       "examples": [
         "law-06-ex1",
-        "law-06-ex-r44-utility"
+        "law-06-ex-r44-utility",
+        "law-06-ex-r50-compensation",
+        "law-06-ex-r50-trademark",
+        "law-06-ex-r50-copyright"
       ]
     },
     "it-01": {
@@ -3180,7 +3189,8 @@
         "law-03-q4",
         "law-03-q5",
         "law-03-q6",
-        "law-03-q-r44-whistle"
+        "law-03-q-r44-whistle",
+        "law-03-q-r50-board"
       ],
       "sections": [
         "所有と経営の分離",
@@ -3191,11 +3201,13 @@
         "監査役・会計参与・会計監査人",
         "委員会型の比較",
         "善管注意義務・忠実義務・利益相反",
-        "公益通報対応の仕組みと2026年12月改正"
+        "公益通報対応の仕組みと2026年12月改正",
+        "取締役会決議：特別利害関係と定足数"
       ],
       "examples": [
         "law-03-ex1",
-        "law-03-ex-r44-whistle"
+        "law-03-ex-r44-whistle",
+        "law-03-ex-r50-board"
       ]
     },
     "law-07": {
