@@ -792,7 +792,8 @@
         "it-03-q-r28",
         "it-03-q-r36",
         "it-03-q-r38",
-        "it-03-q-r41"
+        "it-03-q-r41",
+        "it-03-q-r48-outercount"
       ],
       "sections": [
         "データベースが必要な理由",
@@ -809,14 +810,16 @@
         "同時実行の異常と分離レベル",
         "外部結合と件数集計の落とし穴",
         "複数表結合で売上が二重計上される理由",
-        "コード体系の選択と変更耐性"
+        "コード体系の選択と変更耐性",
+        "外部結合とCOUNTの空値の扱い"
       ],
       "examples": [
         "it-03-ex1",
         "it-03-ex-r28",
         "it-03-ex-r36",
         "it-03-ex-r38",
-        "it-03-ex-r41"
+        "it-03-ex-r41",
+        "it-03-ex-r48-outercount"
       ]
     },
     "it-statistics": {
@@ -2840,7 +2843,8 @@
         "ops-pert-q4",
         "ops-pert-q5",
         "ops-pert-q6",
-        "ops-pert-q-r36"
+        "ops-pert-q-r36",
+        "ops-pert-q-r48-johnson"
       ],
       "sections": [
         "日程計画の階層",
@@ -2851,11 +2855,13 @@
         "ラインのサイクルタイム",
         "編成効率と遅れ",
         "二次試験への応用",
-        "複数クリティカルパスと短縮の効果"
+        "複数クリティカルパスと短縮の効果",
+        "二工程フローショップのジョンソン法と非稼働時間"
       ],
       "examples": [
         "ops-pert-ex1",
-        "ops-pert-ex-r36"
+        "ops-pert-ex-r36",
+        "ops-pert-ex-r48-johnson"
       ]
     },
     "ops-07": {
@@ -2990,7 +2996,8 @@
         "ops-logistics-q4",
         "ops-logistics-q5",
         "ops-logistics-q6",
-        "ops-logistics-audit-20261203-q1"
+        "ops-logistics-audit-20261203-q1",
+        "ops-logistics-q-r48-loaded"
       ],
       "sections": [
         "輸送と配送の選択",
@@ -3001,11 +3008,13 @@
         "物流システム",
         "2025・2026年の物流効率化法",
         "現場の改善と制度の接続",
-        "共同配送の便益を距離と固定費に分解する"
+        "共同配送の便益を距離と固定費に分解する",
+        "共同輸送と実車率・積載率の関係"
       ],
       "examples": [
         "ops-logistics-ex1",
-        "ops-logistics-audit-20261203-ex1"
+        "ops-logistics-audit-20261203-ex1",
+        "ops-logistics-ex-r48-loaded"
       ]
     },
     "it-07": {
@@ -3017,7 +3026,8 @@
         "it-07-q5",
         "it-07-q6",
         "it-07-q7",
-        "it-07-q-r41"
+        "it-07-q-r41",
+        "it-07-q-r48-regression"
       ],
       "sections": [
         "分析の種類",
@@ -3028,11 +3038,13 @@
         "生成AIと大規模言語モデル",
         "ガバナンスと2026年資料",
         "導入と継続評価",
-        "適合率・再現率と調和平均"
+        "適合率・再現率と調和平均",
+        "回帰誤差の三指標と外れ値の影響"
       ],
       "examples": [
         "it-07-ex1",
-        "it-07-ex-r41"
+        "it-07-ex-r41",
+        "it-07-ex-r48-regression"
       ]
     },
     "it-08": {

@@ -148,6 +148,8 @@ try{
  assert((await readState()).read['case4-03']);
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'second lesson mobile overflow');
  await page.locator('nav [data-page="scores"]').click();
+ await page.locator('#exam-select').selectOption('2025-it');
+ assert((await page.locator('main').innerText()).includes('全員正解'));
  await page.locator('#exam-select').selectOption('2025-fin');
  await page.locator('#officialform [name="q0"]').selectOption('イ');
  assert.equal(await page.locator('#officialform [name="q0"]').inputValue(),'イ');
