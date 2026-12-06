@@ -802,7 +802,8 @@
         "it-03-q-r36",
         "it-03-q-r38",
         "it-03-q-r41",
-        "it-03-q-r48-outercount"
+        "it-03-q-r48-outercount",
+        "it-03-q-r52-key"
       ],
       "sections": [
         "データベースが必要な理由",
@@ -828,7 +829,8 @@
         "it-03-ex-r36",
         "it-03-ex-r38",
         "it-03-ex-r41",
-        "it-03-ex-r48-outercount"
+        "it-03-ex-r48-outercount",
+        "it-03-ex-r52-key"
       ]
     },
     "it-statistics": {
@@ -841,7 +843,8 @@
         "it-statistics-q6",
         "it-statistics-q7",
         "it-statistics-q8",
-        "it-statistics-q9"
+        "it-statistics-q9",
+        "it-statistics-q-r52-bayes"
       ],
       "sections": [
         "データから問いを作る",
@@ -857,7 +860,8 @@
         "検定統計量と仮説の実務解釈"
       ],
       "examples": [
-        "it-statistics-ex1"
+        "it-statistics-ex1",
+        "it-statistics-ex-r52-bayes"
       ]
     },
     "sme-02": {
@@ -1828,7 +1832,8 @@
         "it-algorithm-q5",
         "it-algorithm-q6",
         "it-algorithm-q7",
-        "it-algorithm-q8"
+        "it-algorithm-q8",
+        "it-algorithm-q-r52-trace"
       ],
       "sections": [
         "アルゴリズムとは",
@@ -1843,7 +1848,8 @@
         "整列と安定性・計算量"
       ],
       "examples": [
-        "it-algorithm-ex1"
+        "it-algorithm-ex1",
+        "it-algorithm-ex-r52-trace"
       ]
     },
     "it-performance": {
@@ -1857,7 +1863,8 @@
         "it-performance-q7",
         "it-performance-q8",
         "it-performance-q9",
-        "it-performance-q-r30"
+        "it-performance-q-r30",
+        "it-performance-q-r52-queue"
       ],
       "sections": [
         "性能指標",
@@ -1876,7 +1883,8 @@
       "examples": [
         "it-performance-ex1",
         "it-performance-ex2",
-        "it-performance-ex-r30"
+        "it-performance-ex-r30",
+        "it-performance-ex-r52-queue"
       ]
     },
     "it-05": {
