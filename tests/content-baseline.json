@@ -869,7 +869,8 @@
         "sme-02-q5",
         "sme-02-q6",
         "sme-02-q-r30",
-        "sme-02-q-r46-assets"
+        "sme-02-q-r46-assets",
+        "sme-02-q-r51-ratio"
       ],
       "sections": [
         "白書の読み方",
@@ -883,12 +884,14 @@
         "2026年白書を章単位で学ぶ",
         "図表の読解：分子・分母の分解",
         "白書の図表を比較可能な数値に直す",
-        "資産構成・借入金依存度・手元流動性の違い"
+        "資産構成・借入金依存度・手元流動性の違い",
+        "統計読解：投資額と増加率の逆転"
       ],
       "examples": [
         "sme-02-ex1",
         "sme-02-ex-r30",
-        "sme-02-ex-r46-assets"
+        "sme-02-ex-r46-assets",
+        "sme-02-ex-r51-ratio"
       ]
     },
     "sme-03": {
@@ -2029,7 +2032,8 @@
         "sme-08-q6",
         "sme-08-q7",
         "sme-08-q8",
-        "sme-08-q-r46-retirement"
+        "sme-08-q-r46-retirement",
+        "sme-08-q-r51-safetyloan"
       ],
       "sections": [
         "経営安定と再生",
@@ -2043,11 +2047,13 @@
         "年度確認",
         "二つの共済：目的・掛金・受取方法",
         "経営セーフティ共済の再加入時の税務",
-        "従業員退職金の中退共と事業主向け共済の区別"
+        "従業員退職金の中退共と事業主向け共済の区別",
+        "経営セーフティ共済：借入可能額と掛金権利の控除"
       ],
       "examples": [
         "sme-08-ex1",
-        "sme-08-ex-r46-retirement"
+        "sme-08-ex-r46-retirement",
+        "sme-08-ex-r51-safetyloan"
       ]
     },
     "sme-transaction": {
@@ -3530,7 +3536,8 @@
         "sme-07-q3",
         "sme-07-q4",
         "sme-07-q-r30",
-        "sme-07-q-r46-digital"
+        "sme-07-q-r46-digital",
+        "sme-07-q-r51-locaben"
       ],
       "sections": [
         "経営基盤強化",
@@ -3542,12 +3549,14 @@
         "人材育成と改善",
         "制度更新",
         "生産性改善と人材投資の効果測定",
-        "デジタル化の四段階と調査の回答分母"
+        "デジタル化の四段階と調査の回答分母",
+        "ローカルベンチマーク：数字から業務の原因を探る"
       ],
       "examples": [
         "sme-07-ex1",
         "sme-07-ex-r30",
-        "sme-07-ex-r46-digital"
+        "sme-07-ex-r46-digital",
+        "sme-07-ex-r51-locaben"
       ]
     },
     "sme-09": {
@@ -3606,7 +3615,8 @@
         "sme-environment-q4",
         "sme-environment-q5",
         "sme-environment-q6",
-        "sme-environment-q-r30"
+        "sme-environment-q-r30",
+        "sme-environment-q-r51-wagegap"
       ],
       "sections": [
         "外部環境の捉え方",
@@ -3618,11 +3628,13 @@
         "供給網のリスク",
         "雇用・人材育成の支援策",
         "統計との接続",
-        "価格転嫁と利益維持の条件"
+        "価格転嫁と利益維持の条件",
+        "賃金格差指数：比較対象と構成効果"
       ],
       "examples": [
         "sme-environment-ex1",
-        "sme-environment-ex-r30"
+        "sme-environment-ex-r30",
+        "sme-environment-ex-r51-wagegap"
       ]
     },
     "sme-innovation": {
