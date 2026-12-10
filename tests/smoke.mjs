@@ -529,3 +529,7 @@ for(const [id,key,label] of [["2025-ops",["イ2","ア2","イ3","ウ2","イ2","�
 // 第52回：本文再構成の保全と理解確認
 for(const [id,tag,h] of [["it-03","key","キーとER図"],["it-algorithm","trace","制御構造とトレース"],["it-statistics","bayes","確率と条件付き確率"],["it-performance","queue","待ち行列の直感"]]){assert(lessons[id].questions.some(q=>q.id===id+'-q-r52-'+tag));assert(lessons[id].workedExamples.some(x=>x.id===id+'-ex-r52-'+tag&&x.section===h));assert(lessons[id].textRevision.sections.includes(h));}
 assert(lessons['it-03'].sections.find(s=>s[0]==='キーとER図')[1].includes('極小のスーパーキー'));assert.equal(Math.max(...[6,1,8,3]),8);assert.equal([6,1,8,3].length-1,3);assert.equal((80/(80+198)*100).toFixed(1),'28.8');assert.equal(1/(1-.75)-1,3);assert.equal(100*99/2,4950);assert.equal(1000*999/2,499500);
+
+// R53: cross-statement reconciliation and incremental cash flow
+for(const [id,tag,h] of [["fin-bookkeeping","accrual","仕訳から残高へ：小さな店舗の1か月"],["fin-statements","three","三表をつなぐ例"],["fin-cashflow","direct","間接法の考え方"],["fin-investment","increment","利益とキャッシュフローの違い"]]){assert(lessons[id].questions.some(q=>q.id===id+'-q-r53-'+tag&&q.answer===3));assert(lessons[id].workedExamples.some(x=>x.id===id+'-ex-r53-'+tag&&x.section===h));assert(lessons[id].textRevision.sections.includes(h));}
+{const cash=65+20-50+20,assets=cash+18+(50-10),debt=20,equity=103-10,ocf=-10+10+20;assert.equal(cash,55);assert.equal(assets,113);assert.equal(assets,debt+equity);assert.equal(ocf,20);assert.equal(65+ocf-50+20,cash);assert.equal((80-30-10-20)*.7+20,34);assert.equal(40-(40-20)*.3,34);}

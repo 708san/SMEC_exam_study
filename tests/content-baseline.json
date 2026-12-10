@@ -1153,7 +1153,8 @@
         "fin-statements-q3",
         "fin-statements-q4",
         "fin-statements-q5",
-        "fin-statements-q6"
+        "fin-statements-q6",
+        "fin-statements-q-r53-three"
       ],
       "sections": [
         "期間と時点の違い",
@@ -1166,7 +1167,9 @@
         "正常営業循環基準と一年基準",
         "固定資産・投資の損益表示"
       ],
-      "examples": []
+      "examples": [
+        "fin-statements-ex-r53-three"
+      ]
     },
     "fin-bookkeeping": {
       "questions": [
@@ -1175,7 +1178,8 @@
         "fin-bookkeeping-q3",
         "fin-bookkeeping-q4",
         "fin-bookkeeping-q5",
-        "fin-bookkeeping-q6"
+        "fin-bookkeeping-q6",
+        "fin-bookkeeping-q-r53-accrual"
       ],
       "sections": [
         "簿記は取引の二面を記録する",
@@ -1189,7 +1193,8 @@
         "前払利息と借入元本"
       ],
       "examples": [
-        "fin-bookkeeping-ex1"
+        "fin-bookkeeping-ex1",
+        "fin-bookkeeping-ex-r53-accrual"
       ]
     },
     "fin-analysis": {
@@ -1278,7 +1283,8 @@
         "fin-investment-q4",
         "fin-investment-q5",
         "fin-investment-q6",
-        "fin-investment-q-r31"
+        "fin-investment-q-r31",
+        "fin-investment-q-r53-increment"
       ],
       "sections": [
         "時間価値",
@@ -1294,7 +1300,8 @@
       ],
       "examples": [
         "fin-investment-ex1",
-        "fin-investment-ex-r31"
+        "fin-investment-ex-r31",
+        "fin-investment-ex-r53-increment"
       ]
     },
     "fin-working-capital": {
@@ -2095,7 +2102,8 @@
         "fin-cashflow-q1",
         "fin-cashflow-q2",
         "fin-cashflow-q3",
-        "fin-cashflow-q4"
+        "fin-cashflow-q4",
+        "fin-cashflow-q-r53-direct"
       ],
       "sections": [
         "黒字でも現金がなくなる理由",
@@ -2107,7 +2115,8 @@
         "資金繰り改善を考える"
       ],
       "examples": [
-        "fin-cashflow-ex1"
+        "fin-cashflow-ex1",
+        "fin-cashflow-ex-r53-direct"
       ]
     },
     "fin-cvp": {
