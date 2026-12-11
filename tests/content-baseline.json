@@ -1048,7 +1048,8 @@
         "econ-04-q5",
         "econ-04-q6",
         "econ-04-q-r38",
-        "econ-04-q-r40"
+        "econ-04-q-r40",
+        "econ-04-q-r54-cap"
       ],
       "sections": [
         "価格は行動を変える",
@@ -1066,7 +1067,8 @@
       "examples": [
         "econ-04-ex1",
         "econ-04-ex-r38",
-        "econ-04-ex-r40"
+        "econ-04-ex-r40",
+        "econ-04-ex-r54-cap"
       ]
     },
     "econ-07": {
@@ -1077,7 +1079,8 @@
         "econ-07-q4",
         "econ-07-q5",
         "econ-07-q6",
-        "econ-07-q-r47-accelerator"
+        "econ-07-q-r47-accelerator",
+        "econ-07-q-r54-leak"
       ],
       "sections": [
         "需要不足で生産が決まるモデル",
@@ -1092,7 +1095,8 @@
       ],
       "examples": [
         "econ-07-ex1",
-        "econ-07-ex-r47-accelerator"
+        "econ-07-ex-r47-accelerator",
+        "econ-07-ex-r54-leak"
       ]
     },
     "econ-09": {
@@ -1103,7 +1107,8 @@
         "econ-09-q4",
         "econ-09-q5",
         "econ-09-q6",
-        "econ-09-q-r31"
+        "econ-09-q-r31",
+        "econ-09-q-r54-policy"
       ],
       "sections": [
         "二つの市場を結ぶ",
@@ -1119,7 +1124,8 @@
       "examples": [
         "econ-09-ex1",
         "econ-09-ex2",
-        "econ-09-ex-r31"
+        "econ-09-ex-r31",
+        "econ-09-ex-r54-policy"
       ]
     },
     "econ-welfare": {
@@ -2190,7 +2196,8 @@
         "econ-06-q3",
         "econ-06-q4",
         "econ-06-audit-20261203-q1",
-        "econ-06-q-r31"
+        "econ-06-q-r31",
+        "econ-06-q-r54-external"
       ],
       "sections": [
         "市場が効率的になる前提",
@@ -2205,7 +2212,8 @@
       "examples": [
         "econ-06-ex1",
         "econ-06-audit-20261203-ex1",
-        "econ-06-ex-r31"
+        "econ-06-ex-r31",
+        "econ-06-ex-r54-external"
       ]
     },
     "econ-game": {
