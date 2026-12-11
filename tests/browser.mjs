@@ -192,9 +192,19 @@ try{
  await page.locator('#caseform button').click();
  await page.getByRole('heading',{name:'解答例・自己採点'}).waitFor();
  assert.equal(await page.getByRole('heading',{name:'別解例 1'}).count(),5);
+ assert.equal(await page.getByText('与件から答案を作る手順',{exact:true}).count(),5);
+ await page.getByText('与件から答案を作る手順',{exact:true}).first().click();
+ await page.getByText('設問要求：',{exact:true}).first().waitFor();
+ assert.equal(await page.locator('a[href="#case-paragraph-1"]').first().getAttribute('href'),'#case-paragraph-1');
+ assert.equal(await page.locator('#case-paragraph-1').count(),1);
+
  await page.locator('#casegrade [name="r0-0"]').check();
  await page.locator('#casegrade button.primary').click();
  assert.equal((await readState()).caseHistory.at(-1).score,5);
+ await page.getByRole('heading',{name:'保存済みの設問別自己採点'}).waitFor();
+ assert((await page.getByRole('row').filter({hasText:'第1問'}).innerText()).includes('5 / 25'));
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'case guide mobile overflow');
+
  await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
  await page.reload();await page.getByRole('heading',{name:'学習ダッシュボード'}).waitFor();
  await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
