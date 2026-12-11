@@ -585,3 +585,10 @@ run('state=blank();delete state.rounds;delete state.roundReads;state=validate(st
 assert(dom.innerHTML.includes('第1周の進捗'));
 assert(dom.innerHTML.includes('次の周回を開始'));
 console.log('PASS: independent course rounds, legacy migration, revision checks, completion and backup');
+
+run('state=blank();page="study";selected="fin";topicFilter="all";const t1=orderedTopics(subject("fin"))[0];recordRoundRead(topic(t1.id));render()');
+assert(dom.innerHTML.includes('単元一覧'));
+assert(dom.innerHTML.includes('data-jump="practice"'));
+run('topicFilter="done";render()');assert(dom.innerHTML.includes('該当する単元はありません'));
+run('topicFilter="practice";render()');assert(dom.innerHTML.includes('演習未完了'));
+console.log('PASS: next incomplete unit and topic filters');

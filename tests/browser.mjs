@@ -56,6 +56,9 @@ try{
  await page.locator('[data-subject="fin"]').click();
  await page.locator('[data-round="1"][data-course="fin"]').click();
  await page.getByRole('heading',{name:'第2周の進捗'}).waitFor();
+ await page.locator('[data-topic-filter="done"]').click();
+ await page.getByText('該当する単元はありません。',{exact:true}).waitFor();
+ await page.locator('[data-topic-filter="all"]').click();
  await page.locator('button[data-topic="fin-cvp"]').last().click();
  await page.getByText('第2周｜この単元',{exact:true}).waitFor();
  await page.locator('[data-read="fin-cvp"]').click();
