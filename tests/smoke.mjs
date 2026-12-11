@@ -549,3 +549,46 @@ assert(cases.every(c=>c.questions.every(q=>q.guide)));assert.equal((-300+120/1.1
 
 // R57: structural quality audit, not learning-outcome certification
 await import('./learning-quality.mjs');
+
+/* Independent reading/practice in repeated course rounds; old saves remain readable. */
+run('state=blank();page="study";selected="fin-cvp";feedback=null;state.read["fin-cvp"]={date:day(),revision:lessons["fin-cvp"].revision};state.attempts=[{q:"fin-cvp-q1",correct:true,date:day()}]');
+assert.equal(run('roundTopic(topic("fin-cvp"),1).read'),true);
+assert.equal(run('roundTopic(topic("fin-cvp"),1).attempted'),1);
+assert.equal(run('switchRound(subject("fin"),1)'),true);
+assert.equal(run('courseRound(subject("fin")).active'),2);
+assert.equal(run('courseRound(subject("econ")).active'),1);
+assert.equal(run('roundTopic(topic("fin-cvp"),2).read'),false);
+assert.equal(run('roundTopic(topic("fin-cvp"),2).attempted'),0);
+run('recordRoundRead(topic("fin-cvp"))');
+assert.equal(run('roundTopic(topic("fin-cvp"),1).read'),true);
+assert.equal(run('roundTopic(topic("fin-cvp"),2).read'),true);
+run('state.attempts.push(...lessons["fin-cvp"].questions.map(q=>({q:q.id,correct:false,date:day(),round:2})))');
+assert.equal(run('roundTopic(topic("fin-cvp"),2).practice'),true);
+assert.equal(run('roundTopic(topic("fin-cvp"),2).correct'),0);
+assert.equal(run('roundTopic(topic("fin-cvp"),1).attempted'),1);
+run('state.attempts.push({q:"fin-cvp-q1",correct:true,date:day(),round:0})');
+assert.equal(run('roundTopic(topic("fin-cvp"),2).correct'),0);
+run('switchRound(subject("fin"),-1);save();state=validate(JSON.parse(localStorage.getItem(key)))');
+assert.equal(run('courseRound(subject("fin")).active'),1);
+assert.equal(run('courseRound(subject("fin")).max'),2);
+assert.equal(run('roundTopic(topic("fin-cvp"),2).practice'),true);
+run('switchRound(subject("fin"),1);switchRound(subject("fin"),1);recordRoundRead(topic("fin-cost"))');
+assert.equal(run('roundTopic(topic("fin-cost"),1).read'),false);
+assert.equal(run('roundTopic(topic("fin-cost"),3).read'),true);
+run('state.roundReads["fin-cvp"][2].revision=lessons["fin-cvp"].revision-1');
+assert.equal(run('roundTopic(topic("fin-cvp"),2).oldRead'),true);
+assert.equal(run('roundTopic(topic("fin-cvp"),2).read'),false);
+assert.throws(()=>run('validate({...blank(),rounds:{fin:{active:3,max:2}}})'));
+assert.throws(()=>run('validate({...blank(),roundReads:{fin:{"0":{date:day(),revision:1}}}})'));
+assert.throws(()=>run('validate({...blank(),attempts:[{q:"q",correct:true,date:day(),round:-1}]})'));
+run('state=blank();delete state.rounds;delete state.roundReads;state=validate(state);page="study";selected="fin";render()');
+assert(dom.innerHTML.includes('第1周の進捗'));
+assert(dom.innerHTML.includes('次の周回を開始'));
+console.log('PASS: independent course rounds, legacy migration, revision checks, completion and backup');
+
+run('state=blank();page="study";selected="fin";topicFilter="all";const t1=orderedTopics(subject("fin"))[0];recordRoundRead(topic(t1.id));render()');
+assert(dom.innerHTML.includes('単元一覧'));
+assert(dom.innerHTML.includes('data-jump="practice"'));
+run('topicFilter="done";render()');assert(dom.innerHTML.includes('該当する単元はありません'));
+run('topicFilter="practice";render()');assert(dom.innerHTML.includes('演習未完了'));
+console.log('PASS: next incomplete unit and topic filters');
