@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "baselineStatus": "proposed",
+  "intent": "初学者が合格できるのに十分な内容である要件を整理し、改良する",
+  "interpretation": "予備知識なしから一次・二次の合格相当能力へ。主教材として自己完結し公式問題は公式サイト参照可。合格保証ではない。",
+  "examBaseline": {
+    "year": 2026,
+    "first": "https://www.jf-cmca.jp/attach/test/r08/r08_1ji_annai.pdf",
+    "second": "https://www.jf-cmca.jp/attach/test/r08/r08_2ji_annai.pdf",
+    "purpose": "https://www.jf-cmca.jp/contents/010_c_/001_shiken_kakokekka_syusi.html",
+    "checked": "2026-12-11",
+    "officialCriterion": {
+      "overall": 60,
+      "minimum": 40
+    },
+    "secondMinutes": 80,
+    "oral": false,
+    "limits": "一次は試験委員会判断。2027年度は正式発表後更新。70/50は暫定開発目標で公式基準・実証済み閾値ではない。"
+  },
+  "requirements": [
+    {
+      "id": "LR-01",
+      "title": "範囲の完全性",
+      "requirement": "公式細目を原典ページと版から学習成果へ分解し本文・例・基礎・応用・未見評価に対応。過去問未出も対象。",
+      "acceptance": "原典と独立照合し未対応ゼロ、深度を点検",
+      "status": "partial",
+      "limitation": "候補296項目の全細目照合未了"
+    },
+    {
+      "id": "LR-02",
+      "title": "自己完結性・体系性",
+      "requirement": "前提知識なしから用語・原理・計算を順序立て、別参考書を前提にしない。",
+      "acceptance": "全単元の読み通し、未定義語・前提監査と初学者観察",
+      "status": "partial",
+      "limitation": "学習順序あり、読み通し全件未了"
+    },
+    {
+      "id": "LR-03",
+      "title": "正確性と鮮度",
+      "requirement": "定義・理論・計算・例外を検算し法令・政策・白書の年度と適用条件を明示。",
+      "acceptance": "原典・計算の独立照合、重大誤りゼロ、年度更新",
+      "status": "partial",
+      "limitation": "独立内容監査と2027年正式案内待ち"
+    },
+    {
+      "id": "LR-04",
+      "title": "理解と具体例",
+      "requirement": "現象→定義→因果→具体例→判断→適用限界を必要に応じ図解。全単元に段階式例題。",
+      "acceptance": "構造検査と意味レビュー、初学者の理解度を別測定",
+      "status": "partial",
+      "limitation": "全単元例題あり、説明十分性未検証"
+    },
+    {
+      "id": "LR-05",
+      "title": "演習の十分性",
+      "requirement": "基礎・応用・横断問題、全選択肢解説、単独で解ける問題、未見条件への適用。",
+      "acceptance": "学習成果別の問題対応、難易度・誤答理由・重複の独立監査",
+      "status": "partial",
+      "limitation": "4件の文脈依存修正、全問の意味監査未了"
+    },
+    {
+      "id": "LR-06",
+      "title": "定着と学習管理",
+      "requirement": "未学習・誤答・期限を区別し、間隔を空けた再現と未見応用を確認。",
+      "acceptance": "推薦・保存回帰検査と遅延再テスト",
+      "status": "partial",
+      "limitation": "学習効果は未測定"
+    },
+    {
+      "id": "LR-07",
+      "title": "一次本番対応",
+      "requirement": "全7科目を公式制限時間で解き未見の問題で測定。",
+      "acceptance": "事前隔離した2年度相当の各回総点70%以上・各科目50%以上を暫定目標",
+      "status": "unverified",
+      "limitation": "2025/2026は開発に使用済み、未見評価なし"
+    },
+    {
+      "id": "LR-08",
+      "title": "二次本番対応",
+      "requirement": "全4事例で根拠・要求・計算・施策・字数制限を自力で満たす。",
+      "acceptance": "未見4事例×2セットを各80分で独立採点、各回総点70%以上・各事例50%以上を暫定目標",
+      "status": "partial",
+      "limitation": "12事例52設問、公式趣旨照合・独立採点未了"
+    },
+    {
+      "id": "LR-09",
+      "title": "初学者の学習成果",
+      "requirement": "事前知識なしの対象者が主教材で学び未見課題・遅延再テストで到達。",
+      "acceptance": "事前学力・時間・外部教材・離脱・得点を記録し、予備試行後に人数と基準を決める",
+      "status": "unverified",
+      "limitation": "実利用者の評価なし"
+    },
+    {
+      "id": "LR-10",
+      "title": "利用継続とデータ保護",
+      "requirement": "モバイル・オフライン・バックアップ・安定ID・改版互換性。",
+      "acceptance": "CI、公開環境、iPhone実機、復元・移行の検査",
+      "status": "partial",
+      "limitation": "Chromium検査あり、公開・実機未確認"
+    },
+    {
+      "id": "LR-11",
+      "title": "誠実な表示と出典",
+      "requirement": "公式・独自採点、教材量・学習成果を区別し転載・個人情報公開を避ける。",
+      "acceptance": "表示、出典、利用条件レビューと未検証の明示",
+      "status": "partial",
+      "limitation": "全出典・許諾の監査未了"
+    }
+  ]
+}

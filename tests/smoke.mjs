@@ -546,3 +546,6 @@ assert.equal(((-640+242/1.1+242/1.1**2+324/1.1**3)).toFixed(2),'23.43');assert.e
 
 // R56: all cases have guides, original grading is preserved; numerical cross-checks.
 assert(cases.every(c=>c.questions.every(q=>q.guide)));assert.equal((-300+120/1.1+120/1.1**2+140/1.1**3).toFixed(2),'13.45');assert.equal((-850+270*(.952381+.907029+.863838)+320*.822702).toFixed(2),'148.54');assert.equal(4000000/800,5000);assert.equal((5000000-4000000)/(1000-800),5000);assert.equal(1600*630-1500*600,108000);assert.equal(Math.min(120,80+(20-5)*4/6,100,110),90);assert.equal(400*1500-300000,300000);assert.equal(500+420-570-80-100-850,-680);
+
+// R57: structural quality audit, not learning-outcome certification
+await import('./learning-quality.mjs');

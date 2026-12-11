@@ -444,7 +444,8 @@
         "mgmt-01-q2",
         "mgmt-01-q3",
         "mgmt-01-q4",
-        "mgmt-01-q5"
+        "mgmt-01-q5",
+        "mgmt-01-q-r57-swot"
       ],
       "sections": [
         "戦略は何を決めるのか",
@@ -455,7 +456,9 @@
         "策定・実行・検証",
         "コア能力と動的能力を比較する"
       ],
-      "examples": []
+      "examples": [
+        "mgmt-01-ex-r57-swot"
+      ]
     },
     "mgmt-06": {
       "questions": [
@@ -1365,7 +1368,8 @@
         "mgmt-02-q4",
         "mgmt-02-q5",
         "mgmt-02-q6",
-        "mgmt-02-q7"
+        "mgmt-02-q7",
+        "mgmt-02-q-r57-fit"
       ],
       "sections": [
         "競争相手だけを見ない",
@@ -1379,7 +1383,9 @@
         "活動の整合とトレードオフ",
         "ブルー・オーシャン戦略と四つのアクション"
       ],
-      "examples": []
+      "examples": [
+        "mgmt-02-ex-r57-fit"
+      ]
     },
     "mgmt-04": {
       "questions": [
@@ -1389,7 +1395,8 @@
         "mgmt-04-q4",
         "mgmt-04-q5",
         "mgmt-04-q6",
-        "mgmt-04-q7"
+        "mgmt-04-q7",
+        "mgmt-04-q-r57-validate"
       ],
       "sections": [
         "技術経営（MOT: Management of Technology）",
@@ -1403,7 +1410,9 @@
         "A-Uモデルと支配的デザイン",
         "破壊的革新と資源配分"
       ],
-      "examples": []
+      "examples": [
+        "mgmt-04-ex-r57-validate"
+      ]
     },
     "mgmt-international": {
       "questions": [

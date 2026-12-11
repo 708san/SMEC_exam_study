@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "upstream": {
+    "repo": "https://github.com/708san/engineering-forge",
+    "commit": "abdf51078ee0d0c7ec96599109d0987f120395aa",
+    "version": "v0.7-dev",
+    "mode": "manual adaptation",
+    "read": [
+      "README.md",
+      "START.md",
+      "AGENTS.md",
+      "requirements.md",
+      "architect-v0.5.md",
+      "bootstrap/contract.md",
+      ".agents/skills/architect-project/SKILL.md",
+      ".agents/skills/adapt-harness/SKILL.md",
+      ".agents/skills/review-blueprint/SKILL.md",
+      "evaluation/rubric.json"
+    ]
+  },
+  "baseline": "87c969d155329c7bc8f4595e84ec61ac05868556",
+  "states": {
+    "referenced": true,
+    "designed": true,
+    "generated": true,
+    "applied": "pending ref update at candidate generation",
+    "runtime_verified": false
+  },
+  "authority": {
+    "scope": "ユーザーが依頼した診断士教材・既存アプリ・検査・開発文書の改善",
+    "protected": [
+      "初学者から合格相当能力への目的",
+      "一次7科目・二次4事例",
+      "既存IDと学習履歴",
+      "検証結果の誠実性",
+      "個人情報非公開"
+    ],
+    "requiresApproval": [
+      "保護目的・必須品質条件の緩和",
+      "権限・公開範囲変更",
+      "有料依存・サーバー必須化",
+      "破壊的データ移行"
+    ],
+    "enforcement": "文書は指針、CIは検出、ブランチ保護は未確認"
+  },
+  "decisions": [
+    "静的Webと既存JSONを保持。新フレームワーク・常時サーバーなし。",
+    "単一AIの逐次自己レビュー。独立評価は別途必要。",
+    "正式基準は提案。基盤のpreview実行、Codex自動読込、完全スキーマ適合は未検証。"
+  ],
+  "tasks": [
+    {
+      "id": "Q-01",
+      "req": [
+        "LR-01"
+      ],
+      "state": "ready",
+      "next": "296候補を原典細目に照合、未列挙・浅い節・旧版証拠を識別"
+    },
+    {
+      "id": "Q-02",
+      "req": [
+        "LR-02",
+        "LR-04",
+        "LR-05"
+      ],
+      "state": "ready",
+      "next": "科目ごとの初学者読み通し、用語・文脈依存・重複・説明飛躍を修正"
+    },
+    {
+      "id": "Q-03",
+      "req": [
+        "LR-03"
+      ],
+      "state": "ready",
+      "next": "法務・政策の原典、年度、例外条件を照合"
+    },
+    {
+      "id": "Q-04",
+      "req": [
+        "LR-07",
+        "LR-08"
+      ],
+      "state": "ready",
+      "next": "過年度の開発用と評価用を事前分離し二次公式趣旨を照合"
+    },
+    {
+      "id": "Q-05",
+      "req": [
+        "LR-08",
+        "LR-09"
+      ],
+      "state": "blocked",
+      "next": "独立評価者、初学者、未見問題を確保。人数と閾値は予備評価で決定"
+    },
+    {
+      "id": "Q-06",
+      "req": [
+        "LR-06",
+        "LR-10",
+        "LR-11"
+      ],
+      "state": "ready",
+      "next": "模試時間、弱点復習、端末移行、公開環境の検証"
+    }
+  ]
+}

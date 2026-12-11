@@ -127,3 +127,6 @@ Settings → Pages → Deploy from a branch → main / (root) を選択。公開
 - 2026-12-11 第55回：二次統合演習4事例20設問に設問要求・根拠段落・判断手順・答案構成を追加。全12事例の保存済み自己採点に設問別得点と未選択の採点観点を表示。既存配点・答案履歴を保持。
 
 - 2026-12-11 第56回：残り8事例32設問に答案作成ガイドを追加し、全12事例52設問で参照段落・設問要求・判断・答案構成を整備。計算再検算とブラウザ回帰検査を追加。
+
+## 開発・品質基準（第57回）
+[開発契約](AGENTS.md)・[品質設計](docs/learning-quality.md)・[要求正本（提案）](.harness/learning-requirements.json)。Engineering Forge v0.7-devを手動適応。`node tests/learning-quality.mjs`で構造と旧版証拠を検査。全173単元に段階式例題。学習成果の十分性は未検証。
