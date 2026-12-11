@@ -7,3 +7,29 @@ assert.equal(requirements.baselineStatus,'proposed');assert.deepEqual(requiremen
 assert(topics.every(t=>lessons[t.id]?.workedExamples?.length>0),'all units must include a worked example');const contextPattern=/^上記|前述の|上の例/;assert(contextPattern.test('上記の数値'));assert(!contextPattern.test('売上記録'));assert(!q.some(x=>contextPattern.test(x.stem)),'standalone wording heuristic');
 assert(cases.every(c=>c.questions.every(x=>x.guide?.paragraphs.length)));const stale=ev.filter(e=>e.revision!==lessons[e.topic]?.revision);for(const e of ev){assert(lessons[e.topic]);assert(e.revision<=lessons[e.topic].revision);assert(e.sections.every(h=>lessons[e.topic].sections.some(s=>s[0]===h)));}
 console.log(JSON.stringify({structuralOnly:true,semanticAdequacy:'unverified',subjects:curriculum.subjects.map(s=>({id:s.id,units:s.topics.length,worked:s.topics.filter(t=>lessons[t.id].workedExamples?.length).length,questions:s.topics.reduce((n,t)=>n+lessons[t.id].questions.length,0)})),auditItems:items.length,evidenceReferences:ev.length,staleReferences:stale.length,staleTopics:[...new Set(stale.map(e=>e.topic))],caseGuides:cases.flatMap(c=>c.questions).length},null,2));
+
+
+// Economics cross-unit editorial safeguards; these check structure, not correctness.
+const econ=curriculum.subjects.find(s=>s.id==='econ'), econIds=new Set(econ.topics.map(t=>t.id));
+const visited=new Set(), visiting=new Set(), econOrder=[];
+function visitEcon(id){
+  assert(econIds.has(id),'unknown economics prerequisite: '+id);
+  assert(!visiting.has(id),'cyclic economics prerequisite: '+id);
+  if(visited.has(id))return;
+  visiting.add(id);
+  for(const p of lessons[id].prerequisites??[])visitEcon(p);
+  visiting.delete(id);visited.add(id);econOrder.push(id);
+}
+for(const id of econIds)visitEcon(id);
+for(const [before,after] of [['econ-04','econ-welfare'],['econ-welfare','econ-05'],['econ-welfare','econ-06'],['econ-09','econ-10'],['econ-09','econ-11'],['econ-trade','econ-11']]){
+  assert(econOrder.indexOf(before)<econOrder.indexOf(after),before+' must precede '+after);
+}
+const dependentStem=/^(?:前問|同市場|同じ(?:例|条件)|同条件|先の例|前の問題)/;
+assert(dependentStem.test('同市場の価格上限は？'));
+assert(!dependentStem.test('需要P=100−Q、供給P=Qの市場では？'));
+for(const id of econIds){
+  const l=lessons[id], headings=l.sections.map(s=>s[0]), path=l.readingPath.phases.flatMap(p=>p.sections);
+  assert.deepEqual([...path].sort(),[...headings].sort(),id+' reading path must cover every heading exactly once');
+  for(const question of l.questions)assert(!dependentStem.test(question.stem),question.id+' requires prior question context');
+}
+console.log(JSON.stringify({economicsOrder:econOrder,economicsStandaloneStemHeuristic:'pass',economicsReadingPathCoverage:'pass'}));
