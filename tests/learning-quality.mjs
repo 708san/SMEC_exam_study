@@ -7,3 +7,22 @@ assert.equal(requirements.baselineStatus,'proposed');assert.deepEqual(requiremen
 assert(topics.every(t=>lessons[t.id]?.workedExamples?.length>0),'all units must include a worked example');const contextPattern=/^上記|前述の|上の例/;assert(contextPattern.test('上記の数値'));assert(!contextPattern.test('売上記録'));assert(!q.some(x=>contextPattern.test(x.stem)),'standalone wording heuristic');
 assert(cases.every(c=>c.questions.every(x=>x.guide?.paragraphs.length)));const stale=ev.filter(e=>e.revision!==lessons[e.topic]?.revision);for(const e of ev){assert(lessons[e.topic]);assert(e.revision<=lessons[e.topic].revision);assert(e.sections.every(h=>lessons[e.topic].sections.some(s=>s[0]===h)));}
 console.log(JSON.stringify({structuralOnly:true,semanticAdequacy:'unverified',subjects:curriculum.subjects.map(s=>({id:s.id,units:s.topics.length,worked:s.topics.filter(t=>lessons[t.id].workedExamples?.length).length,questions:s.topics.reduce((n,t)=>n+lessons[t.id].questions.length,0)})),auditItems:items.length,evidenceReferences:ev.length,staleReferences:stale.length,staleTopics:[...new Set(stale.map(e=>e.topic))],caseGuides:cases.flatMap(c=>c.questions).length},null,2));
+
+ // V2: draft inventory integrity only; no semantic completion certification
+const inv=read('docs/rebuild/economics-inventory.json');
+assert.equal(inv.status,'draft');
+const econIds=new Set(curriculum.subjects.find(s=>s.id==='econ').topics.map(t=>t.id));
+const v2Items=inv.groups.flatMap(g=>g.items);
+assert.equal(new Set(v2Items.map(i=>i.id)).size,v2Items.length);
+assert(inv.groups.every(g=>g.openOther===true));
+assert(inv.openScopes.length>0);
+assert(v2Items.every(i=>i.status==='candidate'&&i.outcome&&i.candidateTopics.length&&i.candidateTopics.every(t=>econIds.has(t))));
+assert.equal(inv.proposedOrder.length,econIds.size);
+assert.equal(new Set(inv.proposedOrder).size,econIds.size);
+assert(inv.proposedOrder.every(t=>econIds.has(t)));
+const v2Lesson=lessons['econ-01'];
+assert(v2Lesson.questions.some(q=>q.id==='econ-01-q-v2-three'&&q.answer===1));
+assert(v2Lesson.workedExamples.some(e=>e.id==='econ-01-ex-v2-three'));
+assert.equal(400-100,180+20+100);
+assert.equal(280+20,300);
+console.log(JSON.stringify({v2InventoryCandidates:v2Items.length,semanticAdequacy:'unverified',chapterComplete:false}));

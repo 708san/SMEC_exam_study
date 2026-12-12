@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "subject": "econ",
+  "status": "draft",
+  "source": {
+    "year": 2026,
+    "url": "https://www.jf-cmca.jp/attach/test/r08/r08_1ji_annai.pdf",
+    "page": 12,
+    "pdfIndex": 15,
+    "checked": "2026-12-12",
+    "method": "公式案内の画像を読み、既存単元数を起点とせず到達目標に分解。その後既存節見出しへ候補照合。公式文の転載ではない。"
+  },
+  "limitations": [
+    "過去問・専門資料の追加抽出と独立原典照合は未実施",
+    "各候補の本文十分性は未判定",
+    "各分類のその他と第9分類は開放範囲"
+  ],
+  "groups": [
+    {
+      "id": "E1",
+      "title": "経済統計",
+      "openOther": true,
+      "items": [
+        {
+          "id": "E1-01",
+          "outcome": "付加価値とGDPの生産境界を説明する",
+          "candidateTopics": [
+            "econ-01"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E1-02",
+          "outcome": "生産・所得・支出の3面を同じ例で計算する",
+          "candidateTopics": [
+            "econ-01"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E1-03",
+          "outcome": "国内・国民と総・純の違いを計算する",
+          "candidateTopics": [
+            "econ-01"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E1-04",
+          "outcome": "名目値・実質値・成長率を区別して計算する",
+          "candidateTopics": [
+            "econ-econometrics"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E1-05",
+          "outcome": "物価指数を比較し実質化する",
+          "candidateTopics": [
+            "econ-econometrics"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E1-06",
+          "outcome": "雇用・失業・労働力率を読み取る",
+          "candidateTopics": [
+            "econ-econometrics"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E1-07",
+          "outcome": "景気指数を読み分ける",
+          "candidateTopics": [
+            "econ-econometrics"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E1-08",
+          "outcome": "貨幣残高と統計分類を説明する",
+          "candidateTopics": [
+            "econ-08"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E1-09",
+          "outcome": "国際収支を読み取る",
+          "candidateTopics": [
+            "econ-11"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E1-10",
+          "outcome": "為替表示と円高・円安を判断する",
+          "candidateTopics": [
+            "econ-11"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E1-11",
+          "outcome": "国内外の経済指標を資料から判断する",
+          "candidateTopics": [
+            "econ-econometrics"
+          ],
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "title": "マクロ経済と政策",
+      "openOther": true,
+      "items": [
+        {
+          "id": "E2-01",
+          "outcome": "財市場の均衡所得を導く",
+          "candidateTopics": [
+            "econ-07"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E2-02",
+          "outcome": "消費・貯蓄・投資と乗数を計算する",
+          "candidateTopics": [
+            "econ-07"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E2-03",
+          "outcome": "貨幣需要・供給と均衡金利を求める",
+          "candidateTopics": [
+            "econ-08"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E2-04",
+          "outcome": "財市場と貨幣市場の同時均衡を求める",
+          "candidateTopics": [
+            "econ-09"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E2-05",
+          "outcome": "政府支出と租税による政策効果を比較する",
+          "candidateTopics": [
+            "econ-07"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E2-06",
+          "outcome": "貨幣数量説・信用創造を説明する",
+          "candidateTopics": [
+            "econ-08"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E2-07",
+          "outcome": "金融政策の波及と制約を説明する",
+          "candidateTopics": [
+            "econ-08"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E2-08",
+          "outcome": "財政・金融政策による曲線移動を判断する",
+          "candidateTopics": [
+            "econ-09"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E2-09",
+          "outcome": "雇用・賃金・物価水準の関係を説明する",
+          "candidateTopics": [
+            "econ-10"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E2-10",
+          "outcome": "総需要・総供給の変動を判断する",
+          "candidateTopics": [
+            "econ-10"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E2-11",
+          "outcome": "景気循環の局面と要因を区別する",
+          "candidateTopics": [
+            "econ-growth"
+          ],
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "title": "国際経済と政策",
+      "openOther": true,
+      "items": [
+        {
+          "id": "E3-01",
+          "outcome": "機会費用から比較優位と交易条件を判断する",
+          "candidateTopics": [
+            "econ-trade"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E3-02",
+          "outcome": "関税・数量規制の余剰効果を計算する",
+          "candidateTopics": [
+            "econ-trade"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E3-03",
+          "outcome": "国際収支の取引分類を判断する",
+          "candidateTopics": [
+            "econ-11"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E3-04",
+          "outcome": "名目・実質為替と金利・資本移動を説明する",
+          "candidateTopics": [
+            "econ-11"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E3-05",
+          "outcome": "為替制度別の財政金融政策を比較する",
+          "candidateTopics": [
+            "econ-11"
+          ],
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "title": "経済理論",
+      "openOther": true,
+      "items": [
+        {
+          "id": "E4-01",
+          "outcome": "古典派と新古典派の考え方を区別する",
+          "candidateTopics": [
+            "econ-growth"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E4-02",
+          "outcome": "ケインズ理論と需要不足を説明する",
+          "candidateTopics": [
+            "econ-growth"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E4-03",
+          "outcome": "マネタリズムの政策観を説明する",
+          "candidateTopics": [
+            "econ-growth"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E4-04",
+          "outcome": "経済成長と資本蓄積・技術進歩を説明する",
+          "candidateTopics": [
+            "econ-growth"
+          ],
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "title": "市場の働き",
+      "openOther": true,
+      "items": [
+        {
+          "id": "E5-01",
+          "outcome": "需要供給と均衡価格・数量を求める",
+          "candidateTopics": [
+            "econ-04"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E5-02",
+          "outcome": "不均衡時の調整と安定性を説明する",
+          "candidateTopics": [
+            "econ-04"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E5-03",
+          "outcome": "価格・所得弾力性を計算し解釈する",
+          "candidateTopics": [
+            "econ-04"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E5-04",
+          "outcome": "消費者・生産者余剰を計算する",
+          "candidateTopics": [
+            "econ-welfare"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E5-05",
+          "outcome": "競争均衡の効率性とパレート改善を説明する",
+          "candidateTopics": [
+            "econ-welfare"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E5-06",
+          "outcome": "税・補助金・価格規制の影響を計算する",
+          "candidateTopics": [
+            "econ-welfare"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E5-07",
+          "outcome": "外部性・公共財・共有資源を区別する",
+          "candidateTopics": [
+            "econ-06"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E5-08",
+          "outcome": "情報の非対称性による市場の失敗を説明する",
+          "candidateTopics": [
+            "econ-06"
+          ],
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "E6",
+      "title": "消費と生産",
+      "openOther": true,
+      "items": [
+        {
+          "id": "E6-01",
+          "outcome": "効用・限界効用・無差別曲線を説明する",
+          "candidateTopics": [
+            "econ-02"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E6-02",
+          "outcome": "予算制約から最適消費を求める",
+          "candidateTopics": [
+            "econ-02"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E6-03",
+          "outcome": "需要曲線を消費選択から導く",
+          "candidateTopics": [
+            "econ-02"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E6-04",
+          "outcome": "代替効果と所得効果を図で区別する",
+          "candidateTopics": [
+            "econ-02"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E6-05",
+          "outcome": "生産関数・限界生産力を説明する",
+          "candidateTopics": [
+            "econ-03"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E6-06",
+          "outcome": "等量曲線と等費用線から投入を選ぶ",
+          "candidateTopics": [
+            "econ-03"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E6-07",
+          "outcome": "総費用・平均費用・限界費用を計算する",
+          "candidateTopics": [
+            "econ-03"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E6-08",
+          "outcome": "利潤最大化・操業停止を判断する",
+          "candidateTopics": [
+            "econ-03"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E6-09",
+          "outcome": "供給曲線を費用曲線から導く",
+          "candidateTopics": [
+            "econ-03"
+          ],
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "E7",
+      "title": "戦略と市場構造",
+      "openOther": true,
+      "items": [
+        {
+          "id": "E7-01",
+          "outcome": "逆選択・モラルハザードへの対応を比較する",
+          "candidateTopics": [
+            "econ-06"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E7-02",
+          "outcome": "利得表から支配戦略とナッシュ均衡を求める",
+          "candidateTopics": [
+            "econ-game"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E7-03",
+          "outcome": "独占の価格・数量と死荷重を求める",
+          "candidateTopics": [
+            "econ-05"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E7-04",
+          "outcome": "寡占の戦略的相互依存と協調を説明する",
+          "candidateTopics": [
+            "econ-05"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E7-05",
+          "outcome": "製品差別化と独占的競争を説明する",
+          "candidateTopics": [
+            "econ-05"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E7-06",
+          "outcome": "規模・範囲の経済を区別する",
+          "candidateTopics": [
+            "econ-05"
+          ],
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "E8",
+      "title": "所得分配",
+      "openOther": true,
+      "items": [
+        {
+          "id": "E8-01",
+          "outcome": "効率と公平の違いを説明する",
+          "candidateTopics": [
+            "econ-distribution"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E8-02",
+          "outcome": "生産要素市場と報酬を説明する",
+          "candidateTopics": [
+            "econ-distribution"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E8-03",
+          "outcome": "所得格差の指標を読み取る",
+          "candidateTopics": [
+            "econ-distribution"
+          ],
+          "status": "candidate"
+        },
+        {
+          "id": "E8-04",
+          "outcome": "税・補助金・移転による再分配を判断する",
+          "candidateTopics": [
+            "econ-distribution"
+          ],
+          "status": "candidate"
+        }
+      ]
+    }
+  ],
+  "openScopes": [
+    "E1〜E8のその他",
+    "E9 経済学・政策のその他"
+  ],
+  "proposedOrder": [
+    "econ-01",
+    "econ-econometrics",
+    "econ-04",
+    "econ-02",
+    "econ-03",
+    "econ-welfare",
+    "econ-06",
+    "econ-game",
+    "econ-05",
+    "econ-distribution",
+    "econ-07",
+    "econ-08",
+    "econ-09",
+    "econ-10",
+    "econ-growth",
+    "econ-trade",
+    "econ-11"
+  ],
+  "orderStatus": "proposal: 章内・章間の依存と既存前提IDの整合は要検証。アプリ順序未変更"
+}
