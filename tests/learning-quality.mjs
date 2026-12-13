@@ -109,3 +109,18 @@ assert.equal(6*10+4*15,120);assert.equal(5*4,20);
 assert.equal(4000*30000/1200,100000);assert.equal(2500*40000/500,200000);
 assert.equal(3000*40000/1000,120000);
 console.log('PASS: operations replenishment, work analysis, merchandising and trade-area arithmetic');
+
+// Legal-update supplement round 1: structural anchors and preservation of independent source references.
+for(const [topic,tag,heading,url] of [
+ ['law-06','consent','商標のコンセント制度：同意と混同のおそれ','https://www.jpo.go.jp/system/trademark/gaiyo/consent/index.html'],
+ ['law-07','digital','デジタル商品と不正競争防止法の形態模倣','https://www.meti.go.jp/policy/economy/chizai/chiteki/kaisei_recent.html'],
+ ['law-succession','registration','相続登記の義務と期限：株式承継との区別','https://www.moj.go.jp/MINJI/minji05_00599'],
+ ['law-08','payment','取適法の施行日と支払方法を事例で判断する','https://www.jftc.go.jp/toriteki/toriteki_ryuijiko/']
+]){
+ const l=lessons[topic],q=l.questions.find(x=>x.id===topic+'-q-pdf-law1-'+tag),ex=l.workedExamples.find(x=>x.id===topic+'-ex-pdf-law1-'+tag);
+ assert(l.sections.some(s=>s[0]===heading));assert(l.readingPath.phases.some(p=>p.sections.includes(heading)));
+ assert(q&&q.options.length===4&&q.explanations.length===4);
+ assert(ex&&ex.section===heading&&ex.steps.length>=4);
+ assert(l.sources.some(s=>s.url===url));
+}
+console.log('PASS: legal update supplements and source anchors (not statutory completeness certification)');
