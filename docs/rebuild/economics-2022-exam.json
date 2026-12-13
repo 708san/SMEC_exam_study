@@ -10,15 +10,31 @@
       "id": "1",
       "skill": "再分配前後のジニ係数と改善度",
       "topic": "econ-distribution",
-      "status": "gap",
-      "revision": 8
+      "status": "draft",
+      "revision": 9,
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "econ-distribution",
+        "section": "所得再分配の前後とジニ係数の改善度",
+        "question": "econ-distribution-q-v2-giniredistribution",
+        "example": "econ-distribution-ex-v2-giniredistribution",
+        "tag": "giniredistribution"
+      }
     },
     {
       "id": "2",
       "skill": "成長率の需要項目別寄与度",
       "topic": "econ-econometrics",
-      "status": "gap",
-      "revision": 6
+      "status": "draft",
+      "revision": 7,
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "econ-econometrics",
+        "section": "GDP成長率を需要項目別の寄与度に分ける",
+        "question": "econ-econometrics-q-v2-growthcontribution",
+        "example": "econ-econometrics-ex-v2-growthcontribution",
+        "tag": "growthcontribution"
+      }
     },
     {
       "id": "3",

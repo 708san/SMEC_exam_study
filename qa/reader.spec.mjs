@@ -7,7 +7,7 @@ test('local PDF, real rendering, progress, reopen, backup, re-register',async({p
  const status=page.locator('#status');const wait=()=>expect(status).toContainText('表示中：',{timeout:30000});
  await page.goto('http://127.0.0.1:8000/reader/');
  await expect(status).toContainText('PDFを登録してください',{timeout:30000});await expect(page.locator('#files')).toBeEnabled({timeout:30000});
- await page.locator('#files').setInputFiles({name:'synthetic-reader.pdf',mimeType:'application/pdf',buffer:fs.readFileSync('qa/synthetic-reader.pdf')});
+ await page.locator('#files').setInputFiles('qa/synthetic-reader.pdf');
  await wait();await page.locator('#bookSubject').selectOption({label:'財務・会計'});await expect(page.locator('#bookSubject')).toHaveValue(/.+/);await expect(page.locator('#total')).toHaveText('/ 3');
  await expect(page.locator('#sections option')).toHaveCount(3);
  const nonwhite=await page.locator('#paper').evaluate(c=>{const pixels=c.getContext('2d').getImageData(0,0,c.width,c.height).data;for(let i=0;i<pixels.length;i+=4)if(pixels[i]>200&&pixels[i+1]<40&&pixels[i+2]<40&&pixels[i+3]>0)return true;return false});
@@ -26,7 +26,7 @@ test('local PDF, real rendering, progress, reopen, backup, re-register',async({p
  const downloaded=page.waitForEvent('download');await page.locator('#backup').click();const download=await downloaded;const saved=testInfo.outputPath('records.json');await download.saveAs(saved);
  const data=JSON.parse(fs.readFileSync(saved,'utf8'));expect(data.records[0].notes['2']).toBe('page two memo');expect(data.records[0].rounds['1'].read).toEqual([1,2]);expect(data.records[0].rounds['2'].understanding['1']).toBe('review');
  await page.reload();await wait();await expect(page.locator('#bookSubject')).toHaveValue(/.+/);await expect(page.locator('#page')).toHaveValue('2');await expect(page.locator('#zoom')).toHaveValue('1.5');await expect(page.locator('#memo')).toHaveValue('page two memo');await expect(page.locator('#links article')).toHaveCount(1);
- await page.locator('#forget').click();await expect(status).toContainText('PDFを削除しました');await page.locator('#files').setInputFiles({name:'synthetic-reader.pdf',mimeType:'application/pdf',buffer:fs.readFileSync('qa/synthetic-reader.pdf')});await wait();await expect(page.locator('#page')).toHaveValue('2');
- await page.locator('#memo').fill('changed');await page.locator('#restore').setInputFiles({name:'records.json',mimeType:'application/json',buffer:fs.readFileSync(saved)});await expect(status).toContainText('復元しました');await expect(page.locator('#memo')).toHaveValue('page two memo');
+ await page.locator('#forget').click();await expect(status).toContainText('PDFを削除しました');await page.locator('#files').setInputFiles('qa/synthetic-reader.pdf');await wait();await expect(page.locator('#page')).toHaveValue('2');
+ await page.locator('#memo').fill('changed');await page.locator('#restore').setInputFiles(saved);await expect(status).toContainText('復元しました');await expect(page.locator('#memo')).toHaveValue('page two memo');
  expect(external).toEqual([]);expect(uploads).toEqual([]);expect(errors).toEqual([]);
 });

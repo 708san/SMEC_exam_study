@@ -11,21 +11,48 @@
       "skill": "世界GDPの名目構成",
       "topic": "econ-econometrics",
       "status": "gap",
-      "revision": 6
+      "revision": 7,
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "econ-econometrics",
+        "section": "世界GDPの構成比と為替換算",
+        "question": "econ-econometrics-q-v2-worldgdp",
+        "example": "econ-econometrics-ex-v2-worldgdp",
+        "tag": "worldgdp"
+      },
+      "note": "統計読解の一般原理を追加。出題年の実際の数値・採用系列の照合が残るためgap維持。"
     },
     {
       "id": "2",
       "skill": "経常収支の時系列内訳",
       "topic": "econ-11",
       "status": "gap",
-      "revision": 6
+      "revision": 7,
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "econ-11",
+        "section": "経常収支の内訳と黒字・赤字の変化",
+        "question": "econ-11-q-v2-currentaccounttrend",
+        "example": "econ-11-ex-v2-currentaccounttrend",
+        "tag": "currentaccounttrend"
+      },
+      "note": "統計読解の一般原理を追加。出題年の実際の数値・採用系列の照合が残るためgap維持。"
     },
     {
       "id": "3",
       "skill": "日米家計金融資産構成",
       "topic": "econ-econometrics",
       "status": "gap",
-      "revision": 6
+      "revision": 7,
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "econ-econometrics",
+        "section": "家計の金融資産構成を国際比較する",
+        "question": "econ-econometrics-q-v2-householdassets",
+        "example": "econ-econometrics-ex-v2-householdassets",
+        "tag": "householdassets"
+      },
+      "note": "統計読解の一般原理を追加。出題年の実際の数値・採用系列の照合が残るためgap維持。"
     },
     {
       "id": "4",
@@ -53,7 +80,16 @@
       "skill": "景気一致系列の識別",
       "topic": "econ-econometrics",
       "status": "gap",
-      "revision": 6
+      "revision": 7,
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "econ-econometrics",
+        "section": "先行・一致・遅行系列を実際の指標から識別する",
+        "question": "econ-econometrics-q-v2-cyclicseries",
+        "example": "econ-econometrics-ex-v2-cyclicseries",
+        "tag": "cyclicseries"
+      },
+      "note": "統計読解の一般原理を追加。出題年の実際の数値・採用系列の照合が残るためgap維持。"
     },
     {
       "id": "7",
@@ -87,8 +123,16 @@
       "id": "9",
       "skill": "海外金利・資源価格と為替",
       "topic": "econ-11",
-      "status": "gap",
-      "revision": 6
+      "status": "draft",
+      "revision": 7,
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "econ-11",
+        "section": "海外金利と資源価格の変化が為替・所得に及ぼす影響",
+        "question": "econ-11-q-v2-externalshocks",
+        "example": "econ-11-ex-v2-externalshocks",
+        "tag": "externalshocks"
+      }
     },
     {
       "id": "10-1",
@@ -101,15 +145,31 @@
       "id": "10-2",
       "skill": "変動相場政策と海外金利",
       "topic": "econ-11",
-      "status": "gap",
-      "revision": 6
+      "status": "draft",
+      "revision": 7,
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "econ-11",
+        "section": "海外金利と資源価格の変化が為替・所得に及ぼす影響",
+        "question": "econ-11-q-v2-externalshocks",
+        "example": "econ-11-ex-v2-externalshocks",
+        "tag": "externalshocks"
+      }
     },
     {
       "id": "11-1",
       "skill": "国債と貨幣・金融政策",
       "topic": "econ-08",
-      "status": "gap",
-      "revision": 4
+      "status": "draft",
+      "revision": 6,
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "econ-08",
+        "section": "国債売買・中央銀行当座預金・貨幣供給を区別する",
+        "question": "econ-08-q-v2-bondoperations",
+        "example": "econ-08-ex-v2-bondoperations",
+        "tag": "bondoperations"
+      }
     },
     {
       "id": "11-2",
