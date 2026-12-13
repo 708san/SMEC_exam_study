@@ -145,3 +145,18 @@ assert.equal(10+5*3,25);assert.equal(20+10*3,50);assert.equal(90*8/(50*.6),24);a
 assert.equal((100+200+300)/3,200);assert.equal((100+200+300)/4,150);
 assert.equal(180/15*90+120,1200);assert.equal(240/20*75+100,1000);
 console.log('PASS: IT PDF supplement anchors and numerical examples (not full syllabus certification)');
+
+// SME PDF supplement round 1: anchor and original example checks, dated sources not certified as exhaustive.
+for(const [topic,tag,heading,correct] of [
+ ['sme-05','abl','売掛債権・棚卸資産を担保とする資金調達（ABL）',0],
+ ['sme-06','marukei','マル経融資：経営指導・推薦・融資審査',1],
+ ['sme-07','plans','経営革新計画と経営力向上計画を目的から選ぶ',2],
+ ['sme-08','bcp','BCPと事業継続力強化計画：止まる事業を想定する',3]
+]){
+ const l=lessons[topic],q=l.questions.find(x=>x.id===topic+'-q-pdf-sme1-'+tag),ex=l.workedExamples.find(x=>x.id===topic+'-ex-pdf-sme1-'+tag);
+ assert(l.sections.some(s=>s[0]===heading));assert(l.readingPath.phases.some(p=>p.sections.includes(heading)));
+ assert(q&&q.answer===correct&&q.options.length===4&&q.explanations.length===4);
+ assert(ex&&ex.section===heading&&ex.steps.length>=4);
+}
+assert.equal(1500*.7,1050);assert.equal(1050*.8,840);assert.equal(1000*.3*.8,240);
+console.log('PASS: SME PDF supplement anchors and arithmetic');
