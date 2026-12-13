@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "year": 2022,
+  "subject": "econ",
+  "source": "https://www.jf-cmca.jp/attach/test/shikenmondai/1ji2022/A1ji2022.pdf",
+  "checked": "2026-12-13",
+  "method": "全設問本文から必要能力を短く独自要約。一部の図はPDF画像を確認。candidateは既存単元候補で内容未認定。draftは今回初稿補強、gapは不足候補。正答・選択肢・問題本文の転載なし。",
+  "rows": [
+    {
+      "id": "1",
+      "skill": "再分配前後のジニ係数と改善度",
+      "topic": "econ-distribution",
+      "status": "gap",
+      "revision": 8
+    },
+    {
+      "id": "2",
+      "skill": "成長率の需要項目別寄与度",
+      "topic": "econ-econometrics",
+      "status": "gap",
+      "revision": 6
+    },
+    {
+      "id": "3",
+      "skill": "自家消費・住宅・耐久財の分類",
+      "topic": "econ-01",
+      "status": "draft",
+      "revision": 7,
+      "augmentation": {
+        "topic": "econ-01",
+        "section": "自家消費・住宅・耐久財とGDP",
+        "question": "econ-01-q-v2-boundary",
+        "example": "econ-01-ex-v2-boundary",
+        "tag": "boundary"
+      }
+    },
+    {
+      "id": "4",
+      "skill": "消費関数の諸仮説",
+      "topic": "econ-07",
+      "status": "draft",
+      "revision": 7,
+      "augmentation": {
+        "topic": "econ-07",
+        "section": "消費は何によって決まるか：四つの仮説",
+        "question": "econ-07-q-v2-consumptionhypotheses",
+        "example": "econ-07-ex-v2-consumptionhypotheses",
+        "tag": "consumptionhypotheses"
+      }
+    },
+    {
+      "id": "5",
+      "skill": "消費性向と支出乗数",
+      "topic": "econ-07",
+      "status": "candidate",
+      "revision": 7
+    },
+    {
+      "id": "6-1",
+      "skill": "45度線の傾き・切片",
+      "topic": "econ-07",
+      "status": "draft",
+      "revision": 7,
+      "augmentation": {
+        "topic": "econ-07",
+        "section": "45度線図と完全雇用までの需要不足",
+        "question": "econ-07-q-v2-outputgap",
+        "example": "econ-07-ex-v2-outputgap",
+        "tag": "outputgap"
+      }
+    },
+    {
+      "id": "6-2",
+      "skill": "完全雇用までの支出不足",
+      "topic": "econ-07",
+      "status": "draft",
+      "revision": 7,
+      "augmentation": {
+        "topic": "econ-07",
+        "section": "45度線図と完全雇用までの需要不足",
+        "question": "econ-07-q-v2-outputgap",
+        "example": "econ-07-ex-v2-outputgap",
+        "tag": "outputgap"
+      }
+    },
+    {
+      "id": "7-1",
+      "skill": "古典派の総供給と賃金調整",
+      "topic": "econ-10",
+      "status": "candidate",
+      "revision": 5
+    },
+    {
+      "id": "7-2",
+      "skill": "古典派の財政金融政策",
+      "topic": "econ-10",
+      "status": "candidate",
+      "revision": 5
+    },
+    {
+      "id": "8",
+      "skill": "景気循環の局面と周期",
+      "topic": "econ-growth",
+      "status": "candidate",
+      "revision": 4
+    },
+    {
+      "id": "9",
+      "skill": "金利平価と期待為替",
+      "topic": "econ-11",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "10",
+      "skill": "自然失業率と期待インフレ",
+      "topic": "econ-10",
+      "status": "candidate",
+      "revision": 5
+    },
+    {
+      "id": "11",
+      "skill": "限界価値・支払意思額・余剰",
+      "topic": "econ-welfare",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "12",
+      "skill": "供給曲線と余剰面積",
+      "topic": "econ-03",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "13",
+      "skill": "代替・補完財の需要移動",
+      "topic": "econ-04",
+      "status": "candidate",
+      "revision": 8
+    },
+    {
+      "id": "14",
+      "skill": "需要の点弾力性",
+      "topic": "econ-04",
+      "status": "candidate",
+      "revision": 8
+    },
+    {
+      "id": "15-1",
+      "skill": "総費用と平均費用",
+      "topic": "econ-03",
+      "status": "draft",
+      "revision": 6,
+      "augmentation": {
+        "topic": "econ-03",
+        "section": "総費用曲線の接線と平均費用を読む",
+        "question": "econ-03-q-v2-costgeometry",
+        "example": "econ-03-ex-v2-costgeometry",
+        "tag": "costgeometry"
+      }
+    },
+    {
+      "id": "15-2",
+      "skill": "総収入と総費用の傾き",
+      "topic": "econ-03",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "16-1",
+      "skill": "等費用線の傾きと切片",
+      "topic": "econ-03",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "16-2",
+      "skill": "費用最小投入",
+      "topic": "econ-03",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "17",
+      "skill": "市場構造と価格支配力",
+      "topic": "econ-05",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "18",
+      "skill": "絶対優位・比較優位",
+      "topic": "econ-trade",
+      "status": "candidate",
+      "revision": 8
+    },
+    {
+      "id": "19",
+      "skill": "国際資本移動と所得分配",
+      "topic": "econ-trade",
+      "status": "candidate",
+      "revision": 8
+    },
+    {
+      "id": "20",
+      "skill": "国際協調とゲーム理論",
+      "topic": "econ-game",
+      "status": "candidate",
+      "revision": 5
+    },
+    {
+      "id": "21",
+      "skill": "逆選択への対策",
+      "topic": "econ-06",
+      "status": "candidate",
+      "revision": 7
+    }
+  ]
+}

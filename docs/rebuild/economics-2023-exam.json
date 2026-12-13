@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "year": 2023,
+  "subject": "econ",
+  "source": "https://www.jf-cmca.jp/attach/test/shikenmondai/1ji2023/A1JI2023.pdf",
+  "checked": "2026-12-13",
+  "method": "全設問本文から必要能力を短く独自要約。一部の図はPDF画像を確認。candidateは既存単元候補で内容未認定。draftは今回初稿補強、gapは不足候補。正答・選択肢・問題本文の転載なし。",
+  "rows": [
+    {
+      "id": "1",
+      "skill": "世界GDPの名目構成",
+      "topic": "econ-econometrics",
+      "status": "gap",
+      "revision": 6
+    },
+    {
+      "id": "2",
+      "skill": "経常収支の時系列内訳",
+      "topic": "econ-11",
+      "status": "gap",
+      "revision": 6
+    },
+    {
+      "id": "3",
+      "skill": "日米家計金融資産構成",
+      "topic": "econ-econometrics",
+      "status": "gap",
+      "revision": 6
+    },
+    {
+      "id": "4",
+      "skill": "非市場取引の生産境界",
+      "topic": "econ-01",
+      "status": "draft",
+      "revision": 7,
+      "augmentation": {
+        "topic": "econ-01",
+        "section": "自家消費・住宅・耐久財とGDP",
+        "question": "econ-01-q-v2-boundary",
+        "example": "econ-01-ex-v2-boundary",
+        "tag": "boundary"
+      }
+    },
+    {
+      "id": "5",
+      "skill": "名目実質GDPとパーシェ指数",
+      "topic": "econ-econometrics",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "6",
+      "skill": "景気一致系列の識別",
+      "topic": "econ-econometrics",
+      "status": "gap",
+      "revision": 6
+    },
+    {
+      "id": "7",
+      "skill": "45度線図と投資乗数",
+      "topic": "econ-07",
+      "status": "draft",
+      "revision": 7,
+      "augmentation": {
+        "topic": "econ-07",
+        "section": "45度線図と完全雇用までの需要不足",
+        "question": "econ-07-q-v2-outputgap",
+        "example": "econ-07-ex-v2-outputgap",
+        "tag": "outputgap"
+      }
+    },
+    {
+      "id": "8-1",
+      "skill": "IS曲線の傾きと移動",
+      "topic": "econ-09",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "8-2",
+      "skill": "LM曲線の傾きと移動",
+      "topic": "econ-09",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "9",
+      "skill": "海外金利・資源価格と為替",
+      "topic": "econ-11",
+      "status": "gap",
+      "revision": 6
+    },
+    {
+      "id": "10-1",
+      "skill": "水平BPと開放経済IS",
+      "topic": "econ-11",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "10-2",
+      "skill": "変動相場政策と海外金利",
+      "topic": "econ-11",
+      "status": "gap",
+      "revision": 6
+    },
+    {
+      "id": "11-1",
+      "skill": "国債と貨幣・金融政策",
+      "topic": "econ-08",
+      "status": "gap",
+      "revision": 4
+    },
+    {
+      "id": "11-2",
+      "skill": "財政調達の理論",
+      "topic": "econ-07",
+      "status": "draft",
+      "revision": 7,
+      "augmentation": {
+        "topic": "econ-07",
+        "section": "国債発行・課税平準化・リカードの中立命題",
+        "question": "econ-07-q-v2-debt",
+        "example": "econ-07-ex-v2-debt",
+        "tag": "debt"
+      }
+    },
+    {
+      "id": "12",
+      "skill": "固定供給・豊作と売上",
+      "topic": "econ-04",
+      "status": "gap",
+      "revision": 8
+    },
+    {
+      "id": "13",
+      "skill": "価格上限と余剰面積",
+      "topic": "econ-welfare",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "14",
+      "skill": "総費用曲線の接線",
+      "topic": "econ-03",
+      "status": "draft",
+      "revision": 6,
+      "augmentation": {
+        "topic": "econ-03",
+        "section": "総費用曲線の接線と平均費用を読む",
+        "question": "econ-03-q-v2-costgeometry",
+        "example": "econ-03-ex-v2-costgeometry",
+        "tag": "costgeometry"
+      }
+    },
+    {
+      "id": "15",
+      "skill": "二財の生産効率",
+      "topic": "econ-03",
+      "status": "draft",
+      "revision": 6,
+      "augmentation": {
+        "topic": "econ-03",
+        "section": "二財への生産要素配分と生産効率",
+        "question": "econ-03-q-v2-productionbox",
+        "example": "econ-03-ex-v2-productionbox",
+        "tag": "productionbox"
+      }
+    },
+    {
+      "id": "16",
+      "skill": "エンゲル曲線",
+      "topic": "econ-02",
+      "status": "draft",
+      "revision": 6,
+      "augmentation": {
+        "topic": "econ-02",
+        "section": "エンゲル曲線と所得弾力性",
+        "question": "econ-02-q-v2-engel",
+        "example": "econ-02-ex-v2-engel",
+        "tag": "engel"
+      }
+    },
+    {
+      "id": "17",
+      "skill": "外部費用の内部化",
+      "topic": "econ-06",
+      "status": "candidate",
+      "revision": 7
+    },
+    {
+      "id": "18",
+      "skill": "契約後の行動への対策",
+      "topic": "econ-06",
+      "status": "candidate",
+      "revision": 7
+    },
+    {
+      "id": "19",
+      "skill": "自然独占と価格規制",
+      "topic": "econ-05",
+      "status": "candidate",
+      "revision": 6
+    },
+    {
+      "id": "20",
+      "skill": "労働市場の買い手独占",
+      "topic": "econ-distribution",
+      "status": "draft",
+      "revision": 8,
+      "augmentation": {
+        "topic": "econ-distribution",
+        "section": "買い手独占の労働市場と最低賃金",
+        "question": "econ-distribution-q-v2-monopsony",
+        "example": "econ-distribution-ex-v2-monopsony",
+        "tag": "monopsony"
+      }
+    },
+    {
+      "id": "21",
+      "skill": "輸出自由化と厚生",
+      "topic": "econ-trade",
+      "status": "draft",
+      "revision": 8,
+      "augmentation": {
+        "topic": "econ-trade",
+        "section": "輸出自由化と国内の余剰",
+        "question": "econ-trade-q-v2-exportwelfare",
+        "example": "econ-trade-ex-v2-exportwelfare",
+        "tag": "exportwelfare"
+      }
+    },
+    {
+      "id": "22",
+      "skill": "最適反応とナッシュ均衡",
+      "topic": "econ-game",
+      "status": "candidate",
+      "revision": 5
+    }
+  ]
+}

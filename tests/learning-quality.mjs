@@ -49,3 +49,12 @@ const augmented=exam24.rows.filter(r=>r.previousStatus==='gap');
 assert.equal(augmented.length,6);
 for(const r of augmented){assert.equal(r.status,'draft');const l=lessons[r.topic],a=r.augmentation;assert(r.revision<=l.revision&&l.sections.some(s=>s[0]===a.section)&&l.questions.some(q=>q.id===a.question)&&l.workedExamples.some(e=>e.id===a.example&&e.section===a.section));assert(l.readingPath.phases.some(p=>p.sections.includes(a.section)));}
 assert.equal((634.2*.278).toFixed(1),'176.3');assert.equal((18.5/27.8*100).toFixed(1),'66.5');assert.equal(((113/110.7-1)*100).toFixed(1),'2.1');assert.equal(120-20-(80-30),50);assert.equal(2*10/80,.25);assert.equal(2*40/20,4);assert.equal(22*8-(6*8+8**2),64);assert.equal(64-120,-56);assert.equal(120/4,30);
+
+// V2 R4: older exam requirement ledgers and inserted explanations
+for(const year of [2022,2023]){
+ const e=read('docs/rebuild/economics-'+year+'-exam.json');
+ assert.equal(e.rows.length,25);
+ assert.equal(new Set(e.rows.map(r=>r.id)).size,25);
+ for(const r of e.rows){const l=lessons[r.topic];assert(l&&r.revision<=l.revision);assert(['candidate','gap','draft'].includes(r.status));if(r.augmentation){const a=r.augmentation;assert(a.topic===r.topic);assert(l.sections.some(s=>s[0]===a.section));assert(l.questions.some(q=>q.id===a.question));assert(l.workedExamples.some(x=>x.id===a.example&&x.section===a.section));assert(l.readingPath.phases.some(p=>p.sections.includes(a.section)));}}
+}
+assert.equal((100/(1-.75)),400);assert.equal((480-400)*.25,20);assert.equal(16+10*2-4*2**2+2**3,28);assert.equal(10-8*2+3*2**2,6);assert.equal(Math.sqrt(2*8),4);assert.equal(Math.sqrt(5*5),5);assert(Math.abs((23-20)/20/((220-200)/200)-1.5)<1e-9);assert.equal((70-10)/3,20);assert.equal((30-20)*(50-30)/2,100);assert(Math.abs(110/1.1-100)<1e-9);assert.equal((80-40)*20/2,400);
