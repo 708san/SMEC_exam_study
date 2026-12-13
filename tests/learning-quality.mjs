@@ -36,3 +36,7 @@ for(const x of map2.dependencies){assert(map2.order.includes(x.id));assert(x.pre
 assert.equal(exam24.rows.length,25);assert.equal(new Set(exam24.rows.map(r=>r.id)).size,25);
 assert(exam24.rows.every(r=>econIds.has(r.topic)&&v2Items.some(i=>i.id===r.outcome)));
 assert.equal(500+30-40-(25-5),470);assert.equal(600e9/2e8/100,30);assert.equal(-12/(1-.75*(2/3)),-24);assert.equal((140+80)/2,110);assert.equal((140-100)/10,4);assert.equal(.8*150+24,144);assert.equal((40-30)*20/2,100);
+
+// Explicit history-compatible wording corrections: old question options and answers are unchanged.
+const wording=read('docs/rebuild/economics-wording-revisions.json');
+for(const x of wording.changes){const q=lessons[x.topic].questions.find(q=>q.id===x.id);assert(q&&q.stem===x.next&&x.old!==x.next);assert.deepEqual(q.options,x.options);assert.equal(q.answer,x.answer);}
