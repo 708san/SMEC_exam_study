@@ -10,3 +10,5 @@
 #guidePath button{display:block;width:100%;text-align:left;white-space:normal;overflow-wrap:anywhere;margin:4px 0}.pdf-sheet .sticky-pin{width:40px;height:40px;min-height:40px}#guideSections .guide-reading a{display:inline-block;line-height:1.6;margin:6px 0;padding:4px 0}
 
 #rangeRead:not([hidden]){font-weight:600;background:#e1f2ee}#guideSummary{font-weight:600}#topicJump:not([hidden]){background:#eef5ff}button[hidden]{display:none}
+
+#supplement .suppHead{position:sticky;top:-10px;background:#fff;z-index:1;padding:6px 0;border-bottom:1px solid #d6e0e6}#guideSections .guide-reading{margin:6px 0 12px}#guideSections .guide-reading summary{line-height:1.6;overflow-wrap:anywhere}#guideSections .guide-reading>details{padding:12px}#guideSections .guide-reading>p:first-of-type{font-weight:600}
