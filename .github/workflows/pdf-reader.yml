@@ -1,0 +1,21 @@
+name: PDF continuous reader checks
+on:
+  push:
+    branches: [pdf-continuous-reader]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reader:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check reader/reader.mjs
+      - run: node scripts/setup-pdfjs.mjs
+      - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/pdf-reader.mjs
