@@ -124,3 +124,24 @@ for(const [topic,tag,heading,url] of [
  assert(l.sources.some(s=>s.url===url));
 }
 console.log('PASS: legal update supplements and source anchors (not statutory completeness certification)');
+
+// IT PDF supplement round 1: exact anchors, examples, explanations and calculation checks.
+for(const [topic,tag,heading,correct] of [
+ ['it-01','encoding','文字コード・ファイル形式・容量の違い',0],
+ ['it-algorithm','translator','ソースコードから実行まで：コンパイラとインタプリタ',1],
+ ['it-architecture','webstate','Web画面からデータ更新まで：HTML・HTTP・API・セッション',2],
+ ['it-02','effective','実効通信速度と転送時間：単位・効率・遅延',3],
+ ['it-business-systems','history','EDPS・MIS・DSS・SISを経営目的で区別する',0],
+ ['it-statistics','clean','データの欠測・重複・可視化から誤判断を防ぐ',1],
+ ['it-project','estimate','工数・期間・費用とファンクションポイント法',2],
+ ['it-05','model','モデル図を具体的な受注処理から使い分ける',3]
+]){
+ const l=lessons[topic],q=l.questions.find(x=>x.id===topic+'-q-pdf-it1-'+tag),ex=l.workedExamples.find(x=>x.id===topic+'-ex-pdf-it1-'+tag);
+ assert(l.sections.some(s=>s[0]===heading));assert(l.readingPath.phases.some(p=>p.sections.includes(heading)));
+ assert(q&&q.answer===correct&&q.options.length===4&&q.explanations.length===4);
+ assert(ex&&ex.section===heading&&ex.steps.length>=4);
+}
+assert.equal(10+5*3,25);assert.equal(20+10*3,50);assert.equal(90*8/(50*.6),24);assert.equal(100*8/(40*.5),40);
+assert.equal((100+200+300)/3,200);assert.equal((100+200+300)/4,150);
+assert.equal(180/15*90+120,1200);assert.equal(240/20*75+100,1000);
+console.log('PASS: IT PDF supplement anchors and numerical examples (not full syllabus certification)');
