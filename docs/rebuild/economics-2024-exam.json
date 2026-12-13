@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "year": 2024,
+  "subject": "econ",
+  "source": "https://www.jf-cmca.jp/attach/test/shikenmondai/1ji2024/A1JI2024.pdf",
+  "checked": "2026-12-13",
+  "method": "設問本文全22問を読んで25解答欄の必要能力を要約。図は一部のみ画像確認。公式問題・選択肢・答えは転載しない。candidateは候補対応、draftは増補済み未監査、gapは残課題。",
+  "rows": [
+    {
+      "id": "1",
+      "skill": "支出構成・部門別固定資本形成",
+      "outcome": "E1-02",
+      "topic": "econ-01",
+      "status": "gap",
+      "note": "支出式に加え実統計の部門・構成比を学ぶ必要",
+      "revision": 5
+    },
+    {
+      "id": "2",
+      "skill": "就業者当たり生産性・購買力平価",
+      "outcome": "E1-11",
+      "topic": "econ-econometrics",
+      "status": "draft",
+      "note": "今回のPPP節。時系列実データ演習は未実装",
+      "revision": 5
+    },
+    {
+      "id": "3",
+      "skill": "国際物価・除外品目と時系列比較",
+      "outcome": "E1-05",
+      "topic": "econ-econometrics",
+      "status": "gap",
+      "note": "各国指標の定義差・実データ比較が必要",
+      "revision": 5
+    },
+    {
+      "id": "4",
+      "skill": "GDP生産境界・所得分類",
+      "outcome": "E1-01",
+      "topic": "econ-01",
+      "status": "candidate",
+      "note": "中古・家事・政府サービスの扱い",
+      "revision": 5
+    },
+    {
+      "id": "5",
+      "skill": "平均・限界消費性向",
+      "outcome": "E2-02",
+      "topic": "econ-07",
+      "status": "candidate",
+      "note": "消費関数の傾きと原点からの比",
+      "revision": 6
+    },
+    {
+      "id": "6",
+      "skill": "貨幣需要の動機と利子率",
+      "outcome": "E2-03",
+      "topic": "econ-08",
+      "status": "candidate",
+      "note": "取引・予備・資産選択",
+      "revision": 4
+    },
+    {
+      "id": "7",
+      "skill": "租税乗数と消費性向",
+      "outcome": "E2-05",
+      "topic": "econ-07",
+      "status": "candidate",
+      "note": "定額税モデル",
+      "revision": 6
+    },
+    {
+      "id": "8",
+      "skill": "自動安定化装置",
+      "outcome": "E2-05",
+      "topic": "econ-07",
+      "status": "draft",
+      "note": "今回追加",
+      "revision": 6
+    },
+    {
+      "id": "9",
+      "skill": "為替需給・金融収支の符号",
+      "outcome": "E3-04",
+      "topic": "econ-11",
+      "status": "gap",
+      "note": "資本流出と金融収支符号の具体例を増補",
+      "revision": 5
+    },
+    {
+      "id": "10",
+      "skill": "固定・変動相場下の財政効果",
+      "outcome": "E3-05",
+      "topic": "econ-11",
+      "status": "candidate",
+      "note": "完全資本移動の仮定",
+      "revision": 5
+    },
+    {
+      "id": "11-1",
+      "skill": "財政拡張と長期完全雇用",
+      "outcome": "E2-10",
+      "topic": "econ-10",
+      "status": "draft",
+      "note": "今回追加",
+      "revision": 4
+    },
+    {
+      "id": "11-2",
+      "skill": "貨幣拡張と長期完全雇用",
+      "outcome": "E2-10",
+      "topic": "econ-10",
+      "status": "draft",
+      "note": "今回追加",
+      "revision": 4
+    },
+    {
+      "id": "12",
+      "skill": "自然失業率・期待インフレ",
+      "outcome": "E2-09",
+      "topic": "econ-10",
+      "status": "candidate",
+      "note": "期待拡張型曲線",
+      "revision": 4
+    },
+    {
+      "id": "13",
+      "skill": "弾力性と需要曲線形状",
+      "outcome": "E5-03",
+      "topic": "econ-04",
+      "status": "gap",
+      "note": "水平・垂直・代替財の比較",
+      "revision": 7
+    },
+    {
+      "id": "14",
+      "skill": "所得変化・所得弾力性",
+      "outcome": "E6-04",
+      "topic": "econ-02",
+      "status": "candidate",
+      "note": "所得増加時の選択",
+      "revision": 5
+    },
+    {
+      "id": "15",
+      "skill": "等費用線・等量曲線と投入変更",
+      "outcome": "E6-06",
+      "topic": "econ-03",
+      "status": "candidate",
+      "note": "図上の非最適点から改善",
+      "revision": 4
+    },
+    {
+      "id": "16-1",
+      "skill": "短期企業の生産者余剰",
+      "outcome": "E5-04",
+      "topic": "econ-03",
+      "status": "gap",
+      "note": "売上−可変費と利潤との差を図示",
+      "revision": 4
+    },
+    {
+      "id": "16-2",
+      "skill": "損益分岐・操業停止",
+      "outcome": "E6-08",
+      "topic": "econ-03",
+      "status": "candidate",
+      "note": "平均費用と平均可変費用",
+      "revision": 4
+    },
+    {
+      "id": "17",
+      "skill": "独占の余剰と死荷重",
+      "outcome": "E7-03",
+      "topic": "econ-05",
+      "status": "candidate",
+      "note": "限界収入と限界費用",
+      "revision": 6
+    },
+    {
+      "id": "18",
+      "skill": "消費外部不経済の厚生",
+      "outcome": "E5-07",
+      "topic": "econ-06",
+      "status": "draft",
+      "note": "今回追加",
+      "revision": 7
+    },
+    {
+      "id": "19",
+      "skill": "競合性・排除可能性の分類",
+      "outcome": "E5-07",
+      "topic": "econ-06",
+      "status": "candidate",
+      "note": "四分類",
+      "revision": 7
+    },
+    {
+      "id": "20-1",
+      "skill": "労働需給曲線の移動",
+      "outcome": "E8-02",
+      "topic": "econ-10",
+      "status": "gap",
+      "note": "資本・労働補完と供給シフト",
+      "revision": 4
+    },
+    {
+      "id": "20-2",
+      "skill": "労働市場の余剰・機会費用",
+      "outcome": "E8-02",
+      "topic": "econ-distribution",
+      "status": "candidate",
+      "note": "労働供給曲線の面積",
+      "revision": 6
+    },
+    {
+      "id": "21",
+      "skill": "負の所得税と可処分所得",
+      "outcome": "E8-04",
+      "topic": "econ-distribution",
+      "status": "draft",
+      "note": "今回追加",
+      "revision": 6
+    },
+    {
+      "id": "22",
+      "skill": "比較優位・特化と生産量",
+      "outcome": "E3-01",
+      "topic": "econ-trade",
+      "status": "candidate",
+      "note": "労働投入から機会費用・特化量",
+      "revision": 6
+    }
+  ]
+}

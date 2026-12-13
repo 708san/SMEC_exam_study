@@ -26,3 +26,13 @@ assert(v2Lesson.workedExamples.some(e=>e.id==='econ-01-ex-v2-three'));
 assert.equal(400-100,180+20+100);
 assert.equal(280+20,300);
 console.log(JSON.stringify({v2InventoryCandidates:v2Items.length,semanticAdequacy:'unverified',chapterComplete:false}));
+
+// V2 R2: references, dependency order and calculation regression (not semantic validation)
+const map2=read('docs/rebuild/economics-mapping.json'),exam24=read('docs/rebuild/economics-2024-exam.json');
+assert.equal(map2.evidence.length,v2Items.length);
+assert.deepEqual(map2.evidence.map(e=>e.id).sort(),v2Items.map(i=>i.id).sort());
+for(const e of map2.evidence){const l=lessons[e.topic];assert(l&&e.revision<=l.revision);assert(e.sections.every(h=>l.sections.some(s=>s[0]===h)));if(e.newQuestion)assert(l.questions.some(q=>q.id===e.newQuestion));if(e.newExample)assert(l.workedExamples.some(x=>x.id===e.newExample));}
+for(const x of map2.dependencies){assert(map2.order.includes(x.id));assert(x.prerequisites.every(p=>map2.order.indexOf(p)>=0&&map2.order.indexOf(p)<map2.order.indexOf(x.id)));assert(lessons[x.id].prerequisites.every(p=>x.prerequisites.includes(p)));}
+assert.equal(exam24.rows.length,25);assert.equal(new Set(exam24.rows.map(r=>r.id)).size,25);
+assert(exam24.rows.every(r=>econIds.has(r.topic)&&v2Items.some(i=>i.id===r.outcome)));
+assert.equal(500+30-40-(25-5),470);assert.equal(600e9/2e8/100,30);assert.equal(-12/(1-.75*(2/3)),-24);assert.equal((140+80)/2,110);assert.equal((140-100)/10,4);assert.equal(.8*150+24,144);assert.equal((40-30)*20/2,100);

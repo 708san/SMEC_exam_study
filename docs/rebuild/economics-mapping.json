@@ -1,0 +1,823 @@
+{
+  "schemaVersion": 1,
+  "sourceInventory": "docs/rebuild/economics-inventory.json",
+  "status": "draft",
+  "evidence": [
+    {
+      "id": "E1-01",
+      "topic": "econ-01",
+      "revision": 5,
+      "sections": [
+        "なぜ生産額を足すだけではいけないか",
+        "GDP（国内総生産）",
+        "GDPに含まれる取引と含まれない取引"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E1-02",
+      "topic": "econ-01",
+      "revision": 5,
+      "sections": [
+        "三面等価"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E1-03",
+      "topic": "econ-01",
+      "revision": 5,
+      "sections": [
+        "GDPとGNI（国民総所得）",
+        "計算例",
+        "国内総生産から国民可処分所得へ",
+        "市場価格と要素費用・国民貯蓄"
+      ],
+      "review": "draft_augmented",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。",
+      "newExample": "econ-01-ex-v2-ni",
+      "newQuestion": "econ-01-q-v2-ni"
+    },
+    {
+      "id": "E1-04",
+      "topic": "econ-econometrics",
+      "revision": 5,
+      "sections": [
+        "名目値と実質値",
+        "GDPデフレーター"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E1-05",
+      "topic": "econ-econometrics",
+      "revision": 5,
+      "sections": [
+        "GDPデフレーター",
+        "消費者物価指数（CPI）"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E1-06",
+      "topic": "econ-econometrics",
+      "revision": 5,
+      "sections": [
+        "雇用統計"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E1-07",
+      "topic": "econ-econometrics",
+      "revision": 5,
+      "sections": [
+        "景気動向指数",
+        "景気動向指数：DIとCIを読み分ける"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E1-08",
+      "topic": "econ-08",
+      "revision": 4,
+      "sections": [
+        "マネーストックの分類と銀行預金",
+        "現金保有・準備を含む貨幣乗数"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E1-09",
+      "topic": "econ-11",
+      "revision": 5,
+      "sections": [
+        "国際収支"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E1-10",
+      "topic": "econ-11",
+      "revision": 5,
+      "sections": [
+        "為替レートの読み方",
+        "実質為替レート"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E1-11",
+      "topic": "econ-econometrics",
+      "revision": 5,
+      "sections": [
+        "国内・海外の経済事情を把握する資料",
+        "労働生産性と購買力平価"
+      ],
+      "review": "draft_augmented",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。",
+      "newExample": "econ-econometrics-ex-v2-ppp",
+      "newQuestion": "econ-econometrics-q-v2-ppp"
+    },
+    {
+      "id": "E2-01",
+      "topic": "econ-07",
+      "revision": 6,
+      "sections": [
+        "需要不足で生産が決まるモデル",
+        "均衡所得の導出"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E2-02",
+      "topic": "econ-07",
+      "revision": 6,
+      "sections": [
+        "消費関数",
+        "乗数効果",
+        "均衡財政乗数と開放経済",
+        "比例税・輸入を含む乗数を導く"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E2-03",
+      "topic": "econ-08",
+      "revision": 4,
+      "sections": [
+        "貨幣の機能",
+        "貨幣需要",
+        "単純モデルで金利を求める"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E2-04",
+      "topic": "econ-09",
+      "revision": 6,
+      "sections": [
+        "二つの市場を結ぶ",
+        "IS曲線を導く",
+        "LM曲線を導く",
+        "同時均衡を解く"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E2-05",
+      "topic": "econ-07",
+      "revision": 6,
+      "sections": [
+        "乗数効果",
+        "均衡財政乗数と開放経済",
+        "比例税・輸入を含む乗数を導く",
+        "財政の自動安定化と裁量政策"
+      ],
+      "review": "draft_augmented",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。",
+      "newExample": "econ-07-ex-v2-stabilizer",
+      "newQuestion": "econ-07-q-v2-stabilizer"
+    },
+    {
+      "id": "E2-06",
+      "topic": "econ-08",
+      "revision": 4,
+      "sections": [
+        "信用創造の単純モデル",
+        "貨幣数量説と流動性の罠",
+        "現金保有・準備を含む貨幣乗数"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E2-07",
+      "topic": "econ-08",
+      "revision": 4,
+      "sections": [
+        "金融政策の波及",
+        "貨幣数量説と流動性の罠",
+        "債券価格・金利と金融政策"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E2-08",
+      "topic": "econ-09",
+      "revision": 6,
+      "sections": [
+        "財政・金融政策",
+        "曲線の傾きと限界",
+        "IS-LMで政策の効き方を比較する",
+        "財政政策と金融政策を同時に実施する"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E2-09",
+      "topic": "econ-10",
+      "revision": 4,
+      "sections": [
+        "労働市場の基本",
+        "失業の分類",
+        "名目賃金と実質賃金",
+        "フィリップス曲線"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E2-10",
+      "topic": "econ-10",
+      "revision": 4,
+      "sections": [
+        "総需要・総供給（AD-AS）",
+        "AD-ASをIS-LMからつなぐ",
+        "完全雇用に戻るまでの財政・金融政策"
+      ],
+      "review": "draft_augmented",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。",
+      "newExample": "econ-10-ex-v2-longrun",
+      "newQuestion": "econ-10-q-v2-longrun"
+    },
+    {
+      "id": "E2-11",
+      "topic": "econ-growth",
+      "revision": 4,
+      "sections": [
+        "景気循環の考え方"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E3-01",
+      "topic": "econ-trade",
+      "revision": 6,
+      "sections": [
+        "絶対優位と比較優位",
+        "二国二財の例",
+        "生産可能性フロンティア"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E3-02",
+      "topic": "econ-trade",
+      "revision": 6,
+      "sections": [
+        "関税の影響",
+        "輸入数量制限",
+        "関税の余剰を数値で追う"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E3-03",
+      "topic": "econ-11",
+      "revision": 5,
+      "sections": [
+        "国際収支"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E3-04",
+      "topic": "econ-11",
+      "revision": 5,
+      "sections": [
+        "為替レートの読み方",
+        "実質為替レート",
+        "金利と資本移動"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E3-05",
+      "topic": "econ-11",
+      "revision": 5,
+      "sections": [
+        "開放経済の政策",
+        "マンデル＝フレミング：政策の四つの組合せ",
+        "開放経済モデルを連立方程式で解く"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E4-01",
+      "topic": "econ-growth",
+      "revision": 4,
+      "sections": [
+        "古典派とケインズ理論",
+        "古典派・新古典派・ケインズ派を比較する"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E4-02",
+      "topic": "econ-growth",
+      "revision": 4,
+      "sections": [
+        "古典派とケインズ理論",
+        "古典派・新古典派・ケインズ派を比較する"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E4-03",
+      "topic": "econ-growth",
+      "revision": 4,
+      "sections": [
+        "マネタリズムと安定化政策"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E4-04",
+      "topic": "econ-growth",
+      "revision": 4,
+      "sections": [
+        "水準と成長率",
+        "資本蓄積と技術進歩",
+        "ソロー型成長モデル",
+        "ソロー型成長と内生的成長の違い",
+        "成長会計：寄与度の分解"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E5-01",
+      "topic": "econ-04",
+      "revision": 7,
+      "sections": [
+        "価格は行動を変える",
+        "均衡を求める",
+        "需要と供給をグラフで読む"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E5-02",
+      "topic": "econ-04",
+      "revision": 7,
+      "sections": [
+        "均衡の安定性：ワルラスとマーシャル",
+        "ワルラス型の価格調整と安定性"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E5-03",
+      "topic": "econ-04",
+      "revision": 7,
+      "sections": [
+        "弾力性",
+        "弾力性で売上への影響を予測する",
+        "弾力性と総支出を微分から理解する"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E5-04",
+      "topic": "econ-welfare",
+      "revision": 5,
+      "sections": [
+        "支払意思額と余剰",
+        "競争均衡の総余剰"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E5-05",
+      "topic": "econ-welfare",
+      "revision": 5,
+      "sections": [
+        "競争均衡の総余剰",
+        "パレート効率性"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E5-06",
+      "topic": "econ-welfare",
+      "revision": 5,
+      "sections": [
+        "価格規制の影響",
+        "単位税の計算",
+        "補助金による市場均衡と社会的費用",
+        "価格上限と配給の問題"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E5-07",
+      "topic": "econ-06",
+      "revision": 7,
+      "sections": [
+        "市場が効率的になる前提",
+        "負の外部性",
+        "外部性への政策",
+        "公共財と共有資源",
+        "公共財の最適供給量を求める",
+        "消費に伴う外部不経済"
+      ],
+      "review": "draft_augmented",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。",
+      "newExample": "econ-06-ex-v2-consumerexternal",
+      "newQuestion": "econ-06-q-v2-consumerexternal"
+    },
+    {
+      "id": "E5-08",
+      "topic": "econ-06",
+      "revision": 7,
+      "sections": [
+        "情報の非対称性",
+        "逆選択・シグナリング・スクリーニング"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E6-01",
+      "topic": "econ-02",
+      "revision": 5,
+      "sections": [
+        "効用と無差別曲線",
+        "限界代替率（MRS）"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E6-02",
+      "topic": "econ-02",
+      "revision": 5,
+      "sections": [
+        "選択には制約がある",
+        "限界代替率（MRS）",
+        "具体的な最適消費"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E6-03",
+      "topic": "econ-02",
+      "revision": 5,
+      "sections": [
+        "需要曲線へのつながり"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E6-04",
+      "topic": "econ-02",
+      "revision": 5,
+      "sections": [
+        "所得効果・代替効果",
+        "価格変化を三つの消費点で理解する"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E6-05",
+      "topic": "econ-03",
+      "revision": 4,
+      "sections": [
+        "投入から産出へ",
+        "限界生産力逓減と規模の経済"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E6-06",
+      "topic": "econ-03",
+      "revision": 4,
+      "sections": [
+        "等量曲線と費用最小化",
+        "等量曲線と等費用線の数値演習"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E6-07",
+      "topic": "econ-03",
+      "revision": 4,
+      "sections": [
+        "費用曲線"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E6-08",
+      "topic": "econ-03",
+      "revision": 4,
+      "sections": [
+        "完全競争企業の選択",
+        "操業停止と退出"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E6-09",
+      "topic": "econ-03",
+      "revision": 4,
+      "sections": [
+        "費用曲線と供給の導出"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E7-01",
+      "topic": "econ-06",
+      "revision": 7,
+      "sections": [
+        "情報の非対称性",
+        "逆選択・シグナリング・スクリーニング"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E7-02",
+      "topic": "econ-game",
+      "revision": 5,
+      "sections": [
+        "戦略的相互依存",
+        "支配戦略",
+        "ナッシュ均衡",
+        "混合戦略と相手を無差別にする確率"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E7-03",
+      "topic": "econ-05",
+      "revision": 6,
+      "sections": [
+        "独占の数量・価格",
+        "完全競争との比較"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E7-04",
+      "topic": "econ-05",
+      "revision": 6,
+      "sections": [
+        "寡占と戦略的行動",
+        "クールノー競争を反応曲線で解く",
+        "製品差別化と協調の利得",
+        "数量先導型競争と同時数量競争"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E7-05",
+      "topic": "econ-05",
+      "revision": 6,
+      "sections": [
+        "独占的競争",
+        "独占的競争の短期と長期を図で読む"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E7-06",
+      "topic": "econ-05",
+      "revision": 6,
+      "sections": [
+        "価格差別と規模・範囲",
+        "自然独占・平均費用価格と限界費用価格"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E8-01",
+      "topic": "econ-distribution",
+      "revision": 6,
+      "sections": [
+        "公平性の概念",
+        "社会厚生関数：ベンサムとロールズ"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E8-02",
+      "topic": "econ-distribution",
+      "revision": 6,
+      "sections": [
+        "所得はどう分配されるか",
+        "要素市場での報酬と経済レント",
+        "国際的な資本・労働移動と所得分配",
+        "最低賃金と労働市場の余剰"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E8-03",
+      "topic": "econ-distribution",
+      "revision": 6,
+      "sections": [
+        "ローレンツ曲線",
+        "ジニ係数"
+      ],
+      "review": "heading_candidate",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+    },
+    {
+      "id": "E8-04",
+      "topic": "econ-distribution",
+      "revision": 6,
+      "sections": [
+        "税と所得移転",
+        "再分配政策を比較する",
+        "定額控除と限界税率・平均税率",
+        "負の所得税と可処分所得のグラフ"
+      ],
+      "review": "draft_augmented",
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。",
+      "newExample": "econ-distribution-ex-v2-nit",
+      "newQuestion": "econ-distribution-q-v2-nit"
+    }
+  ],
+  "order": [
+    "econ-01",
+    "econ-econometrics",
+    "econ-04",
+    "econ-02",
+    "econ-03",
+    "econ-06",
+    "econ-welfare",
+    "econ-05",
+    "econ-game",
+    "econ-07",
+    "econ-08",
+    "econ-09",
+    "econ-10",
+    "econ-distribution",
+    "econ-growth",
+    "econ-trade",
+    "econ-11"
+  ],
+  "dependencies": [
+    {
+      "id": "econ-01",
+      "prerequisites": []
+    },
+    {
+      "id": "econ-econometrics",
+      "prerequisites": [
+        "econ-01"
+      ]
+    },
+    {
+      "id": "econ-04",
+      "prerequisites": []
+    },
+    {
+      "id": "econ-02",
+      "prerequisites": []
+    },
+    {
+      "id": "econ-03",
+      "prerequisites": []
+    },
+    {
+      "id": "econ-06",
+      "prerequisites": [
+        "econ-04"
+      ]
+    },
+    {
+      "id": "econ-welfare",
+      "prerequisites": [
+        "econ-04",
+        "econ-06",
+        "econ-03"
+      ]
+    },
+    {
+      "id": "econ-05",
+      "prerequisites": [
+        "econ-03",
+        "econ-04"
+      ]
+    },
+    {
+      "id": "econ-game",
+      "prerequisites": [
+        "econ-05"
+      ]
+    },
+    {
+      "id": "econ-07",
+      "prerequisites": [
+        "econ-01"
+      ]
+    },
+    {
+      "id": "econ-08",
+      "prerequisites": [
+        "econ-01"
+      ]
+    },
+    {
+      "id": "econ-09",
+      "prerequisites": [
+        "econ-07",
+        "econ-08"
+      ]
+    },
+    {
+      "id": "econ-10",
+      "prerequisites": [
+        "econ-03",
+        "econ-econometrics",
+        "econ-09",
+        "econ-02"
+      ]
+    },
+    {
+      "id": "econ-distribution",
+      "prerequisites": [
+        "econ-03",
+        "econ-10",
+        "econ-welfare"
+      ]
+    },
+    {
+      "id": "econ-growth",
+      "prerequisites": [
+        "econ-01",
+        "econ-07",
+        "econ-08"
+      ]
+    },
+    {
+      "id": "econ-trade",
+      "prerequisites": [
+        "econ-04",
+        "econ-welfare"
+      ]
+    },
+    {
+      "id": "econ-11",
+      "prerequisites": [
+        "econ-01",
+        "econ-08",
+        "econ-09"
+      ]
+    }
+  ],
+  "limitations": [
+    "候補節見出しの対応は本文十分性の監査ではない",
+    "既存前提に加え教材内で参照する章を候補追加。アプリ表示順未変更",
+    "独立監査未実施"
+  ]
+}

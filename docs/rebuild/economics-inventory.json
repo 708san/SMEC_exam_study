@@ -547,18 +547,18 @@
     "econ-04",
     "econ-02",
     "econ-03",
-    "econ-welfare",
     "econ-06",
-    "econ-game",
+    "econ-welfare",
     "econ-05",
-    "econ-distribution",
+    "econ-game",
     "econ-07",
     "econ-08",
     "econ-09",
     "econ-10",
+    "econ-distribution",
     "econ-growth",
     "econ-trade",
     "econ-11"
   ],
-  "orderStatus": "proposal: 章内・章間の依存と既存前提IDの整合は要検証。アプリ順序未変更"
+  "orderStatus": "現行前提IDおよび追加候補依存のトポロジー確認済み。アプリ順序と前提IDの変更は未実施。"
 }
