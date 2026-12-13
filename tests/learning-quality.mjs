@@ -72,3 +72,9 @@ assert.equal(new Set(finInventory.goals.map(g=>g.id)).size,finInventory.goals.le
 assert.deepEqual(finMapping.evidence.map(e=>e.id).sort(),finInventory.goals.map(g=>g.id).sort());
 for(const e of finMapping.evidence){assert(['candidate','draft','gap'].includes(e.status));assert(e.evidence.length>0);for(const a of e.evidence){const l=lessons[a.topic];assert(l&&l.revision>=a.revision);assert(a.sections.every(h=>l.sections.some(s=>s[0]===h)&&l.readingPath.phases.some(p=>p.sections.includes(h))));if(a.question)assert(l.questions.some(q=>q.id===a.question&&q.options.length===q.explanations.length));if(a.example)assert(l.workedExamples.some(x=>x.id===a.example&&a.sections.includes(x.section)&&x.steps.length>=4));}}
 assert.equal(90-90/3,60);assert.equal(90/3+15,45);assert.equal(100+40+10+30-15,165);assert.equal(250-(320-100),30);assert.equal(80-20-50-15,-5);assert.equal((180-30)/.12,1250);assert.equal(60/(.08-.02),1000);assert.equal(500+80-25-45,510);assert.equal(800-300-70-20,410);
+
+// 2024 finance exam skill ledger; no claim of unseen-test performance.
+const fin24=read('docs/rebuild/finance-2024-exam.json');
+assert.equal(fin24.rows.length,25);assert.equal(new Set(fin24.rows.map(r=>r.id)).size,25);
+for(const r of fin24.rows){const l=lessons[r.topic];assert(l&&r.revision<=l.revision);assert(['gap','candidate','draft'].includes(r.status));if(r.augmentation){const a=r.augmentation;assert.equal(a.topic,r.topic);assert(l.sections.some(s=>s[0]===a.section));assert(l.workedExamples.some(x=>x.id===a.example&&x.section===a.section));assert(l.questions.some(q=>q.id===a.question));assert(l.readingPath.phases.some(p=>p.sections.includes(a.section)));}}
+assert(Math.abs((120-20)*.03-1.2-1.8)<1e-9);assert.equal(40-5-3,32);assert.equal(200+20,220);assert.equal((240-100)*.2,28);assert.equal(12+8+25+14,59);assert.equal(800000/(800-500-100),4000);assert.equal(1.5*8-.5*4-2,8);assert(Math.abs(21.2/(.10-.06)-530)<1e-9);
