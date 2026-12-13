@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
-const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const root=process.env.SMEC_SITE_ROOT?path.resolve(process.env.SMEC_SITE_ROOT):path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const mime={'.html':'text/html;charset=utf-8','.js':'text/javascript;charset=utf-8','.css':'text/css;charset=utf-8','.json':'application/json','.webmanifest':'application/manifest+json'};
 const server=http.createServer(async(req,res)=>{try{const url=new URL(req.url,'http://localhost');const rel=url.pathname.replace(/^\/SMEC_exam_study\//,'');const file=path.resolve(root,rel||'index.html');if(!file.startsWith(root+path.sep))throw Error('outside root');const body=await readFile(file);res.setHeader('Content-Type',mime[path.extname(file)]||'application/octet-stream');res.end(body)}catch{res.writeHead(404).end('not found')}});
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));

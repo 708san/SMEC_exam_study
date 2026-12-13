@@ -1,0 +1,8 @@
+# Local build outputs and dependencies
+/build/
+/reader/vendor/
+/node_modules/
+# Private study materials and exports must remain local
+*.pdf
+smec_*_pdf_guide*.json
+smec-pdf-records*.json
