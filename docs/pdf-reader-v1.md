@@ -9,3 +9,6 @@
 
 ## 次回検査の修正
 3e6f721 の Study app checks 成功、PDF.js取得とChromiumの全シナリオ成功。WebKitは登録開始後タイムアウト（run 49078152639）。根本原因未特定。ファイル読み込みをFileReaderに変更し、changeのみ、読み込み完了前のinput無効化を回避、PDF保存をArrayBufferへ変更（旧Blobも読込可）、処理段階表示と読込・ハッシュ・解析の期限、実ファイルパスのブラウザ検査を追加。保存・実機の再検証が必要。
+
+## 修正後の検証
+c50e5d2 の Study app checks (49084469361)、PDF reader QA (49084469391/49084466069) は成功。Chromium・モバイルWebKitの合成PDF全シナリオが通過。iPhone実機・大容量・配備・Drive認証は未実施。本コミットの教材改訂後CIは別途確認。

@@ -10,8 +10,8 @@
       "id": "1",
       "skill": "世界GDPの名目構成",
       "topic": "econ-econometrics",
-      "status": "gap",
-      "revision": 7,
+      "status": "draft",
+      "revision": 8,
       "previousStatus": "gap",
       "augmentation": {
         "topic": "econ-econometrics",
@@ -20,14 +20,14 @@
         "example": "econ-econometrics-ex-v2-worldgdp",
         "tag": "worldgdp"
       },
-      "note": "統計読解の一般原理を追加。出題年の実際の数値・採用系列の照合が残るためgap維持。"
+      "note": "公式問題図を確認。内閣府原典本文のロシア1.8%と照合、原典図画像は取得不可。 教材への反映済み・独立内容監査待ち。"
     },
     {
       "id": "2",
       "skill": "経常収支の時系列内訳",
       "topic": "econ-11",
-      "status": "gap",
-      "revision": 7,
+      "status": "draft",
+      "revision": 8,
       "previousStatus": "gap",
       "augmentation": {
         "topic": "econ-11",
@@ -36,14 +36,14 @@
         "example": "econ-11-ex-v2-currentaccounttrend",
         "tag": "currentaccounttrend"
       },
-      "note": "統計読解の一般原理を追加。出題年の実際の数値・採用系列の照合が残るためgap維持。"
+      "note": "公式問題図・日銀の2022年報告を照合。 教材への反映済み・独立内容監査待ち。"
     },
     {
       "id": "3",
       "skill": "日米家計金融資産構成",
       "topic": "econ-econometrics",
-      "status": "gap",
-      "revision": 7,
+      "status": "draft",
+      "revision": 8,
       "previousStatus": "gap",
       "augmentation": {
         "topic": "econ-econometrics",
@@ -52,7 +52,7 @@
         "example": "econ-econometrics-ex-v2-householdassets",
         "tag": "householdassets"
       },
-      "note": "統計読解の一般原理を追加。出題年の実際の数値・採用系列の照合が残るためgap維持。"
+      "note": "公式問題図を確認、日銀2022年版原資料未取得。 教材への反映済み・独立内容監査待ち。"
     },
     {
       "id": "4",
@@ -79,8 +79,8 @@
       "id": "6",
       "skill": "景気一致系列の識別",
       "topic": "econ-econometrics",
-      "status": "gap",
-      "revision": 7,
+      "status": "draft",
+      "revision": 8,
       "previousStatus": "gap",
       "augmentation": {
         "topic": "econ-econometrics",
@@ -89,7 +89,7 @@
         "example": "econ-econometrics-ex-v2-cyclicseries",
         "tag": "cyclicseries"
       },
-      "note": "統計読解の一般原理を追加。出題年の実際の数値・採用系列の照合が残るためgap維持。"
+      "note": "公式問題と内閣府第13次改定の新旧対照表を照合。 教材への反映済み・独立内容監査待ち。"
     },
     {
       "id": "7",
@@ -169,7 +169,8 @@
         "question": "econ-08-q-v2-bondoperations",
         "example": "econ-08-ex-v2-bondoperations",
         "tag": "bondoperations"
-      }
+      },
+      "note": "前回の国債売買の説明に加え、広義流動性と物価連動国債を追加。独立監査待ち。"
     },
     {
       "id": "11-2",
