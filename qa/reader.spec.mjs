@@ -5,7 +5,10 @@ test('local PDF, real rendering, progress, reopen, backup, re-register',async({p
  page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:8000/')&&!r.url().startsWith('blob:')&&!r.url().startsWith('data:'))external.push(r.url());if(!['GET','HEAD'].includes(r.method()))uploads.push(r.method()+' '+r.url())});
  page.on('dialog',d=>d.accept());
  const status=page.locator('#status');const wait=()=>expect(status).toContainText('表示中：',{timeout:30000});
- await page.goto('http://127.0.0.1:8000/reader/');
+ await page.goto('http://127.0.0.1:8000/SMEC_exam_study/');
+ await expect(page.locator('#main')).not.toContainText('読み込み中…',{timeout:30000});
+ await page.getByRole('link',{name:'PDF学習室（試験公開候補）'}).click();
+ await expect(page).toHaveURL(/\/SMEC_exam_study\/reader\/$/);
  await expect(status).toContainText('PDFを登録してください',{timeout:30000});await expect(page.locator('#files')).toBeEnabled({timeout:30000});
  await page.locator('#files').setInputFiles('qa/synthetic-reader.pdf');
  await wait();await page.locator('#bookSubject').selectOption({label:'財務・会計'});await expect(page.locator('#bookSubject')).toHaveValue(/.+/);await expect(page.locator('#total')).toHaveText('/ 3');

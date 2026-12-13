@@ -25,6 +25,7 @@ jobs:
           node tests/smoke.mjs
           node scripts/setup-pdfjs.mjs
           node qa/make-reader-fixture.mjs
+          node scripts/build-reader-preview.mjs
       - name: Install browser test runner
         run: |
           npm install --no-save --ignore-scripts @playwright/test@1.56.1
@@ -36,4 +37,11 @@ jobs:
         with:
           name: reader-vendor
           path: reader/vendor/
+          if-no-files-found: error
+      - name: Keep allowlisted app preview (not deployed)
+        uses: actions/upload-artifact@v4
+        with:
+          name: smec-app-preview
+          path: .preview/SMEC_exam_study/
+          include-hidden-files: true
           if-no-files-found: error
