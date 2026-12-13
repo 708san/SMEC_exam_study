@@ -10,3 +10,5 @@
 .reading-path ol>li{margin:12px 0 18px}.reading-path li p{margin:4px 0;color:#40586a;font-size:.92rem}.reading-path ul{margin-top:6px;padding-left:1.3em}.textbook-phase{scroll-margin-top:90px;margin:28px 0}.phase-heading{border-bottom:2px solid #b7d9d5;padding:8px 4px 10px;margin-bottom:14px}.phase-heading h2{margin:3px 0 6px}.phase-heading p{margin:4px 0}.lesson p+p{margin-top:1em}.lesson p{overflow-wrap:anywhere}.phase-heading .muted{font-size:.78rem;font-weight:700;letter-spacing:.04em}
 
 .phase-heading{background:transparent;color:var(--navy);display:block}.phase-heading .muted{color:#607486}
+
+.pdf-nav{display:inline-flex;flex-shrink:0;align-items:center;min-height:44px;border:1px solid var(--line);border-radius:9px;padding:9px 14px;color:var(--navy);background:white;text-decoration:none}
