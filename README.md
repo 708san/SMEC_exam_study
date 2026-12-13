@@ -135,3 +135,5 @@ Settings → Pages → Deploy from a branch → main / (root) を選択。公開
 [開発契約](AGENTS.md)・[品質設計](docs/learning-quality.md)・[要求正本（提案）](.harness/learning-requirements.json)。Engineering Forge v0.7-devを手動適応。`node tests/learning-quality.mjs`で構造と旧版証拠を検査。全173単元に段階式例題。学習成果の十分性は未検証。
 
 - 再構築v2 第2回（2026-12-13）：[記録](docs/rebuild/second-audit.md)、経済学2024年度25解答欄の論点台帳と58候補の節リンク、6節・6問・6例題を追加。候補対応を完成判定にしない。
+
+- 再構築v2 第3回：2024出題gap6欄の教材・例題・応用問を補強、経済学17単元の学習順を反映。[記録](docs/rebuild/third-audit.md)。

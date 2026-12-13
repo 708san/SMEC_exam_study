@@ -23,7 +23,17 @@
         "三面等価"
       ],
       "review": "heading_candidate",
-      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。",
+      "supplements": [
+        {
+          "topic": "econ-01",
+          "revision": 6,
+          "section": "実際のGDPから消費と投資の構成を読む",
+          "question": "econ-01-q-v2-gdpstructure",
+          "example": "econ-01-ex-v2-gdpstructure",
+          "review": "draft_augmented"
+        }
+      ]
     },
     {
       "id": "E1-03",
@@ -60,7 +70,17 @@
         "消費者物価指数（CPI）"
       ],
       "review": "heading_candidate",
-      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。",
+      "supplements": [
+        {
+          "topic": "econ-econometrics",
+          "revision": 6,
+          "section": "日本と米国の物価指標を比較する",
+          "question": "econ-econometrics-q-v2-corecpi",
+          "example": "econ-econometrics-ex-v2-corecpi",
+          "review": "draft_augmented"
+        }
+      ]
     },
     {
       "id": "E1-06",
@@ -310,7 +330,17 @@
         "金利と資本移動"
       ],
       "review": "heading_candidate",
-      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。",
+      "supplements": [
+        {
+          "topic": "econ-11",
+          "revision": 6,
+          "section": "為替市場の通貨需給と金融収支の符号",
+          "question": "econ-11-q-v2-flowsign",
+          "example": "econ-11-ex-v2-flowsign",
+          "review": "draft_augmented"
+        }
+      ]
     },
     {
       "id": "E3-05",
@@ -403,7 +433,17 @@
         "弾力性と総支出を微分から理解する"
       ],
       "review": "heading_candidate",
-      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。",
+      "supplements": [
+        {
+          "topic": "econ-04",
+          "revision": 8,
+          "section": "需要曲線の形と価格弾力性を区別する",
+          "question": "econ-04-q-v2-elasticshape",
+          "example": "econ-04-ex-v2-elasticshape",
+          "review": "draft_augmented"
+        }
+      ]
     },
     {
       "id": "E5-04",
@@ -414,7 +454,17 @@
         "競争均衡の総余剰"
       ],
       "review": "heading_candidate",
-      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。",
+      "supplements": [
+        {
+          "topic": "econ-03",
+          "revision": 5,
+          "section": "短期の生産者余剰と利潤の違い",
+          "question": "econ-03-q-v2-producersurplus",
+          "example": "econ-03-ex-v2-producersurplus",
+          "review": "draft_augmented"
+        }
+      ]
     },
     {
       "id": "E5-05",
@@ -657,7 +707,17 @@
         "最低賃金と労働市場の余剰"
       ],
       "review": "heading_candidate",
-      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。"
+      "note": "節見出しを対応付け。本文の十分性・演習の全件照合は未判定。",
+      "supplements": [
+        {
+          "topic": "econ-10",
+          "revision": 5,
+          "section": "労働需要・労働供給の移動を判断する",
+          "question": "econ-10-q-v2-laborshift",
+          "example": "econ-10-ex-v2-laborshift",
+          "review": "draft_augmented"
+        }
+      ]
     },
     {
       "id": "E8-03",
@@ -817,7 +877,8 @@
   ],
   "limitations": [
     "候補節見出しの対応は本文十分性の監査ではない",
-    "既存前提に加え教材内で参照する章を候補追加。アプリ表示順未変更",
+    "依存順をアプリに反映。前提知識の全件通読・利用者評価は未完了",
     "独立監査未実施"
-  ]
+  ],
+  "orderStatus": "applied: curriculum topic sequence and prerequisite IDs updated; semantic completeness not verified"
 }

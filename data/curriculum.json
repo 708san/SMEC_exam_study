@@ -12,6 +12,14 @@
           "title": "経済指標と国民経済計算"
         },
         {
+          "id": "econ-econometrics",
+          "title": "経済指標の実質・名目と指数"
+        },
+        {
+          "id": "econ-04",
+          "title": "需要・供給と市場均衡"
+        },
+        {
           "id": "econ-02",
           "title": "消費者行動"
         },
@@ -20,16 +28,20 @@
           "title": "企業行動と費用"
         },
         {
-          "id": "econ-04",
-          "title": "需要・供給と市場均衡"
+          "id": "econ-06",
+          "title": "市場の失敗"
+        },
+        {
+          "id": "econ-welfare",
+          "title": "余剰分析と厚生経済学"
         },
         {
           "id": "econ-05",
           "title": "不完全競争"
         },
         {
-          "id": "econ-06",
-          "title": "市場の失敗"
+          "id": "econ-game",
+          "title": "ゲーム理論・情報の非対称性"
         },
         {
           "id": "econ-07",
@@ -48,32 +60,20 @@
           "title": "労働市場・物価・成長"
         },
         {
-          "id": "econ-11",
-          "title": "国際経済"
-        },
-        {
-          "id": "econ-econometrics",
-          "title": "経済指標の実質・名目と指数"
-        },
-        {
-          "id": "econ-game",
-          "title": "ゲーム理論・情報の非対称性"
-        },
-        {
           "id": "econ-distribution",
           "title": "所得分配・再分配政策"
         },
         {
-          "id": "econ-welfare",
-          "title": "余剰分析と厚生経済学"
+          "id": "econ-growth",
+          "title": "経済成長理論・景気循環"
         },
         {
           "id": "econ-trade",
           "title": "比較優位・貿易政策・国際収支"
         },
         {
-          "id": "econ-growth",
-          "title": "経済成長理論・景気循環"
+          "id": "econ-11",
+          "title": "国際経済"
         }
       ],
       "officialGroups": [

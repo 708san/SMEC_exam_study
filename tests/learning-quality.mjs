@@ -40,3 +40,12 @@ assert.equal(500+30-40-(25-5),470);assert.equal(600e9/2e8/100,30);assert.equal(-
 // Explicit history-compatible wording corrections: old question options and answers are unchanged.
 const wording=read('docs/rebuild/economics-wording-revisions.json');
 for(const x of wording.changes){const q=lessons[x.topic].questions.find(q=>q.id===x.id);assert(q&&q.stem===x.next&&x.old!==x.next);assert.deepEqual(q.options,x.options);assert.equal(q.answer,x.answer);}
+
+// V2 R3: six targeted supplements and actual chapter order
+const curE=curriculum.subjects.find(s=>s.id==='econ');
+assert.deepEqual(curE.topics.map(t=>t.id),map2.order);
+for(const d of map2.dependencies)assert.deepEqual(lessons[d.id].prerequisites,d.prerequisites);
+const augmented=exam24.rows.filter(r=>r.previousStatus==='gap');
+assert.equal(augmented.length,6);
+for(const r of augmented){assert.equal(r.status,'draft');const l=lessons[r.topic],a=r.augmentation;assert(r.revision<=l.revision&&l.sections.some(s=>s[0]===a.section)&&l.questions.some(q=>q.id===a.question)&&l.workedExamples.some(e=>e.id===a.example&&e.section===a.section));assert(l.readingPath.phases.some(p=>p.sections.includes(a.section)));}
+assert.equal((634.2*.278).toFixed(1),'176.3');assert.equal((18.5/27.8*100).toFixed(1),'66.5');assert.equal(((113/110.7-1)*100).toFixed(1),'2.1');assert.equal(120-20-(80-30),50);assert.equal(2*10/80,.25);assert.equal(2*40/20,4);assert.equal(22*8-(6*8+8**2),64);assert.equal(64-120,-56);assert.equal(120/4,30);

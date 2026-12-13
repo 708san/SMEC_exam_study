@@ -11,9 +11,15 @@
       "skill": "支出構成・部門別固定資本形成",
       "outcome": "E1-02",
       "topic": "econ-01",
-      "status": "gap",
-      "note": "支出式に加え実統計の部門・構成比を学ぶ必要",
-      "revision": 5
+      "status": "draft",
+      "note": "支出式に加え実統計の部門・構成比を学ぶ必要。2026-12-13増補（本文・例題・応用問）；独立監査未実施。",
+      "revision": 6,
+      "previousStatus": "gap",
+      "augmentation": {
+        "section": "実際のGDPから消費と投資の構成を読む",
+        "question": "econ-01-q-v2-gdpstructure",
+        "example": "econ-01-ex-v2-gdpstructure"
+      }
     },
     {
       "id": "2",
@@ -29,9 +35,15 @@
       "skill": "国際物価・除外品目と時系列比較",
       "outcome": "E1-05",
       "topic": "econ-econometrics",
-      "status": "gap",
-      "note": "各国指標の定義差・実データ比較が必要",
-      "revision": 5
+      "status": "draft",
+      "note": "各国指標の定義差・実データ比較が必要。2026-12-13増補（本文・例題・応用問）；独立監査未実施。",
+      "revision": 6,
+      "previousStatus": "gap",
+      "augmentation": {
+        "section": "日本と米国の物価指標を比較する",
+        "question": "econ-econometrics-q-v2-corecpi",
+        "example": "econ-econometrics-ex-v2-corecpi"
+      }
     },
     {
       "id": "4",
@@ -83,9 +95,15 @@
       "skill": "為替需給・金融収支の符号",
       "outcome": "E3-04",
       "topic": "econ-11",
-      "status": "gap",
-      "note": "資本流出と金融収支符号の具体例を増補",
-      "revision": 5
+      "status": "draft",
+      "note": "資本流出と金融収支符号の具体例を増補。2026-12-13増補（本文・例題・応用問）；独立監査未実施。",
+      "revision": 6,
+      "previousStatus": "gap",
+      "augmentation": {
+        "section": "為替市場の通貨需給と金融収支の符号",
+        "question": "econ-11-q-v2-flowsign",
+        "example": "econ-11-ex-v2-flowsign"
+      }
     },
     {
       "id": "10",
@@ -128,9 +146,15 @@
       "skill": "弾力性と需要曲線形状",
       "outcome": "E5-03",
       "topic": "econ-04",
-      "status": "gap",
-      "note": "水平・垂直・代替財の比較",
-      "revision": 7
+      "status": "draft",
+      "note": "水平・垂直・代替財の比較。2026-12-13増補（本文・例題・応用問）；独立監査未実施。",
+      "revision": 8,
+      "previousStatus": "gap",
+      "augmentation": {
+        "section": "需要曲線の形と価格弾力性を区別する",
+        "question": "econ-04-q-v2-elasticshape",
+        "example": "econ-04-ex-v2-elasticshape"
+      }
     },
     {
       "id": "14",
@@ -155,9 +179,15 @@
       "skill": "短期企業の生産者余剰",
       "outcome": "E5-04",
       "topic": "econ-03",
-      "status": "gap",
-      "note": "売上−可変費と利潤との差を図示",
-      "revision": 4
+      "status": "draft",
+      "note": "売上−可変費と利潤との差を図示。2026-12-13増補（本文・例題・応用問）；独立監査未実施。",
+      "revision": 5,
+      "previousStatus": "gap",
+      "augmentation": {
+        "section": "短期の生産者余剰と利潤の違い",
+        "question": "econ-03-q-v2-producersurplus",
+        "example": "econ-03-ex-v2-producersurplus"
+      }
     },
     {
       "id": "16-2",
@@ -200,9 +230,15 @@
       "skill": "労働需給曲線の移動",
       "outcome": "E8-02",
       "topic": "econ-10",
-      "status": "gap",
-      "note": "資本・労働補完と供給シフト",
-      "revision": 4
+      "status": "draft",
+      "note": "資本・労働補完と供給シフト。2026-12-13増補（本文・例題・応用問）；独立監査未実施。",
+      "revision": 5,
+      "previousStatus": "gap",
+      "augmentation": {
+        "section": "労働需要・労働供給の移動を判断する",
+        "question": "econ-10-q-v2-laborshift",
+        "example": "econ-10-ex-v2-laborshift"
+      }
     },
     {
       "id": "20-2",
