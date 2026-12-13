@@ -15,6 +15,9 @@ jobs:
         with:
           node-version: '22'
       - run: node --check reader/reader.mjs
+      - run: node --check app.js
+      - run: node tests/smoke.mjs
+      - run: node tests/learning-quality.mjs
       - run: node scripts/setup-pdfjs.mjs
       - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
       - run: npx playwright install --with-deps chromium
