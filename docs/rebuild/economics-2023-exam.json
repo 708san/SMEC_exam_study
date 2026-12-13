@@ -129,8 +129,15 @@
       "id": "12",
       "skill": "固定供給・豊作と売上",
       "topic": "econ-04",
-      "status": "gap",
-      "revision": 8
+      "status": "draft",
+      "revision": 9,
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "econ-04",
+        "section": "供給の増加が売上減につながる条件",
+        "question": "econ-04-q-v2-harvest",
+        "example": "econ-04-ex-v2-harvest"
+      }
     },
     {
       "id": "13",

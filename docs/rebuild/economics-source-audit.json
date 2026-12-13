@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "baseline": "58fc46e3a64f918f43242d36f991a9b0632ec1be",
+  "date": "2026-12-13",
+  "sources": [
+    {
+      "type": "official",
+      "url": "https://www.jf-cmca.jp/attach/test/r08/r08_1ji_annai.pdf",
+      "page": 12,
+      "level": "page-image-reviewed"
+    },
+    {
+      "type": "private-reference",
+      "level": "seven-booklets-text-extracted; contents and selected passages checked",
+      "limitations": "図版・全本文の精読は未了。非公開資料の識別子と内容転載なし。"
+    },
+    {
+      "type": "public-exam-guide",
+      "url": "https://waseda-pub.co.jp/n/n0b65fe98c6fc",
+      "level": "chapter outline checked"
+    },
+    {
+      "type": "public-textbook-guide",
+      "url": "https://bookstore.tac-school.co.jp/e-book/detail/112364",
+      "level": "search summary only; full page inaccessible"
+    }
+  ],
+  "evidence": [
+    {
+      "topic": "econ-02",
+      "section": "個人の需要から市場需要を組み立てる",
+      "question": "econ-02-q-v2-marketdemand",
+      "example": "econ-02-ex-v2-marketdemand",
+      "basis": "公式(6)、既存参考教材との論点比較",
+      "status": "draft",
+      "revision": 7
+    },
+    {
+      "topic": "econ-03",
+      "section": "企業ごとの供給と供給の価格弾力性",
+      "question": "econ-03-q-v2-supplyelastic",
+      "example": "econ-03-ex-v2-supplyelastic",
+      "basis": "公式(5)(6)、既存参考教材との論点比較",
+      "status": "draft",
+      "revision": 7
+    },
+    {
+      "topic": "econ-03",
+      "section": "会計上の利益と経済学上の利益",
+      "question": "econ-03-q-v2-implicitcost",
+      "example": "econ-03-ex-v2-implicitcost",
+      "basis": "公式(6)(7)、一般経済学の機会費用",
+      "status": "draft",
+      "revision": 7
+    },
+    {
+      "topic": "econ-04",
+      "section": "数量に課す税と価格に比例する税",
+      "question": "econ-04-q-v2-advalorem",
+      "example": "econ-04-ex-v2-advalorem",
+      "basis": "公式(5)(8)、既存参考教材との論点比較",
+      "status": "draft",
+      "revision": 9
+    },
+    {
+      "topic": "econ-04",
+      "section": "供給の増加が売上減につながる条件",
+      "question": "econ-04-q-v2-harvest",
+      "example": "econ-04-ex-v2-harvest",
+      "basis": "公式(5)、需要弾力性の応用",
+      "status": "draft",
+      "revision": 9
+    },
+    {
+      "topic": "econ-07",
+      "section": "設備投資を決める資本ストック調整とトービンのq",
+      "question": "econ-07-q-v2-investmentq",
+      "example": "econ-07-ex-v2-investmentq",
+      "basis": "公式(2)(4)、既存参考教材との論点比較",
+      "status": "draft",
+      "revision": 8
+    },
+    {
+      "topic": "econ-08",
+      "section": "なぜ貨幣を保有するのか：三つの目的と債券",
+      "question": "econ-08-q-v2-moneyroles",
+      "example": "econ-08-ex-v2-moneyroles",
+      "basis": "公式(2)、貨幣・債券市場の標準理論",
+      "status": "draft",
+      "revision": 5
+    },
+    {
+      "topic": "econ-10",
+      "section": "賃金上昇と労働時間：所得効果・代替効果",
+      "question": "econ-10-q-v2-backbending",
+      "example": "econ-10-ex-v2-backbending",
+      "basis": "公式(2)(6)(8)、消費者選択の応用",
+      "status": "draft",
+      "revision": 6
+    }
+  ],
+  "remaining": [
+    "全科目の複数資料独立抽出",
+    "7冊の全図表・全節精読と既存58候補の意味監査",
+    "2022/23残gap9欄",
+    "独立評価・未見評価"
+  ]
+}

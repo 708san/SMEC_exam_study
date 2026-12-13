@@ -58,3 +58,9 @@ for(const year of [2022,2023]){
  for(const r of e.rows){const l=lessons[r.topic];assert(l&&r.revision<=l.revision);assert(['candidate','gap','draft'].includes(r.status));if(r.augmentation){const a=r.augmentation;assert(a.topic===r.topic);assert(l.sections.some(s=>s[0]===a.section));assert(l.questions.some(q=>q.id===a.question));assert(l.workedExamples.some(x=>x.id===a.example&&x.section===a.section));assert(l.readingPath.phases.some(p=>p.sections.includes(a.section)));}}
 }
 assert.equal((100/(1-.75)),400);assert.equal((480-400)*.25,20);assert.equal(16+10*2-4*2**2+2**3,28);assert.equal(10-8*2+3*2**2,6);assert.equal(Math.sqrt(2*8),4);assert.equal(Math.sqrt(5*5),5);assert(Math.abs((23-20)/20/((220-200)/200)-1.5)<1e-9);assert.equal((70-10)/3,20);assert.equal((30-20)*(50-30)/2,100);assert(Math.abs(110/1.1-100)<1e-9);assert.equal((80-40)*20/2,400);
+
+// V2 R5: multi-source expansion; structural and arithmetic checks only.
+const sourceAudit=read('docs/rebuild/economics-source-audit.json');
+assert.equal(sourceAudit.status,'draft');assert.equal(sourceAudit.evidence.length,8);
+for(const e of sourceAudit.evidence){const l=lessons[e.topic];assert(e.revision<=l.revision);assert(l.sections.some(s=>s[0]===e.section));assert(l.questions.some(q=>q.id===e.question&&q.options.length===q.explanations.length));assert(l.workedExamples.some(x=>x.id===e.example&&x.section===e.section));assert(l.readingPath.phases.some(p=>p.sections.includes(e.section)));}
+assert.equal(Math.max(12-9,0)+Math.max(8-9,0),3);assert.equal(3*8/8,3);assert.equal(900-550-120-280,-50);assert(Math.abs(100-1.25*(400/9)-400/9)<1e-9);assert.equal(80*40-90*30,500);assert.equal((150-100)*.4+5,25);assert.equal(5/.05,100);assert.equal(1500*5-1000*6,1500);
