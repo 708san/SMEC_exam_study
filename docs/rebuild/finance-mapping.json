@@ -158,7 +158,7 @@
     },
     {
       "id": "F02-05",
-      "status": "gap",
+      "status": "draft",
       "evidence": [
         {
           "topic": "fin-accounting-details",
@@ -168,9 +168,19 @@
             "有価証券の分類",
             "評価の簡略例"
           ]
+        },
+        {
+          "topic": "fin-assets",
+          "revision": 4,
+          "sections": [
+            "無形固定資産とソフトウェア・研究開発費"
+          ],
+          "question": "fin-assets-q-v2-intangibles",
+          "example": "fin-assets-ex-v2-intangibles"
         }
       ],
-      "note": "金融資産の節はあるが無形固定資産の認識・償却の説明が不足候補"
+      "note": "独自解説・例題・応用問題を補強。公的資料または条件付きモデルを参照。独立した意味監査・未見評価は未実施。",
+      "previousStatus": "gap"
     },
     {
       "id": "F02-06",
@@ -209,7 +219,7 @@
     },
     {
       "id": "F02-08",
-      "status": "gap",
+      "status": "draft",
       "evidence": [
         {
           "topic": "fin-statements",
@@ -224,9 +234,19 @@
           "sections": [
             "配当・自己株式と株主価値"
           ]
+        },
+        {
+          "topic": "fin-statements",
+          "revision": 6,
+          "sections": [
+            "資本金・資本剰余金・利益剰余金・自己株式"
+          ],
+          "question": "fin-statements-q-v2-equityclasses",
+          "example": "fin-statements-ex-v2-equityclasses"
         }
       ],
-      "note": "資本と剰余金の分類・自己株式の会計上の区別に説明不足候補"
+      "note": "独自解説・例題・応用問題を補強。公的資料または条件付きモデルを参照。独立した意味監査・未見評価は未実施。",
+      "previousStatus": "gap"
     },
     {
       "id": "F02-09",
@@ -284,7 +304,7 @@
     },
     {
       "id": "F02-12",
-      "status": "gap",
+      "status": "draft",
       "evidence": [
         {
           "topic": "fin-consolidation",
@@ -293,9 +313,19 @@
             "連結が必要な理由",
             "のれんの計算"
           ]
+        },
+        {
+          "topic": "fin-consolidation",
+          "revision": 5,
+          "sections": [
+            "合併・会社分割と企業結合の会計処理"
+          ],
+          "question": "fin-consolidation-q-v2-merger",
+          "example": "fin-consolidation-ex-v2-merger"
         }
       ],
-      "note": "連結・取得時のれんの説明はあるが、合併・会社分割の区別と処理の説明が不足候補"
+      "note": "独自解説・例題・応用問題を補強。公的資料または条件付きモデルを参照。独立した意味監査・未見評価は未実施。",
+      "previousStatus": "gap"
     },
     {
       "id": "F02-13",
@@ -680,7 +710,7 @@
     },
     {
       "id": "F06-07",
-      "status": "gap",
+      "status": "draft",
       "evidence": [
         {
           "topic": "fin-productivity",
@@ -688,9 +718,19 @@
           "sections": [
             "キャッシュフロー関連比率"
           ]
+        },
+        {
+          "topic": "fin-productivity",
+          "revision": 3,
+          "sections": [
+            "債務償還年数と年間返済余力を比較する"
+          ],
+          "question": "fin-productivity-q-v2-debtservice",
+          "example": "fin-productivity-ex-v2-debtservice"
         }
       ],
-      "note": "返済余力の評価条件・関連比率の適用深度を精査する必要"
+      "note": "独自解説・例題・応用問題を補強。公的資料または条件付きモデルを参照。独立した意味監査・未見評価は未実施。",
+      "previousStatus": "gap"
     },
     {
       "id": "F07-01",
@@ -1147,7 +1187,7 @@
     },
     {
       "id": "F10-05",
-      "status": "gap",
+      "status": "draft",
       "evidence": [
         {
           "topic": "fin-valuation",
@@ -1155,13 +1195,23 @@
           "sections": [
             "買収評価：資産・収益・市場の三方向"
           ]
+        },
+        {
+          "topic": "fin-valuation",
+          "revision": 5,
+          "sections": [
+            "収益還元法で持続的な収益を価値に換算する"
+          ],
+          "question": "fin-valuation-q-v2-incomevalue",
+          "example": "fin-valuation-ex-v2-incomevalue"
         }
       ],
-      "note": "収益還元方式の算定例と条件を確認・補強する必要"
+      "note": "独自解説・例題・応用問題を補強。公的資料または条件付きモデルを参照。独立した意味監査・未見評価は未実施。",
+      "previousStatus": "gap"
     },
     {
       "id": "F10-06",
-      "status": "gap",
+      "status": "draft",
       "evidence": [
         {
           "topic": "fin-valuation",
@@ -1169,9 +1219,19 @@
           "sections": [
             "買収評価：資産・収益・市場の三方向"
           ]
+        },
+        {
+          "topic": "fin-valuation",
+          "revision": 5,
+          "sections": [
+            "修正簿価純資産法と時価純資産法"
+          ],
+          "question": "fin-valuation-q-v2-adjustednetassets",
+          "example": "fin-valuation-ex-v2-adjustednetassets"
         }
       ],
-      "note": "修正純資産法の算定例と条件を確認・補強する必要"
+      "note": "独自解説・例題・応用問題を補強。公的資料または条件付きモデルを参照。独立した意味監査・未見評価は未実施。",
+      "previousStatus": "gap"
     },
     {
       "id": "F10-07",

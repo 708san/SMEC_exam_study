@@ -64,3 +64,11 @@ const sourceAudit=read('docs/rebuild/economics-source-audit.json');
 assert.equal(sourceAudit.status,'draft');assert.equal(sourceAudit.evidence.length,8);
 for(const e of sourceAudit.evidence){const l=lessons[e.topic];assert(e.revision<=l.revision);assert(l.sections.some(s=>s[0]===e.section));assert(l.questions.some(q=>q.id===e.question&&q.options.length===q.explanations.length));assert(l.workedExamples.some(x=>x.id===e.example&&x.section===e.section));assert(l.readingPath.phases.some(p=>p.sections.includes(e.section)));}
 assert.equal(Math.max(12-9,0)+Math.max(8-9,0),3);assert.equal(3*8/8,3);assert.equal(900-550-120-280,-50);assert(Math.abs(100-1.25*(400/9)-400/9)<1e-9);assert.equal(80*40-90*30,500);assert.equal((150-100)*.4+5,25);assert.equal(5/.05,100);assert.equal(1500*5-1000*6,1500);
+
+// Finance inventory/map: traceability, not adequacy certification.
+const finInventory=read('docs/rebuild/finance-inventory.json'),finMapping=read('docs/rebuild/finance-mapping.json');
+assert.equal(finInventory.status,'draft');assert.equal(finMapping.status,'draft');
+assert.equal(new Set(finInventory.goals.map(g=>g.id)).size,finInventory.goals.length);
+assert.deepEqual(finMapping.evidence.map(e=>e.id).sort(),finInventory.goals.map(g=>g.id).sort());
+for(const e of finMapping.evidence){assert(['candidate','draft','gap'].includes(e.status));assert(e.evidence.length>0);for(const a of e.evidence){const l=lessons[a.topic];assert(l&&l.revision>=a.revision);assert(a.sections.every(h=>l.sections.some(s=>s[0]===h)&&l.readingPath.phases.some(p=>p.sections.includes(h))));if(a.question)assert(l.questions.some(q=>q.id===a.question&&q.options.length===q.explanations.length));if(a.example)assert(l.workedExamples.some(x=>x.id===a.example&&a.sections.includes(x.section)&&x.steps.length>=4));}}
+assert.equal(90-90/3,60);assert.equal(90/3+15,45);assert.equal(100+40+10+30-15,165);assert.equal(250-(320-100),30);assert.equal(80-20-50-15,-5);assert.equal((180-30)/.12,1250);assert.equal(60/(.08-.02),1000);assert.equal(500+80-25-45,510);assert.equal(800-300-70-20,410);
