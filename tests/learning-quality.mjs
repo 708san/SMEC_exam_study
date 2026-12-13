@@ -64,3 +64,10 @@ const sourceAudit=read('docs/rebuild/economics-source-audit.json');
 assert.equal(sourceAudit.status,'draft');assert.equal(sourceAudit.evidence.length,8);
 for(const e of sourceAudit.evidence){const l=lessons[e.topic];assert(e.revision<=l.revision);assert(l.sections.some(s=>s[0]===e.section));assert(l.questions.some(q=>q.id===e.question&&q.options.length===q.explanations.length));assert(l.workedExamples.some(x=>x.id===e.example&&x.section===e.section));assert(l.readingPath.phases.some(p=>p.sections.includes(e.section)));}
 assert.equal(Math.max(12-9,0)+Math.max(8-9,0),3);assert.equal(3*8/8,3);assert.equal(900-550-120-280,-50);assert(Math.abs(100-1.25*(400/9)-400/9)<1e-9);assert.equal(80*40-90*30,500);assert.equal((150-100)*.4+5,25);assert.equal(5/.05,100);assert.equal(1500*5-1000*6,1500);
+
+// R6: audit regression; structural checks do not imply learning outcomes.
+const auditExamples=Object.values(lessons).flatMap(l=>l.workedExamples??[]);
+assert(auditExamples.every(e=>e.steps.length>=4&&e.steps.every(s=>s.length===2&&s.every(Boolean))));
+for(const l of Object.values(lessons))for(const f of l.sectionFigures??[]){assert(l.sections.some(s=>s[0]===f.section));assert(f.title&&f.caption);assert(f.nodes?f.nodes.length>=2&&f.nodes.every(n=>n.length===3&&n.every(Boolean)):f.headers.length>=2&&f.rows.every(r=>r.length===f.headers.length));}
+assert.equal(100+(180-100)+(300-180),300);assert.equal(180+20+100,300);assert.equal(450+50,500);assert.equal(10*4+20*4,120);assert.equal(3-6*.8,-1.8000000000000007);assert.equal(900-550-120-280,-50);assert.equal(120*60-60**2,3600);
+console.log('R6: structural and arithmetic regressions; persona self-review only');
