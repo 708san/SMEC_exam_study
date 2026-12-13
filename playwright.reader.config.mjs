@@ -1,0 +1,2 @@
+import {defineConfig,devices} from '@playwright/test';
+export default defineConfig({testDir:'./qa',testMatch:'reader.spec.mjs',timeout:120000,workers:1,retries:0,use:{acceptDownloads:true},projects:[{name:'chromium',use:{...devices['Desktop Chrome']}},{name:'mobile-webkit',use:{...devices['iPhone 15']}}],webServer:{command:'python3 -m http.server 8000 --bind 127.0.0.1',url:'http://127.0.0.1:8000/reader/',reuseExistingServer:false}});

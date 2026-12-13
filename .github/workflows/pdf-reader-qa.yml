@@ -1,0 +1,39 @@
+name: PDF reader QA
+on:
+  push:
+    branches: [pdf-reader-v1]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reader:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check code and build dependency
+        run: |
+          node --check reader/reader.mjs
+          node tests/learning-quality.mjs
+          node tests/smoke.mjs
+          node scripts/setup-pdfjs.mjs
+          node qa/make-reader-fixture.mjs
+      - name: Install browser test runner
+        run: |
+          npm install --no-save --ignore-scripts @playwright/test@1.56.1
+          npx playwright install --with-deps chromium webkit
+      - name: Browser QA
+        run: npx playwright test --config=playwright.reader.config.mjs
+      - name: Keep public dependency build (no private PDFs)
+        uses: actions/upload-artifact@v4
+        with:
+          name: reader-vendor
+          path: reader/vendor/
+          if-no-files-found: error
