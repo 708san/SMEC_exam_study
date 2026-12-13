@@ -19,6 +19,19 @@ jobs:
       - run: node tests/smoke.mjs
       - run: node tests/learning-quality.mjs
       - run: node scripts/setup-pdfjs.mjs
+      - run: node scripts/build-site.mjs
       - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
       - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.mjs
+        env:
+          SMEC_SITE_ROOT: build/SMEC_exam_study
       - run: node tests/pdf-reader.mjs
+        env:
+          SMEC_SITE_PARENT: build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smec-public-site-candidate
+          path: build/SMEC_exam_study/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
