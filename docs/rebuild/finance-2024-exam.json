@@ -44,9 +44,16 @@
       "id": "4",
       "skill": "資本準備金・剰余金等の法的処理",
       "topic": "fin-statements",
-      "revision": 6,
+      "revision": 7,
       "status": "gap",
-      "note": "会社法の払込額・準備金・欠損補填等の条件を現行条文と照合する必要"
+      "note": "基本原理の解説・増資計算を増補。e-Govの条文本文が取得できず、欠損補填・分配可能額等の現行条文の全条件照合待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-statements",
+        "section": "株式発行時の資本金・資本準備金と剰余金処分",
+        "example": "fin-statements-ex-v2-capitalreserve",
+        "question": "fin-statements-q-v2-capitalreserve"
+      }
     },
     {
       "id": "5",
@@ -78,9 +85,16 @@
       "id": "7",
       "skill": "税費用と運転資本を現金収支に変換",
       "topic": "fin-cashflow",
-      "revision": 4,
-      "status": "gap",
-      "note": "未払法人税等を使った実際支払税額の調整を精査"
+      "revision": 5,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-cashflow",
+        "section": "未払法人税等から実際の納税額を逆算する",
+        "example": "fin-cashflow-ex-v2-taxpaid",
+        "question": "fin-cashflow-q-v2-taxpaid"
+      }
     },
     {
       "id": "8",
@@ -125,9 +139,16 @@
       "id": "11",
       "skill": "借入・設備取得と比率の連動",
       "topic": "fin-analysis",
-      "revision": 4,
-      "status": "gap",
-      "note": "長期借入の流動区分と複数財務比率の同時変化を精査"
+      "revision": 5,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-analysis",
+        "section": "借入で設備を取得した直後の財務比率を読み解く",
+        "example": "fin-analysis-ex-v2-borrowedasset",
+        "question": "fin-analysis-q-v2-borrowedasset"
+      }
     },
     {
       "id": "12-1",
@@ -154,9 +175,16 @@
       "id": "13",
       "skill": "期間と調達源の区別",
       "topic": "fin-dividend",
-      "revision": 4,
-      "status": "gap",
-      "note": "CP・当座借越等の具体的分類を精査"
+      "revision": 5,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-dividend",
+        "section": "短期・長期、内部・外部の資金調達を分類する",
+        "example": "fin-dividend-ex-v2-fundingforms",
+        "question": "fin-dividend-q-v2-fundingforms"
+      }
     },
     {
       "id": "14",
@@ -175,9 +203,16 @@
       "id": "15",
       "skill": "定額配当と定率配当の比較",
       "topic": "fin-dividend",
-      "revision": 4,
-      "status": "gap",
-      "note": "業績連動と安定配当の数値比較を精査"
+      "revision": 5,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-dividend",
+        "section": "定額配当と定率配当で何が安定するか",
+        "example": "fin-dividend-ex-v2-dividendpolicy",
+        "question": "fin-dividend-q-v2-dividendpolicy"
+      }
     },
     {
       "id": "16",
@@ -191,9 +226,16 @@
       "id": "17",
       "skill": "永久年金の投資評価",
       "topic": "fin-irr",
-      "revision": 3,
-      "status": "gap",
-      "note": "永久年金のIRRとNPVの採否を補強"
+      "revision": 4,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-irr",
+        "section": "永久に一定額の現金収支が続く投資のIRRとNPV",
+        "example": "fin-irr-ex-v2-perpetualirr",
+        "question": "fin-irr-q-v2-perpetualirr"
+      }
     },
     {
       "id": "18",
@@ -207,17 +249,31 @@
       "id": "19",
       "skill": "資本市場線と個人の超過収益率",
       "topic": "fin-portfolio",
-      "revision": 7,
-      "status": "gap",
-      "note": "図上の個人と市場のリスクプレミアムを区別"
+      "revision": 8,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-portfolio",
+        "section": "資本市場線上で個々の投資家のリスクプレミアムを読む",
+        "example": "fin-portfolio-ex-v2-personalpremium",
+        "question": "fin-portfolio-q-v2-personalpremium"
+      }
     },
     {
       "id": "20",
       "skill": "リスク選好と資産選択",
       "topic": "fin-portfolio",
-      "revision": 7,
-      "status": "gap",
-      "note": "リスク中立・回避・愛好の区別を補強"
+      "revision": 8,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-portfolio",
+        "section": "リスク回避・中立・愛好で投資判断がどう異なるか",
+        "example": "fin-portfolio-ex-v2-riskpreferences",
+        "question": "fin-portfolio-q-v2-riskpreferences"
+      }
     },
     {
       "id": "21",

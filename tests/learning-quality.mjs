@@ -78,3 +78,6 @@ const fin24=read('docs/rebuild/finance-2024-exam.json');
 assert.equal(fin24.rows.length,25);assert.equal(new Set(fin24.rows.map(r=>r.id)).size,25);
 for(const r of fin24.rows){const l=lessons[r.topic];assert(l&&r.revision<=l.revision);assert(['gap','candidate','draft'].includes(r.status));if(r.augmentation){const a=r.augmentation;assert.equal(a.topic,r.topic);assert(l.sections.some(s=>s[0]===a.section));assert(l.workedExamples.some(x=>x.id===a.example&&x.section===a.section));assert(l.questions.some(q=>q.id===a.question));assert(l.readingPath.phases.some(p=>p.sections.includes(a.section)));}}
 assert(Math.abs((120-20)*.03-1.2-1.8)<1e-9);assert.equal(40-5-3,32);assert.equal(200+20,220);assert.equal((240-100)*.2,28);assert.equal(12+8+25+14,59);assert.equal(800000/(800-500-100),4000);assert.equal(1.5*8-.5*4-2,8);assert(Math.abs(21.2/(.10-.06)-530)<1e-9);
+
+// Finance R6 arithmetic regression (not independent evaluation).
+assert.equal(100+15+6-3+2-(10+25-8),93);assert.equal(200+400,100+20+100+80+300);assert.equal(300/600,.5);assert.equal(50*10000/1000,500);assert.equal(90/.12-600,150);assert.equal(90/600,.15);assert.equal(.25*(10-2),2);assert.equal(300/2,150);
