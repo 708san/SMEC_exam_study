@@ -1,0 +1,1336 @@
+{
+  "schemaVersion": 1,
+  "sourceInventory": "docs/rebuild/finance-inventory.json",
+  "status": "draft",
+  "baseline": "6e370862b088ea338a92d57802b313158a02e9a2",
+  "method": "77目標を既存29単元の見出しに候補対応付け。一部本文を精読して不足候補を抽出。全件の意味監査ではない。",
+  "evidence": [
+    {
+      "id": "F01-01",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-bookkeeping",
+          "revision": 6,
+          "sections": [
+            "簿記は取引の二面を記録する",
+            "まず勘定の種類を判定する"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F01-02",
+      "status": "draft",
+      "evidence": [
+        {
+          "topic": "fin-bookkeeping",
+          "revision": 6,
+          "sections": [
+            "仕訳から残高へ：小さな店舗の1か月"
+          ]
+        },
+        {
+          "topic": "fin-bookkeeping",
+          "revision": 6,
+          "sections": [
+            "仕訳を総勘定元帳へ転記する"
+          ],
+          "question": "fin-bookkeeping-q-v2-ledger",
+          "example": "fin-bookkeeping-ex-v2-ledger"
+        }
+      ],
+      "note": "不足候補への独自増補。本文・演習の独立監査未実施。"
+    },
+    {
+      "id": "F01-03",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-closing",
+          "revision": 5,
+          "sections": [
+            "決算整理後の試算表"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F01-04",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-closing",
+          "revision": 5,
+          "sections": [
+            "経過勘定の四分類",
+            "減価償却",
+            "売上原価の整理",
+            "複数の決算整理を合算する"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F01-05",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-closing",
+          "revision": 5,
+          "sections": [
+            "精算表で決算整理から財務諸表へ",
+            "精算表を借方・貸方の列で完成させる"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F02-01",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-standards",
+          "revision": 2,
+          "sections": [
+            "収益認識の基本",
+            "配分の例"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F02-02",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-bookkeeping",
+          "revision": 6,
+          "sections": [
+            "売買の例と発生主義"
+          ]
+        },
+        {
+          "topic": "fin-closing",
+          "revision": 5,
+          "sections": [
+            "経過勘定の四分類"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F02-03",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-assets",
+          "revision": 3,
+          "sections": [
+            "棚卸資産の単価を決める",
+            "棚卸資産の評価損"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F02-04",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-assets",
+          "revision": 3,
+          "sections": [
+            "定額法と定率法",
+            "固定資産の売却",
+            "修繕と資本的支出"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F02-05",
+      "status": "draft",
+      "evidence": [
+        {
+          "topic": "fin-accounting-details",
+          "revision": 2,
+          "sections": [
+            "資産と負債の測定",
+            "有価証券の分類",
+            "評価の簡略例"
+          ]
+        },
+        {
+          "topic": "fin-assets",
+          "revision": 4,
+          "sections": [
+            "無形固定資産とソフトウェア・研究開発費"
+          ],
+          "question": "fin-assets-q-v2-intangibles",
+          "example": "fin-assets-ex-v2-intangibles"
+        }
+      ],
+      "note": "独自解説・例題・応用問題を補強。公的資料または条件付きモデルを参照。独立した意味監査・未見評価は未実施。",
+      "previousStatus": "gap"
+    },
+    {
+      "id": "F02-06",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-accounting-details",
+          "revision": 2,
+          "sections": [
+            "引当金"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F02-07",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-accounting-details",
+          "revision": 2,
+          "sections": [
+            "引当金"
+          ]
+        },
+        {
+          "topic": "fin-dividend",
+          "revision": 3,
+          "sections": [
+            "負債による調達"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F02-08",
+      "status": "draft",
+      "evidence": [
+        {
+          "topic": "fin-statements",
+          "revision": 5,
+          "sections": [
+            "利益の使途と純資産"
+          ]
+        },
+        {
+          "topic": "fin-dividend",
+          "revision": 3,
+          "sections": [
+            "配当・自己株式と株主価値"
+          ]
+        },
+        {
+          "topic": "fin-statements",
+          "revision": 6,
+          "sections": [
+            "資本金・資本剰余金・利益剰余金・自己株式"
+          ],
+          "question": "fin-statements-q-v2-equityclasses",
+          "example": "fin-statements-ex-v2-equityclasses"
+        }
+      ],
+      "note": "独自解説・例題・応用問題を補強。公的資料または条件付きモデルを参照。独立した意味監査・未見評価は未実施。",
+      "previousStatus": "gap"
+    },
+    {
+      "id": "F02-09",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-statements",
+          "revision": 5,
+          "sections": [
+            "期間と時点の違い",
+            "利益の階段",
+            "資産と資金源",
+            "三表をつなぐ例"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F02-10",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-statements",
+          "revision": 5,
+          "sections": [
+            "三表をつなぐ例",
+            "一つの取引が三表に与える影響"
+          ]
+        },
+        {
+          "topic": "fin-cashflow",
+          "revision": 4,
+          "sections": [
+            "簡略例"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F02-11",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-cashflow",
+          "revision": 4,
+          "sections": [
+            "間接法の考え方",
+            "簡略例"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F02-12",
+      "status": "draft",
+      "evidence": [
+        {
+          "topic": "fin-consolidation",
+          "revision": 4,
+          "sections": [
+            "連結が必要な理由",
+            "のれんの計算"
+          ]
+        },
+        {
+          "topic": "fin-consolidation",
+          "revision": 5,
+          "sections": [
+            "合併・会社分割と企業結合の会計処理"
+          ],
+          "question": "fin-consolidation-q-v2-merger",
+          "example": "fin-consolidation-ex-v2-merger"
+        }
+      ],
+      "note": "独自解説・例題・応用問題を補強。公的資料または条件付きモデルを参照。独立した意味監査・未見評価は未実施。",
+      "previousStatus": "gap"
+    },
+    {
+      "id": "F02-13",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-consolidation",
+          "revision": 4,
+          "sections": [
+            "投資と資本の相殺",
+            "内部取引と未実現利益",
+            "未実現利益消去と税効果の簡略例"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F02-14",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-disclosure",
+          "revision": 2,
+          "sections": [
+            "開示の目的",
+            "法定開示と任意開示",
+            "財務諸表と注記"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F03-01",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-tax",
+          "revision": 4,
+          "sections": [
+            "利益と課税所得は同じとは限らない",
+            "永久差異と一時差異"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F03-02",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-tax",
+          "revision": 4,
+          "sections": [
+            "利益と課税所得は同じとは限らない",
+            "課税所得の簡略例",
+            "永久差異と一時差異"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F03-03",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-tax",
+          "revision": 4,
+          "sections": [
+            "課税所得の簡略例",
+            "令和8年の法人税率を条件付きで計算する",
+            "防衛特別法人税と通常の法人税を区別する"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F04-01",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-cost",
+          "revision": 4,
+          "sections": [
+            "直接費と間接費"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F04-02",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-cost",
+          "revision": 4,
+          "sections": [
+            "製造間接費の配賦",
+            "部門別原価計算と配賦基準"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F04-03",
+      "status": "draft",
+      "evidence": [
+        {
+          "topic": "fin-cost",
+          "revision": 4,
+          "sections": [
+            "個別原価計算と総合原価計算"
+          ]
+        },
+        {
+          "topic": "fin-cost",
+          "revision": 4,
+          "sections": [
+            "個別原価計算で注文ごとの製造原価を求める"
+          ],
+          "question": "fin-cost-q-v2-jobcost",
+          "example": "fin-cost-ex-v2-jobcost"
+        }
+      ],
+      "note": "不足候補への独自増補。本文・演習の独立監査未実施。"
+    },
+    {
+      "id": "F04-04",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-process-costing",
+          "revision": 4,
+          "sections": [
+            "連続生産の原価を求める",
+            "材料と加工費を分ける",
+            "平均法の例",
+            "期首仕掛品があるとき",
+            "先入先出法の計算",
+            "減損・仕損と検算",
+            "正常仕損が工程終点で発生する場合"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F04-05",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-budget",
+          "revision": 6,
+          "sections": [
+            "標準原価",
+            "材料費差異の分解",
+            "労務費差異",
+            "製造間接費差異の三分法を数値で理解する"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F04-06",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-cost",
+          "revision": 4,
+          "sections": [
+            "次の単元への接続"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F04-07",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-mix",
+          "revision": 5,
+          "sections": [
+            "追加注文の判断",
+            "内製か外注か",
+            "機会原価と埋没原価の実例"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F05-01",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-analysis",
+          "revision": 4,
+          "sections": [
+            "収益性を分解する",
+            "自己資本利益率の分解"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F05-02",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-analysis",
+          "revision": 4,
+          "sections": [
+            "安全性",
+            "固定比率と固定長期適合率"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F05-03",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-productivity",
+          "revision": 2,
+          "sections": [
+            "付加価値",
+            "労働生産性と分解",
+            "労働分配率"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F05-04",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-productivity",
+          "revision": 2,
+          "sections": [
+            "成長性"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F05-05",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-cvp",
+          "revision": 5,
+          "sections": [
+            "限界利益から公式を導く",
+            "計算例",
+            "安全余裕率と営業レバレッジ"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F06-01",
+      "status": "draft",
+      "evidence": [
+        {
+          "topic": "fin-cvp",
+          "revision": 5,
+          "sections": [
+            "限界利益から公式を導く",
+            "計算例",
+            "複数製品の分岐点"
+          ]
+        },
+        {
+          "topic": "fin-cvp",
+          "revision": 5,
+          "sections": [
+            "限界利益と製品別の貢献利益を区別する"
+          ],
+          "question": "fin-cvp-q-v2-segmentmargin",
+          "example": "fin-cvp-ex-v2-segmentmargin"
+        }
+      ],
+      "note": "不足候補への独自増補。本文・演習の独立監査未実施。"
+    },
+    {
+      "id": "F06-02",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-mix",
+          "revision": 5,
+          "sections": [
+            "何を最大化するのか",
+            "制約資源当たりの限界利益",
+            "数値例",
+            "複数制約の場合",
+            "複数制約の線形計画を手で解く",
+            "複数制約と整数解の違い"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F06-03",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-budget",
+          "revision": 6,
+          "sections": [
+            "予算を作る意味",
+            "材料費差異の分解",
+            "労務費差異",
+            "変動予算と固定費",
+            "製造間接費差異の三分法を数値で理解する"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F06-04",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-working-capital",
+          "revision": 4,
+          "sections": [
+            "月次資金繰り表",
+            "月次資金繰り表を連続して作る"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F06-05",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-cashflow",
+          "revision": 4,
+          "sections": [
+            "フリー・キャッシュフロー"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F06-06",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-working-capital",
+          "revision": 4,
+          "sections": [
+            "営業運転資本",
+            "現金化期間",
+            "成長による運転資本増加と資金調達"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F06-07",
+      "status": "draft",
+      "evidence": [
+        {
+          "topic": "fin-productivity",
+          "revision": 2,
+          "sections": [
+            "キャッシュフロー関連比率"
+          ]
+        },
+        {
+          "topic": "fin-productivity",
+          "revision": 3,
+          "sections": [
+            "債務償還年数と年間返済余力を比較する"
+          ],
+          "question": "fin-productivity-q-v2-debtservice",
+          "example": "fin-productivity-ex-v2-debtservice"
+        }
+      ],
+      "note": "独自解説・例題・応用問題を補強。公的資料または条件付きモデルを参照。独立した意味監査・未見評価は未実施。",
+      "previousStatus": "gap"
+    },
+    {
+      "id": "F07-01",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-dividend",
+          "revision": 3,
+          "sections": [
+            "調達の二つの軸",
+            "負債による調達",
+            "株式による調達"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F07-02",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-dividend",
+          "revision": 3,
+          "sections": [
+            "負債による調達",
+            "株式による調達",
+            "企業間信用と資金調達コスト"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F07-03",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-dividend",
+          "revision": 3,
+          "sections": [
+            "企業間信用と資金調達コスト"
+          ]
+        },
+        {
+          "topic": "fin-standards",
+          "revision": 2,
+          "sections": [
+            "リースの旧基準と新基準"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F07-04",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-capital",
+          "revision": 2,
+          "sections": [
+            "負債の価値",
+            "加重平均資本コスト（WACC）",
+            "税効果とリスク"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F07-05",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-capital",
+          "revision": 2,
+          "sections": [
+            "株式の価値",
+            "加重平均資本コスト（WACC）"
+          ]
+        },
+        {
+          "topic": "fin-capm",
+          "revision": 3,
+          "sections": [
+            "CAPMの式"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F07-06",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-capital",
+          "revision": 2,
+          "sections": [
+            "加重平均資本コスト（WACC）",
+            "税効果とリスク",
+            "割引率とキャッシュフローの対応"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F07-07",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-dividend",
+          "revision": 3,
+          "sections": [
+            "配当と内部留保",
+            "株主還元の指標",
+            "配当政策の考え方"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F07-08",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-dividend",
+          "revision": 3,
+          "sections": [
+            "配当・自己株式と株主価値"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F07-09",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-capital-structure",
+          "revision": 2,
+          "sections": [
+            "財務レバレッジとは",
+            "利益率の比較",
+            "財務レバレッジ度"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F07-10",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-capital-structure",
+          "revision": 2,
+          "sections": [
+            "MM理論（モジリアーニ＝ミラー）",
+            "法人税を考慮した場合",
+            "資本構成の実務的な理解"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F08-01",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-investment",
+          "revision": 6,
+          "sections": [
+            "時間価値",
+            "年金現価係数と異なる耐用年数"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F08-02",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-irr",
+          "revision": 3,
+          "sections": [
+            "回収期間法"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F08-03",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-irr",
+          "revision": 3,
+          "sections": [
+            "収益性指数（PI）と会計利益率"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F08-04",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-irr",
+          "revision": 3,
+          "sections": [
+            "内部収益率（IRR）",
+            "補間による概算"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F08-05",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-investment",
+          "revision": 6,
+          "sections": [
+            "正味現在価値（NPV: Net Present Value）",
+            "計算例"
+          ]
+        },
+        {
+          "topic": "fin-irr",
+          "revision": 3,
+          "sections": [
+            "排他的案件の比較"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F08-06",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-irr",
+          "revision": 3,
+          "sections": [
+            "収益性指数（PI）と会計利益率"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F08-07",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-risk-management",
+          "revision": 2,
+          "sections": [
+            "期待値だけでは足りない",
+            "シナリオ分析",
+            "感度分析",
+            "リスクを割引率に反映する方法"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F09-01",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-portfolio",
+          "revision": 7,
+          "sections": [
+            "収益率は確定していない",
+            "期待値と分散"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F09-02",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-portfolio",
+          "revision": 7,
+          "sections": [
+            "ポートフォリオの期待収益率",
+            "リスクは単純平均ではない",
+            "相関と最小分散の資産配分"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F09-03",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-portfolio",
+          "revision": 7,
+          "sections": [
+            "リスクは単純平均ではない",
+            "最小分散ポートフォリオを計算する",
+            "効率的集合から無リスク資産との最適組合せを求める"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F09-04",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-portfolio",
+          "revision": 7,
+          "sections": [
+            "無リスク資産とトービンの分離定理",
+            "効率的集合から無リスク資産との最適組合せを求める"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F09-05",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-capm",
+          "revision": 3,
+          "sections": [
+            "効率的市場仮説"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F09-06",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-capm",
+          "revision": 3,
+          "sections": [
+            "ベータの意味",
+            "CAPMの式",
+            "証券市場線"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F09-07",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-capm",
+          "revision": 3,
+          "sections": [
+            "市場モデルとCAPMの違い"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F10-01",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-valuation",
+          "revision": 4,
+          "sections": [
+            "PER・PBR・配当割引を使い分ける"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F10-02",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-valuation",
+          "revision": 4,
+          "sections": [
+            "PER・PBR・配当割引を使い分ける"
+          ]
+        },
+        {
+          "topic": "fin-residual",
+          "revision": 3,
+          "sections": [
+            "株価キャッシュフロー倍率"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F10-03",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-residual",
+          "revision": 3,
+          "sections": [
+            "会計利益と資本の機会費用",
+            "残余利益モデル",
+            "残余利益モデルを期間別に計算する"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F10-04",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-valuation",
+          "revision": 4,
+          "sections": [
+            "割引キャッシュフロー法（DCF）",
+            "継続価値",
+            "事業価値と株主価値"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F10-05",
+      "status": "draft",
+      "evidence": [
+        {
+          "topic": "fin-valuation",
+          "revision": 4,
+          "sections": [
+            "買収評価：資産・収益・市場の三方向"
+          ]
+        },
+        {
+          "topic": "fin-valuation",
+          "revision": 5,
+          "sections": [
+            "収益還元法で持続的な収益を価値に換算する"
+          ],
+          "question": "fin-valuation-q-v2-incomevalue",
+          "example": "fin-valuation-ex-v2-incomevalue"
+        }
+      ],
+      "note": "独自解説・例題・応用問題を補強。公的資料または条件付きモデルを参照。独立した意味監査・未見評価は未実施。",
+      "previousStatus": "gap"
+    },
+    {
+      "id": "F10-06",
+      "status": "draft",
+      "evidence": [
+        {
+          "topic": "fin-valuation",
+          "revision": 4,
+          "sections": [
+            "買収評価：資産・収益・市場の三方向"
+          ]
+        },
+        {
+          "topic": "fin-valuation",
+          "revision": 5,
+          "sections": [
+            "修正簿価純資産法と時価純資産法"
+          ],
+          "question": "fin-valuation-q-v2-adjustednetassets",
+          "example": "fin-valuation-ex-v2-adjustednetassets"
+        }
+      ],
+      "note": "独自解説・例題・応用問題を補強。公的資料または条件付きモデルを参照。独立した意味監査・未見評価は未実施。",
+      "previousStatus": "gap"
+    },
+    {
+      "id": "F10-07",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-valuation",
+          "revision": 4,
+          "sections": [
+            "市場比較法",
+            "買収評価：資産・収益・市場の三方向",
+            "企業価値倍率と株主価値倍率をつなぐ"
+          ]
+        },
+        {
+          "topic": "fin-residual",
+          "revision": 3,
+          "sections": [
+            "マルチプル法"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F11-01",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-risk-management",
+          "revision": 2,
+          "sections": [
+            "リスクの種類"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F11-02",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-derivatives",
+          "revision": 4,
+          "sections": [
+            "コール・プット",
+            "オプションの例",
+            "オプションの損益を図の折れ線として理解する",
+            "オプション価格の本質的価値と時間価値"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F11-03",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-derivatives",
+          "revision": 4,
+          "sections": [
+            "先渡・先物",
+            "為替ヘッジの損益と残余リスク"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F11-04",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-derivatives",
+          "revision": 4,
+          "sections": [
+            "スワップ",
+            "金利スワップと通貨スワップ"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    },
+    {
+      "id": "F11-05",
+      "status": "candidate",
+      "evidence": [
+        {
+          "topic": "fin-derivatives",
+          "revision": 4,
+          "sections": [
+            "スワップ",
+            "金利スワップと通貨スワップ"
+          ]
+        }
+      ],
+      "note": "節見出しとの候補照合のみ。深度・全演習・現行性の意味監査は未実施。"
+    }
+  ]
+}

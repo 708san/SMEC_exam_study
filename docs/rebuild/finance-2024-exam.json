@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "year": 2024,
+  "subject": "fin",
+  "source": "https://www.jf-cmca.jp/attach/test/shikenmondai/1ji2024/B1JI2024.pdf",
+  "checked": "2026-12-13",
+  "method": "全24問25解答欄の本文から必要技能を独自要約。第7・10・19・20問の表・図画像確認。candidateは既存節候補、draftは新規増補、gapは未解決候補。全選択肢の独立検算・意味監査は未実施。問題・選択肢の転載なし。",
+  "rows": [
+    {
+      "id": "1",
+      "skill": "期末認識と引当金",
+      "topic": "fin-accounting-details",
+      "revision": 3,
+      "status": "draft",
+      "augmentation": {
+        "topic": "fin-accounting-details",
+        "section": "検収時点と貸倒引当金の計算をつなげる",
+        "example": "fin-accounting-details-ex-v2-acceptanceallowance",
+        "question": "fin-accounting-details-q-v2-acceptanceallowance"
+      }
+    },
+    {
+      "id": "2",
+      "skill": "債権債務と経過勘定",
+      "topic": "fin-bookkeeping",
+      "revision": 7,
+      "status": "draft",
+      "augmentation": {
+        "topic": "fin-bookkeeping",
+        "section": "営業取引・その他取引・経過勘定の区別",
+        "example": "fin-bookkeeping-ex-v2-receivabletypes",
+        "question": "fin-bookkeeping-q-v2-receivabletypes"
+      }
+    },
+    {
+      "id": "3",
+      "skill": "金融資産の評価と表示",
+      "topic": "fin-accounting-details",
+      "revision": 3,
+      "status": "candidate",
+      "note": "既存単元の候補。必要深度は未認定。"
+    },
+    {
+      "id": "4",
+      "skill": "資本準備金・剰余金等の法的処理",
+      "topic": "fin-statements",
+      "revision": 7,
+      "status": "gap",
+      "note": "基本原理の解説・増資計算を増補。e-Govの条文本文が取得できず、欠損補填・分配可能額等の現行条文の全条件照合待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-statements",
+        "section": "株式発行時の資本金・資本準備金と剰余金処分",
+        "example": "fin-statements-ex-v2-capitalreserve",
+        "question": "fin-statements-q-v2-capitalreserve"
+      }
+    },
+    {
+      "id": "5",
+      "skill": "給与関連の費用区分",
+      "topic": "fin-bookkeeping",
+      "revision": 7,
+      "status": "draft",
+      "augmentation": {
+        "topic": "fin-bookkeeping",
+        "section": "給与・預り金・法定福利費を分けて記録する",
+        "example": "fin-bookkeeping-ex-v2-payroll",
+        "question": "fin-bookkeeping-q-v2-payroll"
+      }
+    },
+    {
+      "id": "6",
+      "skill": "貸借対照表上の表示区分",
+      "topic": "fin-accounting-details",
+      "revision": 3,
+      "status": "draft",
+      "augmentation": {
+        "topic": "fin-accounting-details",
+        "section": "資産除去債務・繰延税金・販売用資産の表示",
+        "example": "fin-accounting-details-ex-v2-balancepresentation",
+        "question": "fin-accounting-details-q-v2-balancepresentation"
+      }
+    },
+    {
+      "id": "7",
+      "skill": "税費用と運転資本を現金収支に変換",
+      "topic": "fin-cashflow",
+      "revision": 5,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-cashflow",
+        "section": "未払法人税等から実際の納税額を逆算する",
+        "example": "fin-cashflow-ex-v2-taxpaid",
+        "question": "fin-cashflow-q-v2-taxpaid"
+      }
+    },
+    {
+      "id": "8",
+      "skill": "中小企業向け会計指針の役割",
+      "topic": "fin-standards",
+      "revision": 3,
+      "status": "draft",
+      "augmentation": {
+        "topic": "fin-standards",
+        "section": "中小企業の会計指針と基本要領",
+        "example": "fin-standards-ex-v2-smeaccounting",
+        "question": "fin-standards-q-v2-smeaccounting"
+      }
+    },
+    {
+      "id": "9",
+      "skill": "法人税と青色申告",
+      "topic": "fin-tax",
+      "revision": 5,
+      "status": "draft",
+      "augmentation": {
+        "topic": "fin-tax",
+        "section": "法人の青色申告と欠損金の繰越控除",
+        "example": "fin-tax-ex-v2-bluereturn",
+        "question": "fin-tax-q-v2-bluereturn"
+      }
+    },
+    {
+      "id": "10",
+      "skill": "指図書別原価の期末分類",
+      "topic": "fin-cost",
+      "revision": 5,
+      "status": "draft",
+      "augmentation": {
+        "topic": "fin-cost",
+        "section": "注文別の原価を月末の仕掛品・製品・売上原価に振り分ける",
+        "example": "fin-cost-ex-v2-jobcutoff",
+        "question": "fin-cost-q-v2-jobcutoff"
+      }
+    },
+    {
+      "id": "11",
+      "skill": "借入・設備取得と比率の連動",
+      "topic": "fin-analysis",
+      "revision": 5,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-analysis",
+        "section": "借入で設備を取得した直後の財務比率を読み解く",
+        "example": "fin-analysis-ex-v2-borrowedasset",
+        "question": "fin-analysis-q-v2-borrowedasset"
+      }
+    },
+    {
+      "id": "12-1",
+      "skill": "製造費・販売費を含めた分岐点",
+      "topic": "fin-cvp",
+      "revision": 6,
+      "status": "candidate",
+      "note": "既存単元の候補。必要深度は未認定。"
+    },
+    {
+      "id": "12-2",
+      "skill": "単位利益目標を満たす数量",
+      "topic": "fin-cvp",
+      "revision": 6,
+      "status": "draft",
+      "augmentation": {
+        "topic": "fin-cvp",
+        "section": "1個当たり目標利益から必要販売量を逆算する",
+        "example": "fin-cvp-ex-v2-unitprofit",
+        "question": "fin-cvp-q-v2-unitprofit"
+      }
+    },
+    {
+      "id": "13",
+      "skill": "期間と調達源の区別",
+      "topic": "fin-dividend",
+      "revision": 5,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-dividend",
+        "section": "短期・長期、内部・外部の資金調達を分類する",
+        "example": "fin-dividend-ex-v2-fundingforms",
+        "question": "fin-dividend-q-v2-fundingforms"
+      }
+    },
+    {
+      "id": "14",
+      "skill": "資本構成から要求収益率を逆算",
+      "topic": "fin-capital",
+      "revision": 3,
+      "status": "draft",
+      "augmentation": {
+        "topic": "fin-capital",
+        "section": "負債自己資本比率から株主資本コストを逆算する",
+        "example": "fin-capital-ex-v2-reversewacc",
+        "question": "fin-capital-q-v2-reversewacc"
+      }
+    },
+    {
+      "id": "15",
+      "skill": "定額配当と定率配当の比較",
+      "topic": "fin-dividend",
+      "revision": 5,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-dividend",
+        "section": "定額配当と定率配当で何が安定するか",
+        "example": "fin-dividend-ex-v2-dividendpolicy",
+        "question": "fin-dividend-q-v2-dividendpolicy"
+      }
+    },
+    {
+      "id": "16",
+      "skill": "株式分割の持分と価値",
+      "topic": "fin-dividend",
+      "revision": 4,
+      "status": "candidate",
+      "note": "既存単元の候補。必要深度は未認定。"
+    },
+    {
+      "id": "17",
+      "skill": "永久年金の投資評価",
+      "topic": "fin-irr",
+      "revision": 4,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-irr",
+        "section": "永久に一定額の現金収支が続く投資のIRRとNPV",
+        "example": "fin-irr-ex-v2-perpetualirr",
+        "question": "fin-irr-q-v2-perpetualirr"
+      }
+    },
+    {
+      "id": "18",
+      "skill": "投資の増分現金収支",
+      "topic": "fin-investment",
+      "revision": 6,
+      "status": "candidate",
+      "note": "既存単元の候補。必要深度は未認定。"
+    },
+    {
+      "id": "19",
+      "skill": "資本市場線と個人の超過収益率",
+      "topic": "fin-portfolio",
+      "revision": 8,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-portfolio",
+        "section": "資本市場線上で個々の投資家のリスクプレミアムを読む",
+        "example": "fin-portfolio-ex-v2-personalpremium",
+        "question": "fin-portfolio-q-v2-personalpremium"
+      }
+    },
+    {
+      "id": "20",
+      "skill": "リスク選好と資産選択",
+      "topic": "fin-portfolio",
+      "revision": 8,
+      "status": "draft",
+      "note": "独自教材追加。独立意味監査待ち。",
+      "previousStatus": "gap",
+      "augmentation": {
+        "topic": "fin-portfolio",
+        "section": "リスク回避・中立・愛好で投資判断がどう異なるか",
+        "example": "fin-portfolio-ex-v2-riskpreferences",
+        "question": "fin-portfolio-q-v2-riskpreferences"
+      }
+    },
+    {
+      "id": "21",
+      "skill": "留保利益と配当評価",
+      "topic": "fin-dividend",
+      "revision": 4,
+      "status": "draft",
+      "augmentation": {
+        "topic": "fin-dividend",
+        "section": "内部留保による成長と配当支払後の株主価値",
+        "example": "fin-dividend-ex-v2-sustainablegrowth",
+        "question": "fin-dividend-q-v2-sustainablegrowth"
+      }
+    },
+    {
+      "id": "22",
+      "skill": "将来の継続価値を現在へ割引",
+      "topic": "fin-valuation",
+      "revision": 5,
+      "status": "candidate",
+      "note": "既存単元の候補。必要深度は未認定。"
+    },
+    {
+      "id": "23",
+      "skill": "評価方法・企業価値倍率",
+      "topic": "fin-valuation",
+      "revision": 5,
+      "status": "candidate",
+      "note": "既存単元の候補。必要深度は未認定。"
+    },
+    {
+      "id": "24",
+      "skill": "輸入の通貨オプション損益",
+      "topic": "fin-derivatives",
+      "revision": 4,
+      "status": "candidate",
+      "note": "既存単元の候補。必要深度は未認定。"
+    }
+  ]
+}

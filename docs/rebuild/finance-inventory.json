@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "subject": "fin",
+  "status": "draft",
+  "source": "https://www.jf-cmca.jp/attach/test/r08/r08_1ji_annai.pdf",
+  "checked": "2026-12-13",
+  "method": "公式案内の印刷p12–13を画像・本文で確認し、既存教材の見出しを用いず到達目標に分解した初稿。すべてplannedで本文・演習との照合、専門教材・過去問での深度確認は未実施。",
+  "goals": [
+    {
+      "id": "F01-01",
+      "group": "1",
+      "page": 12,
+      "goal": "取引を資産・負債・純資産・収益・費用に分類して貸借を判断する",
+      "status": "planned"
+    },
+    {
+      "id": "F01-02",
+      "group": "1",
+      "page": 12,
+      "goal": "仕訳を総勘定元帳に転記する",
+      "status": "planned"
+    },
+    {
+      "id": "F01-03",
+      "group": "1",
+      "page": 12,
+      "goal": "合計・残高試算表で記録を照合する",
+      "status": "planned"
+    },
+    {
+      "id": "F01-04",
+      "group": "1",
+      "page": 12,
+      "goal": "期末の棚卸・減価償却・経過勘定等を決算整理する",
+      "status": "planned"
+    },
+    {
+      "id": "F01-05",
+      "group": "1",
+      "page": 12,
+      "goal": "精算表から整理後試算表と財務諸表を作成する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-01",
+      "group": "2",
+      "page": 12,
+      "goal": "収益の認識時点と計上額を判断する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-02",
+      "group": "2",
+      "page": 12,
+      "goal": "費用の発生と期間配分を説明する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-03",
+      "group": "2",
+      "page": 12,
+      "goal": "棚卸資産を評価し売上原価を求める",
+      "status": "planned"
+    },
+    {
+      "id": "F02-04",
+      "group": "2",
+      "page": 12,
+      "goal": "有形固定資産の取得・償却・除却を処理する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-05",
+      "group": "2",
+      "page": 12,
+      "goal": "無形・金融資産の評価を説明する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-06",
+      "group": "2",
+      "page": 12,
+      "goal": "債権評価と貸倒れを処理する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-07",
+      "group": "2",
+      "page": 12,
+      "goal": "引当金や借入金等の負債を区別する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-08",
+      "group": "2",
+      "page": 12,
+      "goal": "資本金・剰余金・自己株式を区別する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-09",
+      "group": "2",
+      "page": 12,
+      "goal": "貸借対照表と損益計算書の関係を説明する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-10",
+      "group": "2",
+      "page": 12,
+      "goal": "営業・投資・財務キャッシュフローを分類する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-11",
+      "group": "2",
+      "page": 12,
+      "goal": "間接法で利益を営業キャッシュフローに調整する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-12",
+      "group": "2",
+      "page": 12,
+      "goal": "合併・会社分割の会計上の考え方を区別する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-13",
+      "group": "2",
+      "page": 12,
+      "goal": "連結で内部取引と投資・資本を消去する",
+      "status": "planned"
+    },
+    {
+      "id": "F02-14",
+      "group": "2",
+      "page": 12,
+      "goal": "開示資料の目的・利用者・限界を説明する",
+      "status": "planned"
+    },
+    {
+      "id": "F03-01",
+      "group": "3",
+      "page": 12,
+      "goal": "企業会計上の利益と税務上の所得の違いを説明する",
+      "status": "planned"
+    },
+    {
+      "id": "F03-02",
+      "group": "3",
+      "page": 12,
+      "goal": "益金・損金への算入不算入を判断する",
+      "status": "planned"
+    },
+    {
+      "id": "F03-03",
+      "group": "3",
+      "page": 12,
+      "goal": "税務調整から課税所得・設問条件に基づく税額を計算する",
+      "status": "planned"
+    },
+    {
+      "id": "F04-01",
+      "group": "4",
+      "page": 12,
+      "goal": "直接費・間接費、固定費・変動費を区別する",
+      "status": "planned"
+    },
+    {
+      "id": "F04-02",
+      "group": "4",
+      "page": 12,
+      "goal": "費目別・部門別・製品別に原価を配賦する",
+      "status": "planned"
+    },
+    {
+      "id": "F04-03",
+      "group": "4",
+      "page": 12,
+      "goal": "個別原価計算で製造原価を集計する",
+      "status": "planned"
+    },
+    {
+      "id": "F04-04",
+      "group": "4",
+      "page": 12,
+      "goal": "総合原価計算で完成品と仕掛品に原価を配分する",
+      "status": "planned"
+    },
+    {
+      "id": "F04-05",
+      "group": "4",
+      "page": 12,
+      "goal": "標準原価と実際原価の差異を分析する",
+      "status": "planned"
+    },
+    {
+      "id": "F04-06",
+      "group": "4",
+      "page": 12,
+      "goal": "全部原価と直接原価の利益差を説明する",
+      "status": "planned"
+    },
+    {
+      "id": "F04-07",
+      "group": "4",
+      "page": 12,
+      "goal": "関連原価に基づく意思決定を行う",
+      "status": "planned"
+    },
+    {
+      "id": "F05-01",
+      "group": "5",
+      "page": 12,
+      "goal": "売上高利益率・ROA・ROEを計算して要因分解する",
+      "status": "planned"
+    },
+    {
+      "id": "F05-02",
+      "group": "5",
+      "page": 12,
+      "goal": "流動性・財務健全性を分析する",
+      "status": "planned"
+    },
+    {
+      "id": "F05-03",
+      "group": "5",
+      "page": 12,
+      "goal": "付加価値・労働生産性を計算する",
+      "status": "planned"
+    },
+    {
+      "id": "F05-04",
+      "group": "5",
+      "page": 12,
+      "goal": "売上・利益等の成長率を比較する",
+      "status": "planned"
+    },
+    {
+      "id": "F05-05",
+      "group": "5",
+      "page": 12,
+      "goal": "損益分岐点・安全余裕率・営業レバレッジを計算する",
+      "status": "planned"
+    },
+    {
+      "id": "F06-01",
+      "group": "6",
+      "page": 12,
+      "goal": "限界利益と固定費を用いて利益計画を立てる",
+      "status": "planned"
+    },
+    {
+      "id": "F06-02",
+      "group": "6",
+      "page": 12,
+      "goal": "制約資源を考慮して製品構成を選択する",
+      "status": "planned"
+    },
+    {
+      "id": "F06-03",
+      "group": "6",
+      "page": 12,
+      "goal": "予算と実績の差異を要因分解する",
+      "status": "planned"
+    },
+    {
+      "id": "F06-04",
+      "group": "6",
+      "page": 12,
+      "goal": "資金繰り表で現金不足の時期を判断する",
+      "status": "planned"
+    },
+    {
+      "id": "F06-05",
+      "group": "6",
+      "page": 12,
+      "goal": "フリーキャッシュフローを算定する",
+      "status": "planned"
+    },
+    {
+      "id": "F06-06",
+      "group": "6",
+      "page": 12,
+      "goal": "運転資金と資金回収期間を求める",
+      "status": "planned"
+    },
+    {
+      "id": "F06-07",
+      "group": "6",
+      "page": 12,
+      "goal": "キャッシュフロー関連比率から返済余力を判断する",
+      "status": "planned"
+    },
+    {
+      "id": "F07-01",
+      "group": "7",
+      "page": 13,
+      "goal": "内部・外部金融、直接・間接金融を区別する",
+      "status": "planned"
+    },
+    {
+      "id": "F07-02",
+      "group": "7",
+      "page": 13,
+      "goal": "自己資本と負債の資金調達条件を比較する",
+      "status": "planned"
+    },
+    {
+      "id": "F07-03",
+      "group": "7",
+      "page": 13,
+      "goal": "企業間信用とリースの資金負担を比較する",
+      "status": "planned"
+    },
+    {
+      "id": "F07-04",
+      "group": "7",
+      "page": 13,
+      "goal": "税効果を考慮した負債コストを求める",
+      "status": "planned"
+    },
+    {
+      "id": "F07-05",
+      "group": "7",
+      "page": 13,
+      "goal": "株主の要求収益率を推定する",
+      "status": "planned"
+    },
+    {
+      "id": "F07-06",
+      "group": "7",
+      "page": 13,
+      "goal": "加重平均資本コストを計算する",
+      "status": "planned"
+    },
+    {
+      "id": "F07-07",
+      "group": "7",
+      "page": 13,
+      "goal": "配当の種類・配当性向・効果を説明する",
+      "status": "planned"
+    },
+    {
+      "id": "F07-08",
+      "group": "7",
+      "page": 13,
+      "goal": "自社株買いと配当の差を説明する",
+      "status": "planned"
+    },
+    {
+      "id": "F07-09",
+      "group": "7",
+      "page": 13,
+      "goal": "財務レバレッジの利益・リスクへの影響を判断する",
+      "status": "planned"
+    },
+    {
+      "id": "F07-10",
+      "group": "7",
+      "page": 13,
+      "goal": "MM理論の前提と税あり・なしの結果を区別する",
+      "status": "planned"
+    },
+    {
+      "id": "F08-01",
+      "group": "8",
+      "page": 13,
+      "goal": "現在価値・将来価値・年金現価を求める",
+      "status": "planned"
+    },
+    {
+      "id": "F08-02",
+      "group": "8",
+      "page": 13,
+      "goal": "回収期間を計算する",
+      "status": "planned"
+    },
+    {
+      "id": "F08-03",
+      "group": "8",
+      "page": 13,
+      "goal": "会計的投資利益率を求める",
+      "status": "planned"
+    },
+    {
+      "id": "F08-04",
+      "group": "8",
+      "page": 13,
+      "goal": "内部収益率を算定して投資基準と比較する",
+      "status": "planned"
+    },
+    {
+      "id": "F08-05",
+      "group": "8",
+      "page": 13,
+      "goal": "正味現在価値を計算し排他的投資を比較する",
+      "status": "planned"
+    },
+    {
+      "id": "F08-06",
+      "group": "8",
+      "page": 13,
+      "goal": "収益性指数を計算し適用条件を判断する",
+      "status": "planned"
+    },
+    {
+      "id": "F08-07",
+      "group": "8",
+      "page": 13,
+      "goal": "期待値・感度・シナリオで不確実性を評価する",
+      "status": "planned"
+    },
+    {
+      "id": "F09-01",
+      "group": "9",
+      "page": 13,
+      "goal": "証券の期待収益率と分散・標準偏差を求める",
+      "status": "planned"
+    },
+    {
+      "id": "F09-02",
+      "group": "9",
+      "page": 13,
+      "goal": "共分散・相関を用いてポートフォリオのリスクを求める",
+      "status": "planned"
+    },
+    {
+      "id": "F09-03",
+      "group": "9",
+      "page": 13,
+      "goal": "効率的フロンティアを説明する",
+      "status": "planned"
+    },
+    {
+      "id": "F09-04",
+      "group": "9",
+      "page": 13,
+      "goal": "投資家のリスク選好と最適配分を説明する",
+      "status": "planned"
+    },
+    {
+      "id": "F09-05",
+      "group": "9",
+      "page": 13,
+      "goal": "効率的市場仮説の3形態を区別する",
+      "status": "planned"
+    },
+    {
+      "id": "F09-06",
+      "group": "9",
+      "page": 13,
+      "goal": "CAPMで期待収益率を求める",
+      "status": "planned"
+    },
+    {
+      "id": "F09-07",
+      "group": "9",
+      "page": 13,
+      "goal": "市場モデルで市場要因と固有要因を区別する",
+      "status": "planned"
+    },
+    {
+      "id": "F10-01",
+      "group": "10",
+      "page": 13,
+      "goal": "配当割引モデルで株主価値を算定する",
+      "status": "planned"
+    },
+    {
+      "id": "F10-02",
+      "group": "10",
+      "page": 13,
+      "goal": "PER・PBR・PCFRで相対評価する",
+      "status": "planned"
+    },
+    {
+      "id": "F10-03",
+      "group": "10",
+      "page": 13,
+      "goal": "残余利益モデルで株主価値を算定する",
+      "status": "planned"
+    },
+    {
+      "id": "F10-04",
+      "group": "10",
+      "page": 13,
+      "goal": "DCFで事業価値・企業価値・株主価値を区別し算定する",
+      "status": "planned"
+    },
+    {
+      "id": "F10-05",
+      "group": "10",
+      "page": 13,
+      "goal": "収益還元法による価値評価を行う",
+      "status": "planned"
+    },
+    {
+      "id": "F10-06",
+      "group": "10",
+      "page": 13,
+      "goal": "純資産法による価値評価を行う",
+      "status": "planned"
+    },
+    {
+      "id": "F10-07",
+      "group": "10",
+      "page": 13,
+      "goal": "類似企業・市場倍率で企業価値を推定する",
+      "status": "planned"
+    },
+    {
+      "id": "F11-01",
+      "group": "11",
+      "page": 13,
+      "goal": "市場・信用・流動性等のリスクを区別する",
+      "status": "planned"
+    },
+    {
+      "id": "F11-02",
+      "group": "11",
+      "page": 13,
+      "goal": "コールとプットの損益を計算する",
+      "status": "planned"
+    },
+    {
+      "id": "F11-03",
+      "group": "11",
+      "page": 13,
+      "goal": "先渡し・先物・先物為替予約でリスクをヘッジする",
+      "status": "planned"
+    },
+    {
+      "id": "F11-04",
+      "group": "11",
+      "page": 13,
+      "goal": "金利スワップの支払受取を計算する",
+      "status": "planned"
+    },
+    {
+      "id": "F11-05",
+      "group": "11",
+      "page": 13,
+      "goal": "通貨スワップの交換対象と目的を説明する",
+      "status": "planned"
+    }
+  ],
+  "openScope": {
+    "groups": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "status": "open",
+    "note": "各細目のその他および第12群を未閉鎖。過去問・複数教科書から追加。"
+  }
+}
