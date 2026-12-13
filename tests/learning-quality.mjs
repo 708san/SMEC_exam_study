@@ -89,3 +89,23 @@ assert.equal(480/240,2);assert.equal(480/3,160);assert.equal(360/5,72);
 assert.equal(100+345-300-20-5,120);
 assert.equal(80+280-240-15-5,100);
 console.log('PASS: operations supplemental anchors and calculations (not semantic certification)');
+
+// Operations PDF supplement round 2: check exact anchors and representative arithmetic.
+for(const [topic,tag,heading] of [
+ ['ops-04','bins','ダブルビン方式と補充点方式'],
+ ['ops-ie','analysis','工程分析と運搬分析で改善箇所を特定する'],
+ ['ops-merch','display','陳列・棚割り・カテゴリーマネジメント'],
+ ['ops-07','saturation','商圏の需要と既存売場から飽和度を考える']
+]){
+ const l=lessons[topic],q=l.questions.find(x=>x.id===topic+'-q-pdf-r2-'+tag),ex=l.workedExamples.find(x=>x.id===topic+'-ex-pdf-r2-'+tag);
+ assert(l.sections.some(s=>s[0]===heading));
+ assert(l.readingPath.phases.some(p=>p.sections.includes(heading)));
+ assert(q&&q.options.length===4&&q.explanations.length===4);
+ assert(ex&&ex.section===heading&&ex.steps.length>=4);
+}
+assert.equal(12*3+6,42);assert.equal(8*5+12,52);
+assert.equal((30*8+10*12)-(30*4+10*12),120);
+assert.equal(6*10+4*15,120);assert.equal(5*4,20);
+assert.equal(4000*30000/1200,100000);assert.equal(2500*40000/500,200000);
+assert.equal(3000*40000/1000,120000);
+console.log('PASS: operations replenishment, work analysis, merchandising and trade-area arithmetic');
