@@ -397,4 +397,4 @@
 R6追補：旧問題解説の意図的変更に対し、完全一致検査を明示的な9件の旧新解説台帳で限定照合する方式へ変更。その他の既存問題保護は維持。新CI未確認。
 
 ## 2026-12-17 PDF-01 実装候補（LR-02/04/06/10/11）
-基準 main 1b81c12242fcec01703ee60d87bebe223225592e。基準のStudy app checks / Browser quality checks は成功。既存教材JSON・問題ID・履歴・保存キーを変更せず、PDF専用画面と資産を追加。ローカルの node tests/smoke.mjs と node tests/learning-quality.mjs は成功（構造・計算のみ）。合成2ページPDFによるブラウザ検査を追加したが、ローカルChromium実行ファイル欠落のためCI実行結果は別途確認。依存ライセンス同梱、私有原本・私有リンク・私的記録は含めない。P1–P3/P6の一部を実装、実機や全仕様の完了判定は保留。
+基準 main 1b81c12242fcec01703ee60d87bebe223225592e。基準のStudy app checks / Browser quality checks は成功。既存教材JSON・問題ID・履歴・保存キーを変更せず、PDF専用画面と資産を追加。ローカルの node tests/smoke.mjs と node tests/learning-quality.mjs は成功（構造・計算のみ）。合成2ページPDFによるChromiumブラウザ検査を追加。追加取得したChromium 158にて登録、描画、ページ移動、しおり、メモ、周回、検索、再読込、補足往復、原本削除・再登録、JSONバックアップ復元、破損PDF拒否、オフライン閲覧、外部通信無しを確認。既存のブラウザ回帰検査も同じChromiumで成功。CI結果は別途確認。依存ライセンス同梱、私有原本・私有リンク・私的記録は含めない。P1–P3/P6の一部を実装、実機や全仕様の完了判定は保留。
