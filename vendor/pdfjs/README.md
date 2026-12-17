@@ -1,0 +1,1 @@
+PDF.js 5.6.205 (Mozilla, Apache-2.0). Unmodified legacy minified distribution, CMaps, standard fonts and WASM resources from pdfjs-dist. See LICENSE and resource-specific licenses. Served on the same origin, no CDN. https://github.com/mozilla/pdf.js
