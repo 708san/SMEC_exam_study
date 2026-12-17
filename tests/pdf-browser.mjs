@@ -41,5 +41,27 @@ await page.locator('#marker-mode').click();await page.locator('.pdf-page canvas'
 await page.locator('#back').click();await page.reload();await page.getByRole('button',{name:'続きを読む'}).click();await page.locator('.pdf-marker').waitFor();assert.equal(await page.locator('.pdf-marker').count(),1);
 await page.locator('#back').click();const guideDownload=page.waitForEvent('download');await page.locator('#export').click();const gd=await guideDownload;const gb=JSON.parse(await readFile(await gd.path(),'utf8'));assert.equal(gb.guides[0].pdfSha256,pdfSha256);assert.equal(gb.books[0].markers[1].length,1);
 await page.locator('#restore').setInputFiles({name:'guide-backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(gb))});await page.getByText(/記録を復元しました/).waitFor();
-assert.deepEqual(errors,[]);assert.deepEqual(outbound,[]);console.log('PASS: PDF upload/render, scroll navigation, bookmark, note, round, search, reload, supplement round trip, deletion/reimport, backup/restore, malformed PDF rejection, offline, guide version/range mapping, missing heading warnings, exact section round trip, chapter progress, marker persistence, no outgoing requests');
+assert.deepEqual(errors,[]);assert.deepEqual(outbound,[]);
+const sync=await ctx.newPage();let fetched=0,authRequests=0,listCalls=0;
+sync.on('pageerror',e=>errors.push(e.message));
+await sync.route('https://accounts.google.com/gsi/client',route=>route.fulfill({contentType:'text/javascript',body:`window.google={accounts:{oauth2:{initTokenClient:config=>({requestAccessToken:()=>config.callback({access_token:'mock-token',scope:config.scope})}),hasGrantedAllScopes:()=>true}}}`}));
+await sync.route('https://www.googleapis.com/drive/v3/**',async route=>{
+ const u=new URL(route.request().url());assert.equal(route.request().headers().authorization,'Bearer mock-token');authRequests++;
+ const headers={'access-control-allow-origin':'*','access-control-allow-headers':'authorization','access-control-allow-methods':'GET, OPTIONS'};
+ if(route.request().method()==='OPTIONS')return route.fulfill({status:204,headers});
+ if(u.pathname.endsWith('/files/rootfolder'))return route.fulfill({headers,json:{id:'rootfolder',mimeType:'application/vnd.google-apps.folder'}});
+ if(u.pathname.endsWith('/files')){listCalls++;const q=u.searchParams.get('q');assert.match(q,/trashed = false/);
+ const folder=q.includes("'rootfolder'");const page2=u.searchParams.get('pageToken');
+ const data=folder&&!page2?{files:[{id:'nestedfolder',name:'sub',mimeType:'application/vnd.google-apps.folder'}],nextPageToken:'next'}:folder?{files:[{id:'downloadable',name:'drive.pdf',mimeType:'application/pdf',md5Checksum:'version1'}]}:{files:[{id:'blocked',name:'blocked.pdf',mimeType:'application/pdf',capabilities:{canDownload:false}}]};
+ return route.fulfill({headers,json:data})}
+ if(u.pathname.endsWith('/files/downloadable')){fetched++;return route.fulfill({headers,contentType:'application/pdf',body:fixture()})}
+ throw Error('unexpected Drive route '+u.pathname);
+});
+await sync.goto(base+'pdf.html');await sync.locator('#drive-folder').fill('https://drive.google.com/drive/u/2/folders/rootfolder');await sync.locator('#drive-sync').click();
+await sync.locator('#status').getByText(/1冊登録・0冊登録済み・1冊失敗/).waitFor();assert.equal(fetched,1);assert.equal(listCalls,3);assert.ok(authRequests>=5);
+await sync.getByRole('button',{name:'続きを読む'}).click();await sync.locator('#guide-title').getByText('Range 1',{exact:false}).waitFor();await sync.locator('.pdf-marker').waitFor();await sync.locator('#back').click();
+await sync.locator('#drive-sync').click();await sync.locator('#status').getByText(/0冊登録・1冊登録済み・1冊失敗/).waitFor();assert.equal(fetched,1);
+assert.equal(await sync.evaluate(()=>Object.values(localStorage).some(v=>v.includes('mock-token'))),false);
+sync.on('dialog',d=>d.accept());await sync.getByRole('button',{name:'PDFのみ削除'}).click();await sync.getByText('原本の再登録が必要',{exact:false}).waitFor();await sync.locator('#drive-sync').click();await sync.locator('#status').getByText(/1冊登録・0冊登録済み・1冊失敗/).waitFor();assert.equal(fetched,2);assert.deepEqual(errors,[]);console.log('PASS: mocked Drive OAuth, nested/paginated listing, denied download, guide mapping and record preservation, incremental reimport and deletion recovery, no persisted token');
+console.log('PASS: PDF upload/render, scroll navigation, bookmark, note, round, search, reload, supplement round trip, deletion/reimport, backup/restore, malformed PDF rejection, offline, guide version/range mapping, missing heading warnings, exact section round trip, chapter progress, marker persistence, no outgoing requests');
 }finally{await browser?.close();server.close()}
