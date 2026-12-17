@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {parseGuidePack,matchingGuide,pageRanges,resolveReadings,outlineCandidates} from '../pdf-guide.js';
+const id='a'.repeat(64), raw={schema:1,documents:[{pdfSha256:id,pageCount:4,subject:'econ',title:'Synthetic',ranges:[{start:2,end:3,title:'Chapter',goal:'Test',readings:[{topic:'topic',sections:['Exact','Missing','Exact']}]}]}]};
+const [guide]=parseGuidePack(raw);assert.equal(guide.ranges[0].readings[0].sections.length,2);
+assert.throws(()=>parseGuidePack({schema:1,documents:[raw.documents[0],raw.documents[0]]}));
+const bad=structuredClone(raw);bad.documents[0].ranges[0].end=5;assert.throws(()=>parseGuidePack(bad));
+const guides=new Map([[id,guide]]);assert.equal(matchingGuide({id,pages:3},guides),null);assert.equal(matchingGuide({id:'b'.repeat(64),pages:4},guides),null);assert.equal(matchingGuide({id,pages:4},guides),guide);
+assert.equal(pageRanges({},guide,1).length,0);assert.equal(pageRanges({},guide,2).length,1);assert.equal(pageRanges({},guide,3).length,1);assert.equal(pageRanges({},guide,4).length,0);
+const lesson={title:'Study',sections:[['Exact','Body']]};const refs=resolveReadings(pageRanges({},guide,2),{topic:lesson});assert.deepEqual(refs[0].available,[{index:0,heading:'Exact',body:'Body'}]);assert.deepEqual(refs[0].missing,['Missing']);assert.equal(resolveReadings(pageRanges({},guide,2),{})[0].lesson,null);
+assert.deepEqual(outlineCandidates({chapters:[{name:'第1章 Study',page:1}]},2,{topic:lesson},[{id:'topic',title:'Study'}]),[{topic:'topic',sections:[]}]);assert.equal(outlineCandidates({chapters:[{name:'Wrong heading',page:1}]},2,{topic:lesson},[{id:'topic',title:'Study'}]).length,0);
+console.log('PASS: guide schema, exact hash + page count, range boundaries, missing heading, conservative outline matching');

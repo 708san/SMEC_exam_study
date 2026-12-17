@@ -552,3 +552,4 @@ assert(cases.every(c=>c.questions.every(q=>q.guide)));assert.equal((-300+120/1.1
 
 // R57: structural quality audit, not learning-outcome certification
 await import('./learning-quality.mjs');
+await import("./pdf-guide.mjs");

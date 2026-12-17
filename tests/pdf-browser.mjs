@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import http from 'node:http';
 import {readFile} from 'node:fs/promises';
 import path from 'node:path';
@@ -28,5 +29,17 @@ await page.locator('#restore').setInputFiles({name:'backup.json',mimeType:'appli
 await page.locator('#files').setInputFiles({name:'synthetic.pdf',mimeType:'application/pdf',buffer:fixture()});await page.locator('#import').click();await page.getByRole('button',{name:'続きを読む'}).waitFor();
 await page.locator('#files').setInputFiles({name:'bad.pdf',mimeType:'application/pdf',buffer:Buffer.from('bad data')});await page.locator('#import').click();await page.getByText('登録失敗：bad.pdf',{exact:false}).waitFor();
 await page.evaluate(async()=>{await navigator.serviceWorker.ready});await ctx.setOffline(true);await page.reload();await page.getByRole('button',{name:'続きを読む'}).click();await page.locator('.pdf-page canvas').first().waitFor();assert.equal(await page.locator('#note').inputValue(),'Private note');await ctx.setOffline(false);
-assert.deepEqual(errors,[]);assert.deepEqual(outbound,[]);console.log('PASS: PDF upload/render, scroll navigation, bookmark, note, round, search, reload, supplement round trip, deletion/reimport, backup/restore, malformed PDF rejection, offline, no outgoing requests');
+await page.locator('#back').click();
+const pdfSha256=createHash('sha256').update(fixture()).digest('hex');
+const guide={schema:1,documents:[{pdfSha256,pageCount:2,subject:'econ',title:'Synthetic mapped book',ranges:[{start:1,end:1,title:'Range 1',goal:'First goal',readings:[{topic:'econ-01',sections:['GDP（国内総生産）']}]},{start:2,end:2,title:'Range 2',goal:'Second goal',readings:[{topic:'econ-01',sections:['三面等価','Missing heading']}]}]}]};
+await page.locator('#guide-files').setInputFiles({name:'guide.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(guide))});await page.locator('#import-guides').click();await page.getByText('1冊分のガイドを登録しました。').waitFor();await page.getByRole('button',{name:'続きを読む'}).click();
+await page.locator('#guide-title').getByText('Range 2',{exact:false}).waitFor();await page.locator('#toggle-supplement').click();await page.locator('#supplement').getByText('三面等価',{exact:true}).waitFor();await page.locator('#supplement').getByText(/Missing heading/).waitFor();assert.equal(await page.locator('#supplement').getByText('Second goal',{exact:false}).count(),1);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true);
+await page.locator('#prev').click();await page.locator('#guide-title').getByText('Range 1',{exact:false}).waitFor();await page.locator('#supplement').getByText('GDP（国内総生産）',{exact:true}).waitFor();
+await page.locator('#range-read').click();await page.getByRole('button',{name:'章の読了を取消'}).waitFor();
+await page.locator('#supplement').getByRole('link',{name:'教科書の該当節を開く'}).click();await page.locator('#section-1').getByText('GDP（国内総生産）',{exact:true}).waitFor();await page.locator('a').filter({hasText:'PDF教材へ戻る'}).click();await page.locator('#guide-title').getByText('Range 1',{exact:false}).waitFor();await page.getByRole('button',{name:'章の読了を取消'}).waitFor();
+await page.locator('#marker-mode').click();await page.locator('.pdf-page canvas').first().waitFor();const box=await page.locator('.pdf-page').first().boundingBox();const container=await page.locator('#pages').boundingBox();const y=Math.max(box.y,container.y)+25;await page.mouse.move(box.x+40,y);await page.mouse.down();await page.mouse.move(box.x+130,y+30,{steps:5});await page.mouse.up();await page.locator('.pdf-marker').waitFor();await page.locator('#marker-mode').click();
+await page.locator('#back').click();await page.reload();await page.getByRole('button',{name:'続きを読む'}).click();await page.locator('.pdf-marker').waitFor();assert.equal(await page.locator('.pdf-marker').count(),1);
+await page.locator('#back').click();const guideDownload=page.waitForEvent('download');await page.locator('#export').click();const gd=await guideDownload;const gb=JSON.parse(await readFile(await gd.path(),'utf8'));assert.equal(gb.guides[0].pdfSha256,pdfSha256);assert.equal(gb.books[0].markers[1].length,1);
+await page.locator('#restore').setInputFiles({name:'guide-backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(gb))});await page.getByText(/記録を復元しました/).waitFor();
+assert.deepEqual(errors,[]);assert.deepEqual(outbound,[]);console.log('PASS: PDF upload/render, scroll navigation, bookmark, note, round, search, reload, supplement round trip, deletion/reimport, backup/restore, malformed PDF rejection, offline, guide version/range mapping, missing heading warnings, exact section round trip, chapter progress, marker persistence, no outgoing requests');
 }finally{await browser?.close();server.close()}
