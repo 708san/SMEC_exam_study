@@ -230,3 +230,5 @@ try{
  assert.equal(await desktop.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'horizontal overflow on desktop');
  console.log('PASS: mobile Chromium, desktop Chromium, read and question persistence, interactive chart, official draft and score, case draft and scoring, offline.');
 }finally{await browser?.close();await new Promise(resolve=>server.close(resolve))}
+
+await import("./pdf-browser.mjs");
