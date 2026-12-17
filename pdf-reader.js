@@ -19,7 +19,26 @@ function row(parent,text,...actions){let r=node('div',undefined,'pdf-entry');r.a
 async function loadPdf(blob){const data=new Uint8Array(await blob.arrayBuffer());const task=pdfjs.getDocument({data,cMapUrl:new URL('cmaps/',base).href,cMapPacked:true,standardFontDataUrl:new URL('standard_fonts/',base).href,wasmUrl:new URL('wasm/',base).href,iccUrl:new URL('iccs/',base).href,isEvalSupported:false,enableXfa:false});task.onPassword=(update)=>{const p=prompt('PDFのパスワードを入力してください。');if(p===null)task.destroy();else update(p)};try{return await task.promise}catch(e){await task.destroy().catch(()=>{});throw e}}
 async function getOutline(pdf){const result=[];async function walk(items){for(const item of items||[]){try{let dest=typeof item.dest==='string'?await pdf.getDestination(item.dest):item.dest;if(dest?.length){let p=typeof dest[0]==='number'?dest[0]+1:(await pdf.getPageIndex(dest[0]))+1;if(p>=1&&p<=pdf.numPages)result.push({name:item.title,page:p})}}catch{}await walk(item.items)}}await walk(await pdf.getOutline());return result}
 async function refresh(){books=await all();guides=new Map((await allGuides()).map(d=>[d.pdfSha256,d]));$('guide-count').textContent=guides.size+'冊分のガイドを登録済み';const filter=$('filter').value;const area=$('books');area.replaceChildren();for(const b of books.filter(x=>!filter||x.subject===filter).sort((a,b)=>b.updated-a.updated)){const has=!!await fileOf(b.id),g=matchingGuide(b,guides);const s=node('section');s.append(node('h3',b.name,'book-title'),node('p',(SUBJECTS.find(x=>x[0]===b.subject)?.[1]||b.subject)+' ｜ '+b.pages+'ページ ｜ 最終 '+b.page+'ページ ｜ '+(has?'登録済み':'原本の再登録が必要')+' ｜ '+(g?'補足ガイド対応':'ガイド未登録')));let controls=node('div',undefined,'book-actions');if(has)controls.append(button('続きを読む',()=>openBook(b.id)),button('PDFのみ削除',async()=>{if(confirm('PDF原本の端末内コピーのみ削除しますか？ 記録は残ります。')){await tx(['files'],'readwrite',t=>t.objectStore('files').delete(b.id));await refresh()}}));controls.append(button('記録も削除',async()=>{if(confirm('この教材のPDF・すべての学習記録を削除しますか？')){await tx(['files','books'],'readwrite',t=>{t.objectStore('files').delete(b.id);t.objectStore('books').delete(b.id)});await refresh()}}));s.append(controls);area.append(s)}if(!area.children.length)area.append(node('p','該当する教材はありません。PDFを登録してください。'))}
-$('import').onclick=async()=>{const files=[...$('files').files,...($('folder-files').files??[])].filter(f=>f.type==='application/pdf'||/\.pdf$/i.test(f.name));if(!files.length)return status('ファイルを選択してください。');$('import').disabled=true;let messages=[];for(const file of files){let pdf;try{status('読み込み中：'+file.name);const bytes=await file.arrayBuffer(), id=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');const old=books.find(b=>b.id===id);pdf=await loadPdf(file);const outline=old?.chapters??await getOutline(pdf);if(!outline.length)outline.push({name:'教材全体',page:1});const b=old??{id,name:file.name,subject:(guides.get(id)?.pageCount===pdf.numPages?guides.get(id).subject:$('subject').value),pages:pdf.numPages,page:1,offset:0,zoom:1,bookmarks:[],notes:{},chapters:outline,round:1,completed:{},links:{},updated:Date.now()};if(guides.get(id)?.pageCount===pdf.numPages)b.subject=guides.get(id).subject;b.updated=Date.now();await tx(['books','files'],'readwrite',t=>{t.objectStore('books').put(b);t.objectStore('files').put(file,id)});messages.push('登録済み：'+file.name);await refresh()}catch(e){messages.push('登録失敗：'+file.name+'（'+e.message+'）')}finally{await pdf?.destroy().catch(()=>{})}}$('files').value='';$('folder-files').value='';$('import').disabled=false;status(messages.join('\n'));};
+async function importPdf(file){
+ let pdf;
+ try{
+  const bytes=await file.arrayBuffer(),id=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
+  const old=books.find(b=>b.id===id);
+  if(old&&await fileOf(id))return id;
+  pdf=await loadPdf(file);const outline=old?.chapters??await getOutline(pdf);
+  if(!outline.length)outline.push({name:'教材全体',page:1});
+  const b=old??{id,name:file.name,subject:(guides.get(id)?.pageCount===pdf.numPages?guides.get(id).subject:$('subject').value),pages:pdf.numPages,page:1,offset:0,zoom:1,bookmarks:[],notes:{},chapters:outline,round:1,completed:{},links:{},updated:Date.now()};
+  if(guides.get(id)?.pageCount===pdf.numPages)b.subject=guides.get(id).subject;
+  b.updated=Date.now();await tx(['books','files'],'readwrite',t=>{t.objectStore('books').put(b);t.objectStore('files').put(file,id)});books=await all();return id;
+ }finally{await pdf?.destroy().catch(()=>{})}
+}
+let importing=false;
+function setImportBusy(v){importing=v;for(const id of ['import','import-guides','drive-sync','save-drive-folder','clear-drive-folder','files','folder-files','guide-files','restore','subject','filter'])$(id).disabled=v;$('books').inert=v}
+$('import').onclick=async()=>{
+ if(importing)return;const files=[...$('files').files,...($('folder-files').files??[])].filter(f=>f.type==='application/pdf'||/\.pdf$/i.test(f.name));
+ if(!files.length)return status('ファイルを選択してください。');setImportBusy(true);let messages=[];
+ try{for(const file of files){try{status('読み込み中：'+file.name);await importPdf(file);messages.push('登録済み：'+file.name)}catch(e){messages.push('登録失敗：'+file.name+'（'+e.message+'）')}}await refresh();status(messages.join('\n'))}finally{$('files').value='';$('folder-files').value='';setImportBusy(false)}
+};
 function scheduleSave(){clearTimeout(timer);const b=current;if(!b)return;b.page=active;b.zoom=zoom;b.updated=Date.now();const slot=slots[active-1];b.offset=slot?Math.min(.99,Math.max(0,($('pages').scrollTop-slot.offsetTop)/Math.max(1,slot.clientHeight))):0;timer=setTimeout(()=>save(b).catch(e=>status('読書位置を保存できません：'+e.message,true)),250)}
 function pageInfo(){if(!current)return;$('page-number').value=active;$('printed-page').textContent=pageLabels?.[active-1]&&pageLabels[active-1]!==String(active)?'印刷ラベル '+pageLabels[active-1]:'';$('bookmark').textContent=current.bookmarks.includes(active)?'しおり解除':'しおり';$('note').value=current.notes[active]?.text??'';$('review').checked=!!current.notes[active]?.review;$('topic').value=current.links[active]??'';$('range-start').value=active;$('range-end').value=active;$('clear-markers').hidden=!(current.markers?.[active]?.length);updateSupplement()}
 function queue(){while(rendering<2&&pending.size){const n=pending.values().next().value;pending.delete(n);if(!visible.has(n))continue;const el=slots[n-1];if(!el||el.querySelector('canvas')||el.dataset.busy)continue;renderPage(n,el)}}
@@ -61,6 +80,83 @@ function refreshDrive(){try{const v=driveFolder(localStorage.getItem(DRIVE_KEY))
 $('save-drive-folder').onclick=()=>{const v=driveFolder($('drive-folder').value);if(!v)return status('Google DriveのフォルダURLを入力してください。');try{localStorage.setItem(DRIVE_KEY,v);refreshDrive();status('教材フォルダをこのブラウザに保存しました。')}catch(e){status('設定保存に失敗しました：'+e.message)}};
 $('clear-drive-folder').onclick=()=>{try{localStorage.removeItem(DRIVE_KEY);refreshDrive();status('教材フォルダ設定を解除しました。')}catch(e){status('設定解除に失敗しました：'+e.message)}};
 refreshDrive();
+// OAuth client ID is public; no client secret or access token is stored.
+const DRIVE_CLIENT_ID='386230433450-38mj426c5hlip5easmuq2njgbtvdt8dg.apps.googleusercontent.com';
+const DRIVE_SCOPE='https://www.googleapis.com/auth/drive.readonly';
+const DRIVE_CACHE='smec-pdf-drive-cache-v1';
+let gisPromise,driveAbort;
+function loadGIS(){
+ if(window.google?.accounts?.oauth2)return Promise.resolve();
+ if(!gisPromise)gisPromise=new Promise((resolve,reject)=>{
+  const script=document.createElement('script');script.src='https://accounts.google.com/gsi/client';script.async=true;
+  const timeout=setTimeout(()=>fail(),15000);
+  const fail=()=>{clearTimeout(timeout);script.remove();gisPromise=null;reject(Error('Google認証を読み込めません。通信設定を確認して再試行してください。'))};
+  script.onload=()=>{clearTimeout(timeout);if(window.google?.accounts?.oauth2)resolve();else fail()};script.onerror=fail;document.head.append(script);
+ });return gisPromise;
+}
+function authorizeDrive(){
+ return new Promise((resolve,reject)=>{
+  const timer=setTimeout(()=>reject(Error('Google認証が時間切れになりました。再試行してください。')),120000);
+  const finish=(fn,v)=>{clearTimeout(timer);fn(v)};
+  const client=google.accounts.oauth2.initTokenClient({client_id:DRIVE_CLIENT_ID,scope:DRIVE_SCOPE,include_granted_scopes:false,callback:r=>{
+   if(r.error||!r.access_token||!google.accounts.oauth2.hasGrantedAllScopes(r,DRIVE_SCOPE))finish(reject,Error('Driveの読み取り権限が許可されませんでした。'));
+   else finish(resolve,r.access_token);
+  },error_callback:()=>finish(reject,Error('Google認証画面を開けませんでした。ポップアップの許可を確認して再試行してください。'))});
+  try{client.requestAccessToken({prompt:'select_account'})}catch(e){finish(reject,e)}
+ });
+}
+async function driveRequest(path,token,signal,params={}){
+ const url=new URL('https://www.googleapis.com/drive/v3/'+path);for(const [k,v] of Object.entries(params))url.searchParams.set(k,v);
+ const r=await fetch(url,{headers:{Authorization:'Bearer '+token},signal,cache:'no-store',redirect:'error'});
+ if(!r.ok)throw Object.assign(Error(r.status===401?'認証期限が切れました。もう一度「Driveから取り込む」を押してください。':r.status===403?'アクセス権限またはダウンロード制限を確認してください。':r.status===404?'教材フォルダまたはファイルが見つかりません。':r.status===429?'利用制限に達しました。時間を置いて再試行してください。':'Drive取得エラー（HTTP '+r.status+'）'),{httpStatus:r.status});
+ return r;
+}
+async function listDrivePdfs(folder,token,signal){
+ const queue=[folder],visited=new Set(),files=new Map();
+ while(queue.length){
+  const id=queue.shift();if(visited.has(id))continue;visited.add(id);
+  let pageToken;
+  do{
+   const params={q:"'"+id+"' in parents and trashed = false and (mimeType = 'application/pdf' or mimeType = 'application/vnd.google-apps.folder')",fields:'nextPageToken,files(id,name,mimeType,md5Checksum,modifiedTime,capabilities(canDownload))',pageSize:'100',supportsAllDrives:'true',includeItemsFromAllDrives:'true'};
+   if(pageToken)params.pageToken=pageToken;
+   const data=await (await driveRequest('files',token,signal,params)).json();
+   for(const f of data.files??[]){if(!/^[A-Za-z0-9_-]+$/.test(f.id))continue;if(f.mimeType==='application/vnd.google-apps.folder')queue.push(f.id);else if(f.mimeType==='application/pdf')files.set(f.id,f)}
+   pageToken=data.nextPageToken;
+  }while(pageToken);
+ }return [...files.values()];
+}
+function readDriveCache(){try{return JSON.parse(localStorage.getItem(DRIVE_CACHE))||{}}catch{return {}}}
+$('drive-cancel').onclick=()=>driveAbort?.abort();
+$('drive-sync').onclick=async()=>{
+ if(importing)return;const url=driveFolder($('drive-folder').value);if(!url)return status('教材フォルダのGoogle Drive URLを入力してください。');
+ try{localStorage.setItem(DRIVE_KEY,url);refreshDrive()}catch(e){return status('フォルダ設定を保存できません：'+e.message)}
+ setImportBusy(true);let token;let added=0,skipped=0,failed=[];const abort=new AbortController();driveAbort=abort;
+ try{
+  status('Google認証を準備しています…');await loadGIS();token=await authorizeDrive();
+  $('drive-cancel').hidden=false;status('Driveの教材一覧を取得中…');
+  const folder=new URL(url).pathname.split('/').filter(Boolean).at(-1);
+  const meta=await (await driveRequest('files/'+folder,token,abort.signal,{fields:'id,mimeType',supportsAllDrives:'true'})).json();
+  if(meta.mimeType!=='application/vnd.google-apps.folder')throw Error('指定したURLはフォルダではありません。');
+  const files=await listDrivePdfs(folder,token,abort.signal),cache=readDriveCache();
+  if(!files.length){status('指定したフォルダにPDFが見つかりませんでした。');return}
+  for(const [i,f] of files.entries()){
+   if(abort.signal.aborted)throw new DOMException('中止','AbortError');
+   status('Drive取り込み '+(i+1)+' / '+files.length+'：'+f.name);
+   try{
+    const version=f.md5Checksum||f.modifiedTime,previous=Object.hasOwn(cache,f.id)?cache[f.id]:null;
+    if(version&&previous?.version===version&&books.some(b=>b.id===previous.hash)&&await fileOf(previous.hash)){skipped++;continue}
+    if(f.capabilities?.canDownload===false)throw Error('ダウンロードが許可されていません');
+    const r=await driveRequest('files/'+f.id,token,abort.signal,{alt:'media',supportsAllDrives:'true'});
+    const blob=await r.blob();if(abort.signal.aborted)throw new DOMException('中止','AbortError');
+    const hash=await importPdf(new File([blob],f.name,{type:'application/pdf'}));
+    if(version){Object.defineProperty(cache,f.id,{value:{version,hash},enumerable:true,writable:true,configurable:true});try{localStorage.setItem(DRIVE_CACHE,JSON.stringify(cache))}catch{}}
+    added++;
+   }catch(e){if(abort.signal.aborted||[401,429].includes(e.httpStatus))throw e;failed.push(f.name+'：'+e.message)}
+  }
+  status('Drive取り込み完了：'+added+'冊登録・'+skipped+'冊登録済み'+(failed.length?'・'+failed.length+'冊失敗\n'+failed.join('\n'):''));
+ }catch(e){status((abort.signal.aborted?'取り込みを中止しました。':'Drive取り込みを完了できません：'+e.message)+'\n登録済み '+added+'冊・スキップ '+skipped+'冊。再試行できます。'+(failed.length?'\n'+failed.join('\n'):''))}
+ finally{token=null;driveAbort=null;$('drive-cancel').hidden=true;try{await refresh()}finally{setImportBusy(false)}}
+};
 $('import-guides').onclick=async()=>{
  const files=[...$('guide-files').files];if(!files.length)return status('ガイドJSONを選択してください。');
  $('import-guides').disabled=true;let count=0,errors=[];
@@ -99,4 +195,4 @@ async function toggleSupplement(open){$('supplement').hidden=!open;$('reader-gri
 $('toggle-supplement').onclick=()=>toggleSupplement($('supplement').hidden);$('close-supplement').onclick=()=>toggleSupplement(false);
 function renderManualRanges(){const box=$('manual-ranges');box.replaceChildren();if(!current)return;for(const r of current.manualRanges??[])row(box,r.start+'–'+r.end+'p '+r.title,button('解除',async()=>{current.manualRanges=current.manualRanges.filter(x=>x!==r);await saveCurrent();renderManualRanges();updateSupplement(true)}))}
 $('link-range').onclick=async()=>{const start=Number($('range-start').value),end=Number($('range-end').value),id=$('topic').value;if(!current||!Number.isInteger(start)||!Number.isInteger(end)||start<1||end<start||end>current.pages||!Object.hasOwn(lessons,id))return status('正しいページ範囲と単元を指定してください。',true);(current.manualRanges??=[]).push({start,end,title:lessons[id].title,goal:'',readings:[{topic:id,sections:[]}]});await saveCurrent();renderManualRanges();updateSupplement(true);status('ページ範囲の補足を登録しました。',true)};
-(async()=>{try{db=await openDB();options($('subject'),SUBJECTS);options($('filter'),[['','すべて'],...SUBJECTS]);const [c,...parts]=await Promise.all(['curriculum','lessons','lessons-sme','lessons-second','lesson-enhancements'].map(async n=>{const r=await fetch('./data/'+n+'.json');if(!r.ok)throw Error(n+' の取得失敗');return r.json()}));curriculum=c.subjects;lessons=Object.assign({},...parts);await refresh();$('import').disabled=false;$('import-guides').disabled=false;const id=new URLSearchParams(location.hash.slice(1)).get('book');if(id)await openBook(id);if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});if(navigator.storage?.persist)navigator.storage.persist().catch(()=>{})}catch(e){status('端末保存または教材一覧を利用できません：'+e.message);$('import').disabled=true}})();
+(async()=>{try{db=await openDB();options($('subject'),SUBJECTS);options($('filter'),[['','すべて'],...SUBJECTS]);const [c,...parts]=await Promise.all(['curriculum','lessons','lessons-sme','lessons-second','lesson-enhancements'].map(async n=>{const r=await fetch('./data/'+n+'.json');if(!r.ok)throw Error(n+' の取得失敗');return r.json()}));curriculum=c.subjects;lessons=Object.assign({},...parts);await refresh();$('import').disabled=false;$('import-guides').disabled=false;$('drive-sync').disabled=false;const id=new URLSearchParams(location.hash.slice(1)).get('book');if(id)await openBook(id);if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});if(navigator.storage?.persist)navigator.storage.persist().catch(()=>{})}catch(e){status('端末保存または教材一覧を利用できません：'+e.message);$('import').disabled=true}})();
